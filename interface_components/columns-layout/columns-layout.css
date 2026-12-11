@@ -1,0 +1,110 @@
+/*
+ * a!columnsLayout / a!columnLayout analog. Values read from the Appian 26.9 Sites stylesheet
+ * (ColumnArrayLayout, MultiColumnLayout, ColumnLayout; 1rem = 14px): margins, spacing,
+ * dividers, the 40px minimum column width, stacked 14px gap and relative widths (flex-grow).
+ * Measured on a live 26.9 site: fixed widths include the 20px gap (NARROW 240px is 220px of
+ * content plus the gap), and the page-width breakpoints Appian applies from JavaScript:
+ * PHONE ≤480px, TABLET_PORTRAIT 481–768px, TABLET_LANDSCAPE 769–1024px,
+ * DESKTOP_NARROW 1025–1280px, DESKTOP 1281–2047px, DESKTOP_WIDE ≥2048px.
+ * Estimate: fixed widths with non-STANDARD spacing (the gap is still subtracted as 20px).
+ */
+.col-layout {
+  --col-divider:        var(--appian-divider, #d4d4d4);
+  --col-gap: 20px;
+  --col-stack-gap: 14px;
+  --col-space-none:      var(--appian-space-none, 0px);
+  --col-space-even-less: var(--appian-space-even-less, 4px);
+  --col-space-less:      var(--appian-space-less, 7px);
+  --col-space-standard:  var(--appian-space-standard, 10px);
+  --col-space-more:      var(--appian-space-more, 28px);
+  --col-space-even-more: var(--appian-space-even-more, 56px);
+
+  display: flex;
+  box-sizing: border-box;
+  width: 100%;
+  column-gap: var(--col-gap);
+  margin: var(--col-margin-above, 0px) 0 var(--col-margin-below, 10px);
+}
+.col-layout[hidden], .col-column[hidden] { display: none !important; }
+.col-layout[data-spacing="NONE"] { --col-gap: 0px; }
+.col-layout[data-spacing="DENSE"] { --col-gap: 10px; }
+.col-layout[data-spacing="SPARSE"] { --col-gap: 40px; }
+.col-layout[data-show-dividers="true"] { --col-gap: 21px; }
+.col-layout[data-show-dividers="true"][data-spacing="NONE"] { --col-gap: 1px; }
+.col-layout[data-show-dividers="true"][data-spacing="DENSE"] { --col-gap: 11px; }
+.col-layout[data-show-dividers="true"][data-spacing="SPARSE"] { --col-gap: 41px; }
+
+.col-column {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  box-sizing: border-box;
+  flex: 1 1 0%;
+  min-width: 40px;
+}
+.col-inner { min-width: 0; }
+/* Appian drops the bottom margin of the last field in a layout. */
+.col-inner > :is(.rt-field, .af-field, .sbs-layout):last-child { margin-bottom: 0; }
+.col-layout[data-align-vertical="MIDDLE"] > .col-column { justify-content: center; }
+.col-layout[data-align-vertical="BOTTOM"] > .col-column { justify-content: flex-end; }
+
+/* Divider between visible columns */
+.col-layout[data-show-dividers="true"] > .col-column:not([hidden]) ~ .col-column:not([hidden])::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--col-gap) / -2 - 0.5px);
+  border-left: 1px solid var(--col-divider);
+}
+
+/* Widths */
+.col-column[data-width="2X"] { flex-grow: 2; }
+.col-column[data-width="3X"] { flex-grow: 3; }
+.col-column[data-width="4X"] { flex-grow: 4; }
+.col-column[data-width="5X"] { flex-grow: 5; }
+.col-column[data-width="6X"] { flex-grow: 6; }
+.col-column[data-width="7X"] { flex-grow: 7; }
+.col-column[data-width="8X"] { flex-grow: 8; }
+.col-column[data-width="9X"] { flex-grow: 9; }
+.col-column[data-width="10X"] { flex-grow: 10; }
+.col-column[data-width="EXTRA_NARROW"] { flex: 0 1 calc(80px - 20px); }
+.col-column[data-width="NARROW"] { flex: 0 1 calc(240px - 20px); }
+.col-column[data-width="NARROW_PLUS"] { flex: 0 1 calc(320px - 20px); }
+.col-column[data-width="MEDIUM"] { flex: 0 1 calc(400px - 20px); }
+.col-column[data-width="MEDIUM_PLUS"] { flex: 0 1 calc(560px - 20px); }
+.col-column[data-width="WIDE"] { flex: 0 1 calc(800px - 20px); }
+.col-column[data-width="WIDE_PLUS"] { flex: 0 1 calc(1120px - 20px); }
+.col-column[data-width="EXTRA_WIDE"] { flex: 0 1 calc(1440px - 20px); }
+
+/* Stacking: each breakpoint applies the same three rules to its data-stack-* attribute. */
+@media (max-width: 480px) {
+  .col-layout[data-stack-phone] { flex-direction: column; row-gap: var(--col-stack-gap); }
+  .col-layout[data-stack-phone] > .col-column { flex: none; width: 100%; }
+  .col-layout[data-stack-phone][data-show-dividers="true"] > .col-column:not([hidden]) ~ .col-column:not([hidden])::before { top: calc(var(--col-stack-gap) / -2 - 0.5px); bottom: auto; left: 0; right: 0; border-left: 0; border-top: 1px solid var(--col-divider); }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+  .col-layout[data-stack-tablet-portrait] { flex-direction: column; row-gap: var(--col-stack-gap); }
+  .col-layout[data-stack-tablet-portrait] > .col-column { flex: none; width: 100%; }
+  .col-layout[data-stack-tablet-portrait][data-show-dividers="true"] > .col-column:not([hidden]) ~ .col-column:not([hidden])::before { top: calc(var(--col-stack-gap) / -2 - 0.5px); bottom: auto; left: 0; right: 0; border-left: 0; border-top: 1px solid var(--col-divider); }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  .col-layout[data-stack-tablet-landscape] { flex-direction: column; row-gap: var(--col-stack-gap); }
+  .col-layout[data-stack-tablet-landscape] > .col-column { flex: none; width: 100%; }
+  .col-layout[data-stack-tablet-landscape][data-show-dividers="true"] > .col-column:not([hidden]) ~ .col-column:not([hidden])::before { top: calc(var(--col-stack-gap) / -2 - 0.5px); bottom: auto; left: 0; right: 0; border-left: 0; border-top: 1px solid var(--col-divider); }
+}
+@media (min-width: 1025px) and (max-width: 1280px) {
+  .col-layout[data-stack-desktop-narrow] { flex-direction: column; row-gap: var(--col-stack-gap); }
+  .col-layout[data-stack-desktop-narrow] > .col-column { flex: none; width: 100%; }
+  .col-layout[data-stack-desktop-narrow][data-show-dividers="true"] > .col-column:not([hidden]) ~ .col-column:not([hidden])::before { top: calc(var(--col-stack-gap) / -2 - 0.5px); bottom: auto; left: 0; right: 0; border-left: 0; border-top: 1px solid var(--col-divider); }
+}
+@media (min-width: 1281px) and (max-width: 2047px) {
+  .col-layout[data-stack-desktop] { flex-direction: column; row-gap: var(--col-stack-gap); }
+  .col-layout[data-stack-desktop] > .col-column { flex: none; width: 100%; }
+  .col-layout[data-stack-desktop][data-show-dividers="true"] > .col-column:not([hidden]) ~ .col-column:not([hidden])::before { top: calc(var(--col-stack-gap) / -2 - 0.5px); bottom: auto; left: 0; right: 0; border-left: 0; border-top: 1px solid var(--col-divider); }
+}
+@media (min-width: 2048px) {
+  .col-layout[data-stack-desktop-wide] { flex-direction: column; row-gap: var(--col-stack-gap); }
+  .col-layout[data-stack-desktop-wide] > .col-column { flex: none; width: 100%; }
+  .col-layout[data-stack-desktop-wide][data-show-dividers="true"] > .col-column:not([hidden]) ~ .col-column:not([hidden])::before { top: calc(var(--col-stack-gap) / -2 - 0.5px); bottom: auto; left: 0; right: 0; border-left: 0; border-top: 1px solid var(--col-divider); }
+}

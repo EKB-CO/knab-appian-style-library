@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layouts, grid &amp; links · Appian Style Library</title>
+  <link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+  <link rel="stylesheet" href="icons/icons.css">
+  <link rel="stylesheet" href="interface_components/section-layout/section-layout.css">
+  <link rel="stylesheet" href="interface_components/rich-text-display-field/rich-text-display-field.css">
+  <link rel="stylesheet" href="interface_components/shared/appian-shared.css">
+  <link rel="stylesheet" href="interface_components/link-field/link-field.css">
+  <link rel="stylesheet" href="interface_components/card-layout/card-layout.css">
+  <link rel="stylesheet" href="interface_components/columns-layout/columns-layout.css">
+  <link rel="stylesheet" href="interface_components/header-content-layout/header-content-layout.css">
+  <link rel="stylesheet" href="interface_components/grid-field/grid-field.css">
+  <link rel="stylesheet" href="showcase/showcase.css">
+  <script defer src="icons/icons-data.js"></script>
+  <script defer src="icons/icons-svg.js"></script>
+  <script defer src="icons/icons.js"></script>
+  <script defer src="interface_components/section-layout/properties.js"></script>
+  <script defer src="interface_components/section-layout/section-layout.js"></script>
+  <script defer src="interface_components/rich-text-display-field/properties.js"></script>
+  <script defer src="interface_components/rich-text-display-field/rich-text-display-field.js"></script>
+  <script defer src="interface_components/shared/appian-links.js"></script>
+  <script defer src="interface_components/shared/appian-shared.js"></script>
+  <script defer src="interface_components/link-field/properties.js"></script>
+  <script defer src="interface_components/link-field/link-field.js"></script>
+  <script defer src="interface_components/card-layout/properties.js"></script>
+  <script defer src="interface_components/card-layout/card-layout.js"></script>
+  <script defer src="interface_components/columns-layout/properties.js"></script>
+  <script defer src="interface_components/columns-layout/columns-layout.js"></script>
+  <script defer src="interface_components/header-content-layout/properties.js"></script>
+  <script defer src="interface_components/header-content-layout/header-content-layout.js"></script>
+  <script defer src="interface_components/grid-field/properties.js"></script>
+  <script defer src="interface_components/grid-field/grid-field.js"></script>
+  <script defer src="showcase/layouts-showcase.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to components</a>
+  <header class="topbar"><a class="brand" href="index.html"><span class="brand-icon">S<span>l</span></span>Style library</a><span class="topbar-note">APPIAN → HTML / CSS</span><a href="https://docs.appian.com/suite/help/26.10/Card_Layout.html" target="_blank" rel="noreferrer">Appian reference ↗</a></header>
+  <div class="workspace">
+    <aside class="sidebar" aria-label="Library navigation">
+      <p class="eyebrow">COMPONENTS / 08</p>
+      <a class="nav-link" href="index.html"><span>▤</span> Section layout</a>
+      <a class="nav-link" href="icons.html"><span>★</span> Icons</a>
+      <a class="nav-link" href="rich-text.html"><span>¶</span> Rich text display</a>
+      <p class="sidebar-subtitle">LAYOUTS, GRID &amp; LINKS</p>
+      <a class="nav-active" href="#main" aria-current="page"><span>◫</span> Layouts page <span class="nav-dot"></span></a>
+      <a class="nav-link nav-sub" href="#card-layout"><span>▢</span> Card layout</a>
+      <a class="nav-link nav-sub" href="#columns-layout"><span>▥</span> Columns layout</a>
+      <a class="nav-link nav-sub" href="#header-content-layout"><span>▔</span> Header content layout</a>
+      <a class="nav-link nav-sub" href="#grid-field"><span>▦</span> Read-only grid</a>
+      <a class="nav-link nav-sub" href="#link-field"><span>↗</span> Link field</a>
+      <div class="sidebar-foot"><span class="status-dot"></span> Framework independent<br><small>HTML + CSS + vanilla JavaScript</small></div>
+    </aside>
+    <main id="main">
+      <div class="breadcrumb">Library <span>/</span> Layouts <span>/</span> Cards, columns, header content, grid &amp; links</div>
+      <div class="page-title"><div><p class="eyebrow">LAYOUT COMPONENTS</p><h1>Layouts, grid &amp; links<span class="version">v0.1</span></h1><p class="intro">Card, columns and header content layouts, a read-only grid and link fields.</p></div><span class="function-pill">a!cardLayout() · a!gridField()</span></div>
+      <div class="meta-row"><span>5 components</span><span>Shared link model</span><span>Text never parsed as HTML</span><span>No framework required</span></div>
+      <nav class="page-nav" aria-label="On this page"><a href="#composition">Source composition</a><a href="#card-layout">Card</a><a href="#columns-layout">Columns</a><a href="#header-content-layout">Header content</a><a href="#grid-field">Grid</a><a href="#link-field">Link field</a><a href="#reference">Property reference</a></nav>
+
+      <p class="helper layout-feedback" id="link-feedback" role="status" aria-live="polite">Links and grid events are shown here. Navigation is disabled in the catalog.</p>
+
+      <section id="composition" class="panel" aria-labelledby="composition-title">
+        <div class="panel-heading"><div><h2 id="composition-title">ESC_CSALeadSummary, rebuilt</h2><p>Header content layout (#fbfbfb), SPARSE columns that stack on TABLET_PORTRAIT and PHONE, SEMI_ROUNDED cards, and a grid with pageSize 5, rowHeader 1 and record links. Sample data is invented.</p></div><a class="subtle-button" href="reference/ESC_CSALeadSummary.sail">View SAIL ↗</a></div>
+        <div class="layout-stage" id="composition-stage" data-demo></div>
+      </section>
+
+      <section id="card-layout" aria-labelledby="card-title"><div class="section-title"><div><p class="eyebrow">a!cardLayout</p><h2 id="card-title">Card layout</h2></div><p>Styles, shapes, borders, bars and whole-card links.</p></div><div id="atlas-card-layout" data-demo></div></section>
+      <section id="columns-layout" aria-labelledby="columns-title"><div class="section-title"><div><p class="eyebrow">a!columnsLayout · a!columnLayout</p><h2 id="columns-title">Columns layout</h2></div><p>Resize the window to see stackWhen.</p></div><div id="atlas-columns-layout" data-demo></div></section>
+      <section id="header-content-layout" aria-labelledby="hcl-title"><div class="section-title"><div><p class="eyebrow">a!headerContentLayout</p><h2 id="hcl-title">Header content layout</h2></div><p>Header, contents and footer regions.</p></div><div id="atlas-header-content-layout" data-demo></div></section>
+      <section id="grid-field" aria-labelledby="grid-title"><div class="section-title"><div><p class="eyebrow">a!gridField · a!gridColumn</p><h2 id="grid-title">Read-only grid</h2></div><p>Client-side data: sort, page and select.</p></div><div id="atlas-grid-field" data-demo></div></section>
+      <section id="link-field" aria-labelledby="link-title"><div class="section-title"><div><p class="eyebrow">a!linkField · link functions</p><h2 id="link-title">Link field</h2></div><p>Safe, dynamic and resolved links.</p></div><div id="atlas-link-field" data-demo></div></section>
+
+      <section id="reference" class="panel" aria-labelledby="reference-title"><div class="panel-heading"><div><h2 id="reference-title">Property reference</h2><p>From the Appian 26.10 documentation. Grid scope: client-side data only. Record data, search box, refresh, export and pagingControls are not included.</p></div></div><div class="table-scroll"><table><caption class="visually-hidden">Layout, grid and link field parameters, defaults, and supported values</caption><thead><tr><th>Property / type</th><th>Default</th><th>Options &amp; behavior</th></tr></thead><tbody id="property-reference"></tbody></table></div></section>
+      <footer>Style library <span>04 / Layouts, grid &amp; links · Appian documentation 26.10</span></footer>
+    </main>
+  </div>
+</body>
+</html>

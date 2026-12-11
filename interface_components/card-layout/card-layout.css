@@ -1,0 +1,155 @@
+/*
+ * a!cardLayout analog. Values read from the Appian 26.9 Sites stylesheet (CardLayout,
+ * ContentLayout; 1rem = 14px): style backgrounds, heights, padding, margins, radii, shadow,
+ * border weights and colors, the 5px decorative bar and linked-card hover/focus.
+ * Estimates: the dark color-scheme card tints (scheme hex codes from the Appian "Sites color
+ * schemes" page), the light-on-dark token overrides for nested components, and the phone
+ * breakpoint (480px). Links inside cards need ../shared/appian-shared.css.
+ */
+.cl-card {
+  --cl-font-family: var(--appian-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  --cl-accent:   var(--appian-accent, #1d659c);
+  --cl-divider:  var(--appian-divider, #d4d4d4);
+  --cl-positive: var(--appian-positive, #117c00);
+  --cl-warn:     var(--appian-warn, #d97706);
+  --cl-negative: var(--appian-negative, #b2002c);
+  --cl-info: var(--appian-info, #115ebb);
+  --cl-bg: #fff;
+  --cl-color: inherit;
+  --cl-border-color: var(--cl-divider);
+  --cl-border-width: 1px;
+  --cl-bar-color: var(--cl-accent);
+  --cl-bar-size: 5px;
+  --cl-radius: 0px;
+  --cl-padding: 8px 12px;
+  --cl-height: auto;
+  --cl-focus: var(--cl-accent);
+  --cl-shadow: 0px 2px 8px 0.5px rgba(0, 0, 0, 0.04), 0px 1px 4px 0.25px rgba(0, 0, 0, 0.04);
+
+  --cl-space-none:      var(--appian-space-none, 0px);
+  --cl-space-even-less: var(--appian-space-even-less, 4px);
+  --cl-space-less:      var(--appian-space-less, 7px);
+  --cl-space-standard:  14px;
+  --cl-space-more:      var(--appian-space-more, 28px);
+  --cl-space-even-more: var(--appian-space-even-more, 56px);
+
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  min-height: var(--cl-height);
+  height: var(--cl-height);
+  margin: var(--cl-margin-above, 0px) 0 var(--cl-margin-below, 0px);
+  border: var(--cl-border-width) solid var(--cl-border-color);
+  border-radius: var(--cl-radius);
+  background: var(--cl-bg);
+  color: var(--cl-color);
+  font-family: var(--cl-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  font-size: 14px;
+  line-height: 1.4;
+}
+.cl-card[hidden] { display: none !important; }
+.cl-card[data-show-border="false"] { border-color: transparent; border-width: 0; }
+.cl-card[data-show-shadow="true"] { box-shadow: var(--cl-shadow); }
+.cl-contents {
+  box-sizing: border-box;
+  height: 100%;
+  padding: var(--cl-padding);
+  overflow: hidden auto;
+  border-radius: var(--cl-inner-radius);
+}
+/* Appian drops the bottom margin of the last field in a layout. */
+.cl-contents > :is(.rt-field, .af-field, .sbs-layout):last-child { margin-bottom: 0; }
+/* Style */
+.cl-card[data-style="TRANSPARENT"] { --cl-bg: transparent; }
+.cl-card[data-style="STANDARD"] { --cl-bg: var(--appian-surface, #f0f0f0); }
+.cl-card[data-style="STANDARD"][data-border-color="STANDARD"] { --cl-border-color: var(--appian-surface, #f0f0f0); }
+.cl-card[data-style="INFO"]     { --cl-bg: var(--appian-info-bg, #ebf4ff); }
+.cl-card[data-style="WARN"]     { --cl-bg: var(--appian-warn-bg, #fff5e6); }
+.cl-card[data-style="SUCCESS"]  { --cl-bg: var(--appian-positive-bg, #edf7ee); }
+.cl-card[data-style="ERROR"]    { --cl-bg: var(--appian-negative-bg, #fdedf0); }
+.cl-card[data-style="ACCENT"] { --cl-bg: var(--cl-accent); --cl-focus: #fff; --as-link-color: #fff; }
+.cl-card[data-style="CHARCOAL_SCHEME"] { --cl-bg: #242a2d; --cl-scheme-accent: #69afdc; }
+.cl-card[data-style="NAVY_SCHEME"] { --cl-bg: #1a2a3c; --cl-scheme-accent: #69afdc; }
+.cl-card[data-style="PLUM_SCHEME"] { --cl-bg: #232131; --cl-scheme-accent: #b388f4; }
+.cl-card[data-dark] {
+  --cl-color: #fff;
+  --cl-divider: #555;
+  --cl-positive: #83b96a;
+  --cl-warn: #fcb858;
+  --cl-negative: #ff8a8a;
+  --cl-info: #80b7ff;
+  --as-link-color: var(--cl-scheme-accent, #fff);
+}
+/* Light-on-dark overrides for nested library components (estimate, except --rt-standard and
+   --af-standard: #eee was measured on a live 26.9 site in a dark hex card). They are set on the
+   components themselves because each component declares its own token defaults. */
+.cl-card[data-dark] :is(.sl-section, .rt-field, .af-field, .col-layout) {
+  --sl-standard: #fff;
+  --sl-accent: var(--cl-scheme-accent, #fff);
+  --sl-divider-secondary: #555;
+  --rt-standard: #eee;
+  --rt-secondary: #ccc;
+  --rt-accent: var(--cl-scheme-accent, #fff);
+  --rt-instructions-color: #ccc;
+  --af-standard: #eee;
+  --af-instructions-color: #ccc;
+  --col-divider: #555;
+}
+
+/* Border */
+.cl-card[data-border-weight="MEDIUM"] { --cl-border-width: 2px; }
+.cl-card[data-border-weight="THICK"] { --cl-border-width: 3px; }
+.cl-card[data-border-color="ACCENT"] { --cl-border-color: var(--cl-accent); }
+.cl-card[data-border-color="POSITIVE"] { --cl-border-color: var(--cl-positive); }
+.cl-card[data-border-color="WARN"] { --cl-border-color: var(--cl-warn); }
+.cl-card[data-border-color="NEGATIVE"] { --cl-border-color: var(--cl-negative); }
+.cl-card[data-border-color="INFO"] { --cl-border-color: var(--cl-info); }
+
+/* Shape */
+.cl-card[data-shape="SEMI_ROUNDED"] { --cl-radius: 4px; }
+.cl-card[data-shape="ROUNDED"] { --cl-radius: 8px; }
+
+/* Height */
+.cl-card[data-height="EXTRA_SHORT"] { --cl-height: 60px; }
+.cl-card[data-height="SHORT"] { --cl-height: 120px; }
+.cl-card[data-height="SHORT_PLUS"] { --cl-height: 180px; }
+.cl-card[data-height="MEDIUM"] { --cl-height: 240px; }
+.cl-card[data-height="MEDIUM_PLUS"] { --cl-height: 300px; }
+.cl-card[data-height="TALL"] { --cl-height: 360px; }
+.cl-card[data-height="TALL_PLUS"] { --cl-height: 480px; }
+.cl-card[data-height="EXTRA_TALL"] { --cl-height: 600px; }
+
+/* Padding (phone values below 480px) */
+.cl-card[data-padding="NONE"] { --cl-padding: 0px; }
+.cl-card[data-padding="EVEN_LESS"] { --cl-padding: 4px 6px; }
+.cl-card[data-padding="STANDARD"] { --cl-padding: 18px 24px; }
+.cl-card[data-padding="MORE"] { --cl-padding: 32px; }
+.cl-card[data-padding="EVEN_MORE"] { --cl-padding: 64px; }
+@media (max-width: 480px) {
+  .cl-card[data-padding="STANDARD"] { --cl-padding: 12px 14px; }
+  .cl-card[data-padding="MORE"] { --cl-padding: 20px; }
+  .cl-card[data-padding="EVEN_MORE"] { --cl-padding: 40px; }
+}
+
+/* Decorative bar */
+.cl-bar { position: absolute; background: var(--cl-bar-color); pointer-events: none; }
+.cl-card[data-bar="NONE"] > .cl-bar { display: none; }
+.cl-card[data-bar="TOP"] { padding-top: var(--cl-bar-size); }
+.cl-card[data-bar="BOTTOM"] { padding-bottom: var(--cl-bar-size); }
+.cl-card[data-bar="START"] { padding-inline-start: var(--cl-bar-size); }
+.cl-card[data-bar="END"] { padding-inline-end: var(--cl-bar-size); }
+.cl-card[data-bar="TOP"] > .cl-bar { top: 0; left: 0; right: 0; height: var(--cl-bar-size); border-radius: var(--cl-inner-radius) var(--cl-inner-radius) 0 0; }
+.cl-card[data-bar="BOTTOM"] > .cl-bar { bottom: 0; left: 0; right: 0; height: var(--cl-bar-size); border-radius: 0 0 var(--cl-inner-radius) var(--cl-inner-radius); }
+.cl-card[data-bar="START"] > .cl-bar { top: 0; bottom: 0; inset-inline-start: 0; width: var(--cl-bar-size); border-start-start-radius: var(--cl-inner-radius); border-end-start-radius: var(--cl-inner-radius); }
+.cl-card[data-bar="END"] > .cl-bar { top: 0; bottom: 0; inset-inline-end: 0; width: var(--cl-bar-size); border-start-end-radius: var(--cl-inner-radius); border-end-end-radius: var(--cl-inner-radius); }
+.cl-card { --cl-inner-radius: max(0px, calc(var(--cl-radius) - var(--cl-border-width))); }
+.cl-card[data-bar-color="POSITIVE"] { --cl-bar-color: var(--cl-positive); }
+.cl-card[data-bar-color="WARN"] { --cl-bar-color: var(--cl-warn); }
+.cl-card[data-bar-color="NEGATIVE"] { --cl-bar-color: var(--cl-negative); }
+.cl-card[data-bar-color="INFO"] { --cl-bar-color: var(--cl-info); }
+
+/* Linked card */
+.cl-card[data-link] { cursor: pointer; }
+.cl-card[data-link]:hover { outline: 1px solid var(--cl-accent); outline-offset: 1px; box-shadow: none; }
+.cl-card[data-link][data-show-border="true"]:not([data-dark]):hover { --cl-border-color: var(--cl-accent); }
+.cl-card[data-link]:focus-visible { outline: 2px solid var(--cl-focus); outline-offset: 0; }

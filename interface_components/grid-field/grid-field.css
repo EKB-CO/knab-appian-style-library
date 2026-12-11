@@ -1,0 +1,214 @@
+/*
+ * a!gridField (read-only grid) analog. Values read from the Appian 26.9 Sites stylesheet
+ * (PagingGridLayout / GridField; 1rem = 14px): separate-border table, cell padding (DENSE),
+ * #eee row and cell borders, 600 header weight, sortable header hover ring, shaded rows,
+ * row highlight colors, empty-message row, fixed heights and column background colors.
+ * Estimates: fixed column widths, relative column widths (percent of the table), STANDARD paging
+ * footer layout and buttons, ROW_COUNT first/last page buttons, selection count text,
+ * selection-required message and the checkbox look.
+ * Measured on a live Appian 26.9 site (record-data grid, LIGHT): 1px transparent table border;
+ * sortable header padding-right 18px with a 14px long-arrow icon 2px from the end, centred;
+ * toolbar: search area up to 510px wide with 10px below, 34px input (6px 8px 6px 25px padding,
+ * #ddd border, 13px #6b6b6b search icon 8px in), 3px before the SMALL OUTLINE "Search" button,
+ * SMALL SECONDARY icon-only refresh button at the end, 10px between the areas;
+ * ROW_COUNT footer: 38px tall, 4px 10px padding, #eee top border, right-aligned "<b>N</b> items"
+ * (14px/22px) 10px from the end.
+ * Needs shared/appian-shared.css, icons/icons.css and (for the toolbar)
+ * button-array-layout/button-array-layout.css.
+ */
+.gf-field {
+  --gf-accent:            var(--appian-accent, #1d659c);
+  --gf-text:              var(--appian-standard, #222);
+  --gf-instructions:      var(--appian-instructions, #666);
+  --gf-secondary:         var(--appian-secondary, #6b6b6b);
+  --gf-disabled:          #999;
+  --gf-muted:             #bbb;
+  --gf-border: #eee;
+  --gf-header-weight: 600;
+  --gf-cell-padding: 10px;
+  --gf-hover: rgba(29, 101, 156, 0.08);
+  --gf-shade: rgba(231, 231, 231, 0.2);
+  --gf-selected-bg: var(--gf-accent);
+  --gf-selected-color: #fff;
+  --gf-subtle-selected-bg: rgba(29, 101, 156, 0.12);
+  --gf-height: auto;
+}
+.gf-field[data-spacing="DENSE"] { --gf-cell-padding: 5px 9px; }
+
+.gf-toolbar { display: flex; justify-content: flex-end; min-height: 0; color: var(--gf-instructions); font-size: 13px; }
+.gf-toolbar:empty { display: none; }
+.gf-selection-count { padding: 0 0 6px; }
+.gf-toolbar[data-tools] { align-items: flex-start; gap: 10px; justify-content: flex-start; }
+.gf-toolbar[data-tools] > .gf-selection-count { margin-inline-start: auto; align-self: center; padding: 0; }
+.gf-search { display: flex; flex: 1 1 0%; align-items: center; min-width: 0; max-width: 510px; margin-bottom: 10px; }
+.gf-search-input { position: relative; flex: 1 1 0%; min-width: 0; padding-inline-end: 3px; }
+.gf-search-input input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 34px;
+  margin: 0;
+  padding: 6px 8px 6px 25px;
+  border: 1px solid #ddd;
+  border-radius: 0;
+  background: #fff;
+  color: #222;
+  font: inherit;
+  font-size: 14px;
+  line-height: 20px;
+}
+.gf-search-input input:focus { outline: none; border-color: var(--gf-accent); }
+/* Italic seen on the live page; the colour is an estimate. */
+.gf-search-input input::placeholder { color: var(--gf-instructions); font-style: italic; opacity: 1; }
+.gf-search-input .gf-search-icon { position: absolute; top: 10.5px; left: 8px; width: 13px; height: 13px; fill: var(--gf-secondary); pointer-events: none; }
+.gf-toolbar .bal-layout { flex: none; margin: 0; }
+.gf-toolbar .bw-btn { margin-block: 0; }
+.gf-refresh { margin-inline-start: auto !important; }
+
+.gf-scroll { max-width: 100%; overflow-x: auto; }
+.gf-field:not([data-height="AUTO"]) .gf-scroll { height: var(--gf-height); overflow-y: auto; }
+.gf-field[data-height="SHORT"] { --gf-height: 141px; }
+.gf-field[data-height="SHORT_PLUS"] { --gf-height: 226px; }
+.gf-field[data-height="MEDIUM"] { --gf-height: 307px; }
+.gf-field[data-height="MEDIUM_PLUS"] { --gf-height: 471px; }
+.gf-field[data-height="TALL"] { --gf-height: 636px; }
+.gf-field[data-height="TALL_PLUS"] { --gf-height: 877px; }
+.gf-field[data-height="EXTRA_TALL"] { --gf-height: 1119px; }
+.gf-field:not([data-height="AUTO"]) .gf-table thead th { position: sticky; top: 0; z-index: 1; background: #fff; }
+
+.gf-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 14px;
+  color: var(--gf-text);
+}
+.gf-table th,
+.gf-table td {
+  padding: var(--gf-cell-padding);
+  max-width: 300px;
+  vertical-align: middle;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.gf-table thead th { font-weight: var(--gf-header-weight); }
+.gf-table tbody th { font-weight: inherit; }
+.gf-table tbody > tr > * { border-top: 1px solid var(--gf-border); }
+.gf-field[data-border-style="STANDARD"] .gf-table tr > * + * { border-left: 1px solid var(--gf-border); }
+.gf-field[data-border-style="STANDARD"] .gf-table,
+.gf-field[data-border-style="LIGHT_WITH_OUTER_BORDERS"] .gf-table { border: 1px solid var(--gf-border); }
+.gf-field[data-border-style="LIGHT"] .gf-table { border: 1px solid transparent; }
+.gf-field[data-border-style="LIGHT"] .gf-table tbody > tr:last-child > * { border-bottom: 1px solid var(--gf-border); }
+.gf-field[data-border-style="LIGHT"][data-paging="ROW_COUNT"] .gf-table tbody > tr:last-child > * { border-bottom: 0; }
+
+.gf-table [data-align="CENTER"] { text-align: center; }
+.gf-table [data-align="END"] { text-align: end; }
+
+/* Column widths */
+.gf-table col[data-width="ICON"] { width: 40px; }
+.gf-table col[data-width="ICON_PLUS"] { width: 60px; }
+.gf-table col[data-width="NARROW"] { width: 100px; }
+.gf-table col[data-width="NARROW_PLUS"] { width: 140px; }
+.gf-table col[data-width="MEDIUM"] { width: 200px; }
+.gf-table col[data-width="MEDIUM_PLUS"] { width: 260px; }
+.gf-table col[data-width="WIDE"] { width: 360px; }
+.gf-table col.gf-select-col { width: 36px; }
+
+/* Column backgrounds */
+.gf-table td[data-background="STANDARD"] { background: var(--appian-surface, #f0f0f0); }
+.gf-table td[data-background="SUCCESS"]  { background: var(--appian-positive-bg, #edf7ee); }
+.gf-table td[data-background="ERROR"]    { background: var(--appian-negative-bg, #fdedf0); }
+.gf-table td[data-background="WARN"]     { background: var(--appian-warn-bg, #fff5e6); }
+.gf-table td[data-background="INFO"]     { background: var(--appian-info-bg, #ebf4ff); }
+.gf-table td[data-background="ACCENT"]   { background: var(--gf-accent); color: #fff; --as-link-color: #fff; }
+.gf-table td[data-dark] { color: #fff; --as-link-color: #fff; }
+
+/* Sorting */
+.gf-table th.gf-sortable { position: relative; padding-inline-end: 18px; cursor: pointer; }
+.gf-sort {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  vertical-align: middle;
+  cursor: pointer;
+}
+.gf-table th.gf-sortable:hover,
+.gf-table th.gf-sortable:focus-within { box-shadow: inset 0 0 0 1px var(--gf-accent); background: var(--gf-hover); }
+.gf-sort:focus-visible { outline: none; }
+.gf-table .gf-sort-arrow {
+  position: absolute;
+  top: calc(50% - 8px);
+  right: 2px;
+  width: 14px;
+  height: 14px;
+  fill: var(--gf-accent);
+}
+
+/* Rows */
+.gf-field[data-shade="true"] .gf-table tbody > tr:nth-child(odd):not([data-selected]) > * { background-color: var(--gf-shade); }
+.gf-field[data-selectable="true"] .gf-table tbody > tr.gf-row:not([data-disabled]):not([data-selected]):hover > * { background-color: var(--gf-hover); }
+.gf-field[data-selection-style="ROW_HIGHLIGHT"] .gf-table tbody > tr[data-selected] > * { background: var(--gf-selected-bg); color: var(--gf-selected-color); --as-link-color: var(--gf-selected-color); }
+.gf-field[data-selection-style="CHECKBOX_SUBTLE_HIGHLIGHT"] .gf-table tbody > tr[data-selected] > *,
+.gf-field[data-selection-style="SUBTLE_HIGHLIGHT"] .gf-table tbody > tr[data-selected] > * { background: var(--gf-subtle-selected-bg); }
+.gf-table tr.gf-row:has(.gf-select-cell input:focus-visible) { outline: 2px solid var(--gf-accent); outline-offset: -2px; }
+.gf-field[data-selection-style="ROW_HIGHLIGHT"] tr.gf-row:not([data-disabled]),
+.gf-field[data-selection-style="SUBTLE_HIGHLIGHT"] tr.gf-row:not([data-disabled]) { cursor: pointer; }
+.gf-table tr[data-disabled] { color: var(--gf-disabled); }
+.gf-select-cell { width: 36px; text-align: center !important; }
+.gf-select-cell input { width: 16px; height: 16px; margin: 0; accent-color: var(--gf-accent); cursor: pointer; }
+.gf-select-cell input:disabled { cursor: not-allowed; }
+.gf-field[data-selection-style="ROW_HIGHLIGHT"] .gf-select-col,
+.gf-field[data-selection-style="SUBTLE_HIGHLIGHT"] .gf-select-col { width: 0; }
+.gf-field[data-selection-style="ROW_HIGHLIGHT"] .gf-select-cell,
+.gf-field[data-selection-style="SUBTLE_HIGHLIGHT"] .gf-select-cell {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  border: 0 !important;
+}
+.gf-empty td { height: 80px; text-align: center; color: var(--gf-instructions); }
+
+/* Content inside cells */
+.gf-table td .af-field { margin-bottom: 0; }
+.gf-table td .lf-field[data-align="LEFT"] .lf-links { text-align: inherit; justify-content: inherit; }
+
+/* Paging footer */
+.gf-footer { display: flex; justify-content: flex-end; align-items: center; gap: 4px; padding: 8px 0 0; font-size: 13px; color: var(--gf-instructions); }
+.gf-footer[hidden] { display: none; }
+.gf-field[data-paging="ROW_COUNT"] .gf-footer {
+  box-sizing: border-box;
+  min-height: 38px;
+  padding: 4px 20px 4px 10px;
+  border-top: 1px solid var(--gf-border);
+  color: var(--gf-text);
+}
+.gf-count { display: inline-block; min-height: 20px; margin: 0 2px; font-size: 14px; line-height: 22px; vertical-align: middle; }
+.gf-count strong { font-weight: 700; }
+.gf-page-range { padding: 0 6px; font-weight: 600; color: var(--gf-text); }
+.gf-page-button {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--gf-accent);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+.gf-page-button:hover:not(:disabled) { background: var(--gf-hover); }
+.gf-page-button:focus-visible { outline: 2px solid var(--gf-accent); outline-offset: 1px; }
+.gf-page-button:disabled { color: var(--gf-muted); cursor: default; }

@@ -1,0 +1,210 @@
+/*
+ * a!richTextDisplayField analog. Sizes, line heights, spacing and colors are the default-theme
+ * values read from the Appian 26.9 Sites stylesheet (FieldLayout, SizedText, ColorText rules;
+ * 1rem = 14px). Branded sites differ: override the --rt-* tokens. Font: "Open Sans" (load e.g.
+ * @fontsource/open-sans), Arial fallback. Estimates: the tooltip popup, links, images and lists.
+ * Rich text icons, the help icon and indicator images also need icons/icons.css (indicator
+ * images also need Font Awesome Free 6).
+ */
+.rt-field {
+  --rt-font-family:         var(--appian-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  --rt-accent:              var(--appian-accent, #1d659c);
+  --rt-standard:            var(--appian-standard, #222);
+  --rt-secondary:           var(--appian-secondary, #6b6b6b);
+  --rt-positive:            var(--appian-positive, #117c00);
+  --rt-negative:            var(--appian-negative, #b2002c);
+  --rt-warn:                var(--appian-warn, #d97706);
+  --rt-label-color:         var(--rt-standard);
+  --rt-label-weight:        700;
+  --rt-instructions-color:  var(--appian-instructions, #666);
+  --rt-instructions-size:   13px;
+  --rt-adjacent-label-width: 30%;
+  --rt-column-gap:          16px;
+  --rt-image-size:          1.25em;
+  --rt-list-indent:         1.6em;
+  --rt-tooltip-background:  var(--appian-standard, #222);
+  --rt-tooltip-color:       #fff;
+  --rt-focus:               var(--appian-accent, #1d659c);
+
+  --rt-space-none:          var(--appian-space-none, 0px);
+  --rt-space-even-less:     var(--appian-space-even-less, 4px);
+  --rt-space-less:          var(--appian-space-less, 7px);
+  --rt-space-standard:      var(--appian-space-standard, 10px);
+  --rt-space-more:          var(--appian-space-more, 28px);
+  --rt-space-even-more:     var(--appian-space-even-more, 56px);
+
+  --rt-size-small: 12px;
+  --rt-size-standard: 14px;
+  --rt-size-medium: 17px;
+  --rt-size-medium-plus: 24px;
+  --rt-size-large: 32px;
+  --rt-size-large-plus: 52px;
+  --rt-size-extra-large: 72px;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  position: relative;
+  margin: var(--rt-margin-above, 0px) 0 var(--rt-margin-below, var(--rt-space-standard));
+  font-family: var(--rt-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  font-size: var(--rt-size-standard);
+  line-height: 1.4;
+  color: var(--rt-standard);
+  text-align: start;
+}
+.rt-field[hidden] { display: none; }
+
+/* Label */
+.rt-label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  color: var(--rt-label-color);
+  font-weight: var(--rt-label-weight);
+  overflow-wrap: anywhere;
+}
+.rt-field[data-label-position="ABOVE"] > .rt-label { padding-bottom: 6px; }
+/* Appian keeps the 6px label gap when an ABOVE label is empty. */
+.rt-field[data-label-position="ABOVE"] > .rt-body:first-child { padding-top: 6px; }
+.rt-field[data-label-position="ADJACENT"],
+.rt-field[data-label-position="JUSTIFIED"] {
+  grid-template-columns: minmax(0, var(--rt-adjacent-label-width)) minmax(0, 1fr);
+  column-gap: var(--rt-column-gap);
+  align-items: start;
+}
+.rt-field[data-label-position="JUSTIFIED"] > .rt-label { justify-content: flex-end; text-align: end; }
+.rt-body { grid-column: -2 / -1; min-width: 0; }
+@media (max-width: 480px) {
+  .rt-field[data-label-position="ADJACENT"],
+  .rt-field[data-label-position="JUSTIFIED"] { grid-template-columns: minmax(0, 1fr); }
+  .rt-field[data-label-position="JUSTIFIED"] > .rt-label { justify-content: flex-start; text-align: start; }
+}
+
+/* Help tooltip: Appian's question-circle glyph, 14px, accent color */
+.rt-help { position: relative; display: inline-flex; flex: none; font-weight: 400; }
+.rt-help-button {
+  display: inline-grid;
+  place-items: center;
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--rt-accent);
+  font: 700 14px/1 var(--rt-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  cursor: help;
+}
+.rt-help-button > svg { display: block; width: 1em; height: 1em; fill: currentColor; }
+.rt-help-button:focus-visible { outline: 2px solid var(--rt-focus); outline-offset: 2px; }
+.rt-help-tip {
+  display: none;
+  position: absolute;
+  z-index: 10;
+  top: calc(100% + 6px);
+  left: -8px;
+  width: max-content;
+  max-width: min(280px, 80vw);
+  padding: 8px 10px;
+  border-radius: 4px;
+  background: var(--rt-tooltip-background);
+  color: var(--rt-tooltip-color);
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.rt-help:not([data-dismissed]):hover > .rt-help-tip,
+.rt-help:not([data-dismissed]):focus-within > .rt-help-tip { display: block; }
+
+/* Value */
+.rt-value { min-width: 0; overflow-wrap: anywhere; }
+.rt-paragraph { margin: 0; }
+.rt-line { min-height: 1.4em; }
+.rt-line:empty::before { content: "\200b"; }
+.rt-field[data-align="LEFT"] .rt-paragraph { text-align: left; }
+.rt-field[data-align="CENTER"] .rt-paragraph { text-align: center; }
+.rt-field[data-align="RIGHT"] .rt-paragraph { text-align: right; }
+.rt-field[data-prevent-wrapping] .rt-line {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow-wrap: normal;
+}
+
+.rt-instructions {
+  margin-top: 8px;
+  color: var(--rt-instructions-color);
+  font-size: var(--rt-instructions-size);
+  line-height: 1.3077;
+  overflow-wrap: anywhere;
+}
+
+/* a!richTextItem */
+.rt-item[data-size="SMALL"] { font-size: var(--rt-size-small); }
+.rt-item[data-size="STANDARD"] { font-size: var(--rt-size-standard); }
+.rt-item[data-size="MEDIUM"] { font-size: var(--rt-size-medium); }
+.rt-item[data-size="MEDIUM_PLUS"] { font-size: var(--rt-size-medium-plus); line-height: 1.3; }
+.rt-item[data-size="LARGE"] { font-size: var(--rt-size-large); line-height: 1.2; }
+.rt-item[data-size="LARGE_PLUS"] { font-size: var(--rt-size-large-plus); line-height: 1.15; }
+.rt-item[data-size="EXTRA_LARGE"] { font-size: var(--rt-size-extra-large); line-height: 1.1; }
+.rt-item[data-color="STANDARD"] { color: var(--rt-standard); }
+.rt-item[data-color="ACCENT"] { color: var(--rt-accent); }
+.rt-item[data-color="POSITIVE"] { color: var(--rt-positive); }
+.rt-item[data-color="NEGATIVE"] { color: var(--rt-negative); }
+.rt-item[data-color="WARN"] { color: var(--rt-warn); }
+.rt-item[data-color="SECONDARY"] { color: var(--rt-secondary); }
+.rt-item[data-color="HEX"] { color: var(--rt-item-color); }
+.rt-item[data-weight="LIGHT"] { font-weight: 300; }
+.rt-item[data-weight="PLAIN"] { font-weight: 400; }
+.rt-item[data-weight="SEMI_BOLD"] { font-weight: 600; }
+.rt-item[data-weight="STRONG"] { font-weight: 700; }
+.rt-item[data-emphasis] { font-style: italic; }
+.rt-item[data-decoration="UNDERLINE"] { text-decoration-line: underline; }
+.rt-item[data-decoration="STRIKETHROUGH"] { text-decoration-line: line-through; }
+.rt-item[data-decoration="UNDERLINE STRIKETHROUGH"] { text-decoration-line: underline line-through; }
+
+/* Links (a!safeLink, a!dynamicLink) */
+.rt-link {
+  color: var(--rt-accent);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.rt-link[data-link-style="STANDALONE"] { text-decoration: none; }
+.rt-link[data-link-style="STANDALONE"]:hover { text-decoration: underline; }
+button.rt-link {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  line-height: inherit;
+  text-align: inherit;
+}
+.rt-link:focus-visible { outline: 2px solid var(--rt-focus); outline-offset: 1px; border-radius: 2px; }
+
+/* a!richTextIcon (icons/icons.css): STANDARD icons follow the surrounding text size */
+.rt-value .ai-icon[data-size="STANDARD"] { --ai-icon-size: 1em; }
+
+/* a!richTextImage: icon-sized, inline */
+img.rt-image {
+  display: inline-block;
+  width: auto;
+  height: var(--rt-image-size);
+  max-width: 100%;
+  vertical-align: text-bottom;
+  object-fit: contain;
+}
+.ai-indicator.rt-image { vertical-align: text-bottom; }
+
+/* Lists */
+.rt-list { margin: 0; padding-inline-start: var(--rt-list-indent); text-align: start; }
+.rt-list[data-marker="decimal"] { list-style-type: decimal; }
+.rt-list[data-marker="lower-alpha"] { list-style-type: lower-alpha; }
+.rt-list[data-marker="lower-roman"] { list-style-type: lower-roman; }
+.rt-list[data-marker="disc"] { list-style-type: disc; }
+.rt-list[data-marker="circle"] { list-style-type: circle; }
+.rt-list[data-marker="square"] { list-style-type: square; }
+.rt-list > li { min-width: 0; }

@@ -1,0 +1,81 @@
+/*
+ * a!stampField analog. Values measured on a live Appian 26.9 site and its stylesheet
+ * (StampWidget; 1rem = 14px): wrapper clips overflow; the stamp is an inline-flex, centered,
+ * border-box square with a border in the background color, sized EXTRA_TINY 26px / TINY 40px /
+ * SMALL 60px / MEDIUM 85px / LARGE 140px with borders 1/2/3/4/5px; the contents keep a 2px
+ * transparent border; ROUNDED 50%, SEMI_ROUNDED 4px, SQUARED 0; TRANSPARENT has a black border;
+ * a TINY icon is 21px and white on ACCENT.
+ * Estimates: icon sizes other than TINY, text sizes and weight, and STANDARD content color on
+ * SECONDARY and TRANSPARENT backgrounds. Icons need icons/icons.css.
+ */
+.sf-wrapper {
+  min-width: 0;
+  overflow: hidden;
+  font-size: 0;
+  line-height: 0;
+  text-align: start;
+}
+.sf-field[data-align="CENTER"] .sf-wrapper { text-align: center; }
+.sf-field[data-align="END"] .sf-wrapper { text-align: end; }
+
+.sf-stamp {
+  --sf-accent:    var(--appian-accent, #1d659c);
+  --sf-positive:  var(--appian-positive, #117c00);
+  --sf-negative:  var(--appian-negative, #b2002c);
+  --sf-warn:      var(--appian-warn, #d97706);
+  --sf-secondary: var(--appian-secondary, #666);
+
+  --sf-size: 85px;
+  --sf-border: 4px;
+  --sf-icon: 45px;
+  --sf-text: 24px;
+  --sf-background: var(--sf-accent);
+  --sf-content: #fff;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: var(--sf-size);
+  height: var(--sf-size);
+  border: var(--sf-border) solid var(--sf-background);
+  border-radius: 50%;
+  background: var(--sf-background);
+  color: var(--sf-content);
+  overflow: hidden;
+  text-align: center;
+  vertical-align: middle;
+}
+.sf-stamp[data-size="EXTRA_TINY"] { --sf-size: 26px; --sf-border: 1px; --sf-icon: 13px; --sf-text: 9px; }
+.sf-stamp[data-size="TINY"] { --sf-size: 40px; --sf-border: 2px; --sf-icon: 21px; --sf-text: 12px; }
+.sf-stamp[data-size="SMALL"] { --sf-size: 60px; --sf-border: 3px; --sf-icon: 32px; --sf-text: 17px; }
+.sf-stamp[data-size="LARGE"] { --sf-size: 140px; --sf-border: 5px; --sf-icon: 74px; --sf-text: 40px; }
+.sf-stamp[data-shape="SEMI_ROUNDED"] { border-radius: 4px; }
+.sf-stamp[data-shape="SQUARED"] { border-radius: 0; }
+
+.sf-stamp[data-background="POSITIVE"]    { --sf-background: var(--sf-positive); }
+.sf-stamp[data-background="NEGATIVE"]    { --sf-background: var(--sf-negative); }
+.sf-stamp[data-background="WARN"]        { --sf-background: var(--sf-warn); }
+.sf-stamp[data-background="SECONDARY"]   { --sf-background: #ddd; }
+.sf-stamp[data-background="TRANSPARENT"] { --sf-background: transparent; border-color: #000; }
+.sf-stamp[data-light]                    { --sf-content: var(--appian-standard, #222); }
+.sf-stamp[data-content="ACCENT"]         { --sf-content: var(--sf-accent); }
+.sf-stamp[data-content="POSITIVE"]       { --sf-content: var(--sf-positive); }
+.sf-stamp[data-content="NEGATIVE"]       { --sf-content: var(--sf-negative); }
+.sf-stamp[data-content="WARN"]           { --sf-content: var(--sf-warn); }
+.sf-stamp[data-content="SECONDARY"]      { --sf-content: var(--sf-secondary); }
+
+.sf-contents {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  border: 2px solid transparent;
+  border-radius: inherit;
+  white-space: nowrap;
+}
+.sf-contents > .ai-svg { width: var(--sf-icon); height: var(--sf-icon); vertical-align: 0; fill: currentColor; }
+.sf-text { font-family: var(--af-font-family, "Open Sans", Arial, Helvetica, sans-serif); font-size: var(--sf-text); font-weight: 600; line-height: 1.2; }

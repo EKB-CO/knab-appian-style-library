@@ -1,0 +1,92 @@
+/*
+ * a!imageField analog.
+ * Size max-width × max-height pairs from Appian 26.10 documentation:
+ *   ICON 20×20, ICON_PLUS 40×40, TINY 60×120, EXTRA_SMALL 80×160, SMALL 100×200,
+ *   SMALL_PLUS 150×300, MEDIUM 200×400 (default), MEDIUM_PLUS 300×500,
+ *   LARGE 400×600, LARGE_PLUS 600×800, EXTRA_LARGE 800×1000, GALLERY 240×80.
+ *   FIT fills container width.
+ * --imf-gap: estimate (8px) based on Appian design patterns.
+ * --imf-avatar-radius: 50% confirmed from docs ("cropped in a circle").
+ * Override --imf-* tokens on .imf-field or an ancestor to theme.
+ */
+.imf-field {
+  --imf-gap: 8px;
+  --imf-avatar-radius: 50%;
+}
+
+/* Images row: flex wrap */
+.imf-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--imf-gap);
+  align-items: flex-start;
+}
+
+.imf-field[data-align="CENTER"] .imf-images { justify-content: center; }
+.imf-field[data-align="END"]    .imf-images { justify-content: flex-end; }
+
+/* Individual image defaults (MEDIUM) */
+.imf-img {
+  display: block;
+  max-width: 200px;
+  max-height: 400px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Per-size constraints */
+.imf-field[data-size="ICON"]        .imf-img { max-width: 20px;   max-height: 20px; }
+.imf-field[data-size="ICON_PLUS"]   .imf-img { max-width: 40px;   max-height: 40px; }
+.imf-field[data-size="TINY"]        .imf-img { max-width: 60px;   max-height: 120px; }
+.imf-field[data-size="EXTRA_SMALL"] .imf-img { max-width: 80px;   max-height: 160px; }
+.imf-field[data-size="SMALL"]       .imf-img { max-width: 100px;  max-height: 200px; }
+.imf-field[data-size="SMALL_PLUS"]  .imf-img { max-width: 150px;  max-height: 300px; }
+.imf-field[data-size="MEDIUM_PLUS"] .imf-img { max-width: 300px;  max-height: 500px; }
+.imf-field[data-size="LARGE"]       .imf-img { max-width: 400px;  max-height: 600px; }
+.imf-field[data-size="LARGE_PLUS"]  .imf-img { max-width: 600px;  max-height: 800px; }
+.imf-field[data-size="EXTRA_LARGE"] .imf-img { max-width: 800px;  max-height: 1000px; }
+
+/* FIT: fills container width, natural height */
+.imf-field[data-size="FIT"] .imf-images { flex-direction: column; }
+.imf-field[data-size="FIT"] .imf-img {
+  max-width: 100%;
+  max-height: none;
+  width: 100%;
+  height: auto;
+}
+
+/* GALLERY: fixed-size grid tiles (240×80) */
+.imf-field[data-size="GALLERY"] .imf-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 240px);
+}
+.imf-field[data-size="GALLERY"] .imf-img {
+  max-width: none;
+  max-height: none;
+  width: 240px;
+  height: 80px;
+  object-fit: cover;
+}
+
+/* AVATAR: circular crop, fixed square */
+.imf-field[data-style="AVATAR"]                              { --imf-square: 200px; }
+.imf-field[data-style="AVATAR"][data-size="ICON"]           { --imf-square: 20px; }
+.imf-field[data-style="AVATAR"][data-size="ICON_PLUS"]      { --imf-square: 40px; }
+.imf-field[data-style="AVATAR"][data-size="TINY"]           { --imf-square: 60px; }
+.imf-field[data-style="AVATAR"][data-size="EXTRA_SMALL"]    { --imf-square: 80px; }
+.imf-field[data-style="AVATAR"][data-size="SMALL"]          { --imf-square: 100px; }
+.imf-field[data-style="AVATAR"][data-size="SMALL_PLUS"]     { --imf-square: 150px; }
+.imf-field[data-style="AVATAR"][data-size="MEDIUM_PLUS"]    { --imf-square: 300px; }
+.imf-field[data-style="AVATAR"][data-size="LARGE"]          { --imf-square: 400px; }
+.imf-field[data-style="AVATAR"][data-size="LARGE_PLUS"]     { --imf-square: 600px; }
+.imf-field[data-style="AVATAR"][data-size="EXTRA_LARGE"]    { --imf-square: 800px; }
+
+.imf-field[data-style="AVATAR"] .imf-img {
+  border-radius: var(--imf-avatar-radius);
+  object-fit: cover;
+  max-width: none;
+  max-height: none;
+  width: var(--imf-square, 200px);
+  height: var(--imf-square, 200px);
+}

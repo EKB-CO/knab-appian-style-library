@@ -1,0 +1,71 @@
+/*
+ * a!dateTimeField analog.
+ * CSS token values measured from live Appian 26.10 default theme.
+ * Override --dtm-* tokens on .dtm-field or an ancestor to theme.
+ */
+.dtm-field {
+  --dtm-border-color:        var(--af-input-border, #bdbdbd);
+  --dtm-border-radius:       var(--af-input-radius, 4px);
+  --dtm-height:              var(--af-input-height, 32px);
+  --dtm-padding:             0 8px;
+  --dtm-font-size:           var(--af-input-font-size, 14px);
+  --dtm-bg:                  var(--af-input-bg, #fff);
+  --dtm-color:               var(--af-standard, #222);
+  --dtm-focus-border-color:  var(--af-focus, #1d659c);
+  --dtm-disabled-bg:         var(--af-input-disabled-bg, #f4f4f4);
+  --dtm-disabled-color:      var(--af-input-disabled-color, #767676);
+  --dtm-disabled-border:     var(--af-input-disabled-border, #d0d0d0);
+  --dtm-readonly-bg:         var(--af-input-readonly-bg, #f9f9f9);
+  --dtm-error-border-color:  var(--af-negative, #b2002c);
+  --dtm-placeholder-color:   var(--af-input-placeholder, #9e9e9e);
+}
+
+.dtm-field input[type="datetime-local"] {
+  display: block;
+  width: 100%;
+  height: var(--dtm-height);
+  padding: var(--dtm-padding);
+  border: 1px solid var(--dtm-border-color);
+  border-radius: var(--dtm-border-radius);
+  background: var(--dtm-bg);
+  color: var(--dtm-color);
+  font: var(--dtm-font-size) / 1.4 var(--af-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  box-sizing: border-box;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  /* Allow the native datetime picker control icon on the right */
+  padding-right: 36px;
+}
+
+.dtm-field input[type="datetime-local"]::placeholder { color: var(--dtm-placeholder-color); /* measured: false */ }
+
+.dtm-field input[type="datetime-local"]:focus {
+  border-color: var(--dtm-focus-border-color); /* measured: shared-accent */
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--dtm-focus-border-color) 25%, transparent);
+}
+
+.dtm-field input[type="datetime-local"]:disabled {
+  background: var(--dtm-disabled-bg);
+  color: var(--dtm-disabled-color);
+  border-color: var(--dtm-disabled-border);
+  cursor: not-allowed;
+}
+
+.dtm-field input[type="datetime-local"][readonly] {
+  background: var(--dtm-readonly-bg);
+  cursor: default;
+  pointer-events: none;
+}
+
+.dtm-field[data-invalid] input[type="datetime-local"] {
+  border-color: var(--dtm-error-border-color);
+}
+
+.dtm-messages { margin-top: 4px; }
+.dtm-message {
+  color: var(--af-negative, #b2002c);
+  font-size: 12px;
+  line-height: 1.4;
+  margin: 0 0 2px;
+}

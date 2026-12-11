@@ -1,0 +1,1167 @@
+{
+  "$comment": "Machine-readable component index for migration tooling. Paths are relative to this folder.",
+  "library": "appian-style-library",
+  "version": "0.1.0",
+  "appianDocumentationVersion": "26.10",
+  "angular": {
+    "minVersion": "18.0",
+    "verifiedWith": [
+      "18.2 (AOT compile, strictTemplates)",
+      "22.3 (Vitest unit tests)"
+    ],
+    "installPath": "src/app/shared/appian-style-library/",
+    "installRule": "Copy each component's angularFiles to installPath + folder + '/' + file, mirroring this library's folder structure (components import each other by relative path, e.g. ../../../icons). Install every dependsOn component (matched by id) too. Never edit copied files; re-copy to upgrade. Theme by overriding the component's CSS tokens (--sl-*, --ai-*, --rt-*, --af-*, --cl-*, --col-*, --hcl-*, --gf-*, --sbs-*, --bal-*, --bw-*, --sf-*, --as-link-color) in src/styles.scss."
+  },
+  "globalDependencies": [
+    "@fontsource/open-sans/300.css",
+    "@fontsource/open-sans/400.css",
+    "@fontsource/open-sans/400-italic.css",
+    "@fontsource/open-sans/600.css",
+    "@fontsource/open-sans/700.css"
+  ],
+  "conversion": {
+    "$comment": "How to turn a SAIL interface into Angular with these components. See README 'Converting a SAIL interface'.",
+    "example": {
+      "sail": "AD_test_section_layout (a!sectionLayout + a!richTextDisplayField)",
+      "angular": "examples/ad-test-section-layout/angular/ad-test-section-layout.component.ts",
+      "vanilla": "examples/ad-test-section-layout/index.html"
+    },
+    "expressionMapping": {
+      "ri!name": "input() on the page component (or a value loaded by the page's service)",
+      "local!name": "signal() for state, computed() for derived values",
+      "a!defaultValue(value, default)": "value, or default when value is null, empty text or an empty list",
+      "if(condition, a, b)": "ternary in TypeScript, or @if / @else in the template",
+      "a!forEach(items, expression)": "@for (item of items; track ...) in the template, or items.map() in TypeScript; fv!item is the loop variable, fv!index is $index + 1",
+      "showWhen": "wrap the element in @if, so hidden content is not created",
+      "char(10)": "'\\n' inside a rich text value",
+      "& / concat()": "template literal or string concatenation",
+      "text(value, format) / number and date display": "Angular DatePipe / DecimalPipe / CurrencyPipe with the user's locale; Appian formats with the user's locale and time zone",
+      "ri!record[recordType!X.fields.{uuid}field]": "the field name after the UUID, as a property of the backend DTO (ri!record.field); relationship paths become nested properties",
+      "recordType!X.fields.{uuid}field.properties.{displayName}displayName": "resolve to the literal display name at migration time (query the record type) and write it as a static label",
+      "a!recordLink": "an app route: a safe link with the route URL, or a dynamic link that navigates with Router in the (linkClick) handler",
+      "a!dynamicLink / a!submitLink": "dynamic link ({ dynamic: key } or [dynamicLink]) and a (linkClick) handler that performs the saveInto/submit logic",
+      "a!isPageWidth(...) / a!isNativeMobile()": "CDK BreakpointObserver or CSS media queries; take the breakpoints from the target app, they are not defined here",
+      "rule!X(...)": "a TypeScript function or service method; queries (a!queryRecordType, a!queryEntity) become backend REST calls"
+    },
+    "pageContext": "Components style only themselves. The host page supplies the font (globalDependencies), page background and padding. Appian record views and site pages show interfaces on white with roughly 16px 24px padding (as in examples/ad-test-section-layout/index.html); dialogs and embedded sites differ, so measure the target page.",
+    "theming": "Values are Appian's default theme. For a branded site, override --sl-accent, --rt-accent, --ai-accent and the size tokens (--sl-size-*, --rt-size-*, --ai-size-*) with the site's values in src/styles.scss, after the library CSS. Override --sl-* on .sl-section and --rt-* on .rt-field, where the defaults are declared.",
+    "appConventions": "Supply per app: the route for each record type (a!recordLink), the URL endpoint for a!documentImage / a!userImage ([imageResolver]), and the locale for number and date formatting.",
+    "moreExamples": [
+      {
+        "sail": "AD_ITSupportAdminDashboard v2 + rules AD_CMPT_LandingPageAlertCard / AD_CMPT_LandingPageTaskCard (header content, columns, cards, side by side, stamp, tag, button, record action, grid with search and row count)",
+        "angular": "examples/ad-it-support-admin-dashboard/angular/ad-it-support-admin-dashboard.component.ts",
+        "vanilla": "examples/ad-it-support-admin-dashboard/index.html",
+        "notes": "Record data and the record action are mocked with the values the live page showed. The grid toolbar Filter button (record user filters) is not rebuilt."
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "section-layout",
+      "sail": "a!sectionLayout",
+      "status": "available",
+      "folder": "interface_components/section-layout",
+      "dependsOn": [
+        "icons"
+      ],
+      "selector": "appian-section-layout",
+      "angularClass": "AppianSectionLayoutComponent",
+      "angularServices": [
+        "AppianValidationGroups"
+      ],
+      "angularFiles": [
+        "section-layout.css",
+        "angular/section-layout.component.ts",
+        "angular/section-layout.types.ts"
+      ],
+      "propertySpec": "interface_components/section-layout/properties.js",
+      "css": "interface_components/section-layout/section-layout.css",
+      "vanillaRenderer": "interface_components/section-layout/section-layout.js",
+      "catalog": "index.html",
+      "parameterMapping": {
+        "contents": "projected content (<ng-content>)",
+        "showWhen": "wrap the element in @if (like every SAIL showWhen); the showWhen input exists for parity and hides without destroying content",
+        "validations": "[validations] input: string | string[] | null",
+        "validationGroup": "validationGroup input; call AppianValidationGroups.activate(group) from the submit handler",
+        "labelIcon": "labelIcon input renders the Appian glyph as inline <svg> (svg[appianIcon] from icons/angular); to use angular-fontawesome instead, project <fa-icon slLabelIcon [icon]=\"['fas', '<name>']\">",
+        "*": "every other SAIL parameter is an input with the same name and the same keyword values"
+      },
+      "captureEvidence": [
+        "section heading (h1-h6) followed by grouped content",
+        "collapsible heading with chevron button",
+        "heading with divider line above or below"
+      ]
+    },
+    {
+      "id": "icons",
+      "sail": [
+        "a!richTextIcon",
+        "a!iconIndicator",
+        "a!iconNewsEvent"
+      ],
+      "status": "available",
+      "folder": "icons",
+      "selector": [
+        "appian-rich-text-icon",
+        "appian-indicator-icon",
+        "appian-news-event-icon"
+      ],
+      "angularClass": [
+        "AppianRichTextIconComponent",
+        "AppianIndicatorIconComponent",
+        "AppianNewsEventIconComponent"
+      ],
+      "angularFiles": [
+        "icons.css",
+        "angular/icons.component.ts",
+        "angular/icons.types.ts",
+        "angular/icons.data.ts",
+        "angular/icons.svg.ts"
+      ],
+      "globalDependencies": [
+        "@fortawesome/fontawesome-free/css/all.min.css (indicator and news event icons only)"
+      ],
+      "propertySpec": "icons/icons-data.js",
+      "glyphs": "icons/icons-svg.js (generated by npm run build:icons from Font Awesome Free 5.15.4 and 4.7)",
+      "css": "icons/icons.css",
+      "vanillaRenderer": "icons/icons.js",
+      "catalog": "icons.html",
+      "parameterMapping": {
+        "icon": "Appian icon key from the 26.10 icon list; rendered as inline SVG with Appian's glyph and viewBox (air-freshener and th-large are approximate)",
+        "link (a!safeLink)": "[link]=\"uri\" or [link]=\"{ uri, openLinkIn: 'NEW_TAB' }\"; only http(s), mailto, tel and relative URLs are accepted",
+        "link (a!dynamicLink / a!submitLink)": "[dynamicLink]=\"true\" and handle (linkClick) to perform the saveInto/submit logic",
+        "link (a!recordLink / a!documentDownloadLink / other)": "wrap the element in an <a routerLink> or <a href> of your own and leave link unset",
+        "showWhen": "wrap the element in @if; the showWhen input exists for parity",
+        "color (hex)": "pass '#RGB' or '#RRGGBB' as color",
+        "*": "every other SAIL parameter is an input with the same name and the same keyword values"
+      },
+      "captureEvidence": [
+        "inline glyph inside rich text",
+        "16px status glyph in an image field (a!iconIndicator)",
+        "colored square tile with white glyph (a!iconNewsEvent)"
+      ]
+    },
+    {
+      "id": "rich-text-display-field",
+      "sail": [
+        "a!richTextDisplayField",
+        "a!richTextItem",
+        "a!richTextBulletedList",
+        "a!richTextNumberedList",
+        "a!richTextListItem",
+        "a!richTextImage"
+      ],
+      "status": "available",
+      "folder": "interface_components/rich-text-display-field",
+      "dependsOn": [
+        "icons"
+      ],
+      "selector": "appian-rich-text-display-field",
+      "angularClass": "AppianRichTextDisplayFieldComponent",
+      "angularFiles": [
+        "rich-text-display-field.css",
+        "angular/rich-text-display-field.component.ts",
+        "angular/rich-text-display-field.types.ts"
+      ],
+      "globalDependencies": [
+        "@fortawesome/fontawesome-free/css/all.min.css (indicator icons only)",
+        "icons/icons.css"
+      ],
+      "propertySpec": "interface_components/rich-text-display-field/properties.js",
+      "css": "interface_components/rich-text-display-field/rich-text-display-field.css",
+      "vanillaRenderer": "interface_components/rich-text-display-field/rich-text-display-field.js",
+      "catalog": "rich-text.html",
+      "parameterMapping": {
+        "value": "[value] input: text, item/icon/image/list objects or a list of them; build them with richTextItem(), richTextIcon(), richTextImage(), richTextBulletedList(), richTextNumberedList() and richTextListItem() from rich-text-display-field.types.ts. char(10) is '\\n'.",
+        "link (a!safeLink)": "link: 'https://…' or { uri, openLinkIn: 'NEW_TAB' }; only http(s), mailto, tel and relative URLs are accepted",
+        "link (a!dynamicLink / a!submitLink)": "link: { dynamic: 'key' } and handle (linkClick) — $event.key identifies the link; perform the saveInto/submit logic there",
+        "link (a!recordLink / a!documentDownloadLink / other)": "convert to a safe link with the app's route/URL, or to a dynamic link that navigates in the handler",
+        "a!documentImage / a!userImage": "provide [imageResolver] returning a URL; a!documentImage(a!iconIndicator(...)) renders the indicator icon without a resolver",
+        "a!webImage": "richTextImage({ image: webImage({ source }) }); documentImage(), userImage() and iconIndicator() builders exist for the other image types",
+        "showWhen": "wrap the element in @if; the showWhen input exists for parity. Item/list showWhen is a property of the value object",
+        "*": "every other SAIL parameter is an input with the same name and the same keyword values"
+      },
+      "captureEvidence": [
+        "read-only text with mixed bold/colored/sized runs",
+        "label above/beside read-only text",
+        "inline links, icons or small images inside text",
+        "bulleted or numbered lists with nested levels"
+      ]
+    },
+    {
+      "id": "shared",
+      "sail": [],
+      "status": "available",
+      "folder": "interface_components/shared",
+      "dependsOn": [
+        "icons"
+      ],
+      "angularFiles": [
+        "appian-shared.css",
+        "angular/appian-links.ts",
+        "angular/appian-shared.components.ts"
+      ],
+      "css": "interface_components/shared/appian-shared.css",
+      "vanillaRenderer": [
+        "interface_components/shared/appian-links.js",
+        "interface_components/shared/appian-shared.js"
+      ],
+      "description": "Link model (safe, dynamic and resolved links), field label/help/instructions/errors chrome. Used by card, grid and link field; not a SAIL component on its own."
+    },
+    {
+      "id": "card-layout",
+      "sail": [
+        "a!cardLayout"
+      ],
+      "status": "available",
+      "folder": "interface_components/card-layout",
+      "dependsOn": [
+        "shared"
+      ],
+      "selector": "appian-card-layout",
+      "angularClass": "AppianCardLayoutComponent",
+      "angularFiles": [
+        "card-layout.css",
+        "angular/card-layout.component.ts",
+        "angular/card-layout.types.ts"
+      ],
+      "parameterMapping": {
+        "contents": "projected content",
+        "link (a!safeLink)": "{ type: 'safeLink', uri, openLinkIn?, label? }; only http(s), mailto, tel and relative URLs are accepted (others throw TypeError)",
+        "link (a!dynamicLink / a!submitLink)": "{ type: 'dynamicLink', value, label } and handle (linkClick) — perform the saveInto/submit logic there",
+        "link (a!recordLink / a!documentDownloadLink / a!userRecordLink / a!processTaskLink / a!startProcessLink / a!reportLink / a!newsEntryLink / a!authorizationLink)": "{ type: 'recordLink' | ..., label, ...SAIL parameters }; provide APPIAN_LINK_RESOLVER returning the app's URL; without a resolver these links throw TypeError",
+        "*": "every other SAIL parameter is an input with the same name and the same keyword values; hex colors are accepted where SAIL accepts them"
+      },
+      "captureEvidence": [
+        "bordered/shaded box around content",
+        "clickable tile",
+        "decorative colored bar on one edge",
+        "dark scheme panel"
+      ],
+      "propertySpec": "interface_components/card-layout/properties.js",
+      "css": "interface_components/card-layout/card-layout.css",
+      "vanillaRenderer": "interface_components/card-layout/card-layout.js",
+      "catalog": "layouts.html#card-layout"
+    },
+    {
+      "id": "columns-layout",
+      "sail": [
+        "a!columnsLayout",
+        "a!columnLayout"
+      ],
+      "status": "available",
+      "folder": "interface_components/columns-layout",
+      "dependsOn": [],
+      "selector": "appian-columns-layout",
+      "angularClass": "AppianColumnsLayoutComponent",
+      "angularFiles": [
+        "columns-layout.css",
+        "angular/columns-layout.component.ts",
+        "angular/columns-layout.types.ts"
+      ],
+      "parameterMapping": {
+        "columns": "project <appian-column-layout [width] [showWhen]> children (AppianColumnLayoutComponent)",
+        "a!isPageWidth(...) in showWhen": "a BreakpointObserver/matchMedia signal; Appian page-width breakpoints are PHONE ≤480, TABLET_PORTRAIT 481–768, TABLET_LANDSCAPE 769–1024, DESKTOP 1025–2048, DESKTOP_WIDE ≥2049",
+        "*": "every other SAIL parameter is an input with the same name and the same keyword values"
+      },
+      "captureEvidence": [
+        "side-by-side regions that stack on narrow screens",
+        "vertical dividers between regions"
+      ],
+      "propertySpec": "interface_components/columns-layout/properties.js",
+      "css": "interface_components/columns-layout/columns-layout.css",
+      "vanillaRenderer": "interface_components/columns-layout/columns-layout.js",
+      "catalog": "layouts.html#columns-layout"
+    },
+    {
+      "id": "header-content-layout",
+      "sail": [
+        "a!headerContentLayout"
+      ],
+      "status": "available",
+      "folder": "interface_components/header-content-layout",
+      "dependsOn": [],
+      "selector": "appian-header-content-layout",
+      "angularClass": "AppianHeaderContentLayoutComponent",
+      "angularFiles": [
+        "header-content-layout.css",
+        "angular/header-content-layout.component.ts",
+        "angular/header-content-layout.types.ts"
+      ],
+      "parameterMapping": {
+        "header": "projected content with the hclHeader attribute",
+        "contents": "default projected content",
+        "footer": "projected content with the hclFooter attribute (Appian accepts a button layout)",
+        "*": "every other SAIL parameter is an input with the same name and the same keyword values"
+      },
+      "captureEvidence": [
+        "full-page background color",
+        "billboard or card header above page contents",
+        "centered contents of limited width"
+      ],
+      "propertySpec": "interface_components/header-content-layout/properties.js",
+      "css": "interface_components/header-content-layout/header-content-layout.css",
+      "vanillaRenderer": "interface_components/header-content-layout/header-content-layout.js",
+      "catalog": "layouts.html#header-content-layout"
+    },
+    {
+      "id": "side-by-side-layout",
+      "sail": [
+        "a!sideBySideLayout",
+        "a!sideBySideItem"
+      ],
+      "status": "available",
+      "folder": "interface_components/side-by-side-layout",
+      "dependsOn": [],
+      "selector": "appian-side-by-side-layout",
+      "angularClass": [
+        "AppianSideBySideLayoutComponent",
+        "AppianSideBySideItemComponent"
+      ],
+      "angularFiles": [
+        "side-by-side-layout.css",
+        "angular/side-by-side-layout.component.ts",
+        "angular/side-by-side-layout.types.ts"
+      ],
+      "parameterMapping": {
+        "items": "projected <appian-side-by-side-item [width] [showWhen]> elements, each holding one component",
+        "*": "every other SAIL parameter is an input with the same name and the same keyword values"
+      },
+      "captureEvidence": [
+        "components on one row with minimized or proportional widths",
+        "icon or stamp beside text"
+      ],
+      "propertySpec": "interface_components/side-by-side-layout/properties.js",
+      "css": "interface_components/side-by-side-layout/side-by-side-layout.css",
+      "vanillaRenderer": "interface_components/side-by-side-layout/side-by-side-layout.js"
+    },
+    {
+      "id": "button-array-layout",
+      "sail": [
+        "a!buttonArrayLayout",
+        "a!buttonLayout (single array)",
+        "a!buttonWidget"
+      ],
+      "status": "available",
+      "folder": "interface_components/button-array-layout",
+      "dependsOn": [
+        "icons",
+        "shared",
+        "card-layout"
+      ],
+      "selector": "appian-button-array-layout",
+      "angularClass": [
+        "AppianButtonArrayLayoutComponent",
+        "AppianButtonWidgetComponent"
+      ],
+      "angularFiles": [
+        "button-array-layout.css",
+        "angular/button-array-layout.component.ts",
+        "angular/button-array-layout.types.ts"
+      ],
+      "parameterMapping": {
+        "buttons": "projected <appian-button-widget> elements",
+        "saveInto / value": "[saveInto] callback receives value, or handle (clicked) with the value",
+        "submit / confirmMessage / validate / loadingIndicator": "not supported: handle (clicked) in the page component",
+        "*": "every other SAIL parameter is an input with the same name and the same keyword values"
+      },
+      "captureEvidence": [
+        "row of outline, solid, ghost or link buttons",
+        "icon-only button"
+      ],
+      "propertySpec": "interface_components/button-array-layout/properties.js",
+      "css": "interface_components/button-array-layout/button-array-layout.css",
+      "vanillaRenderer": "interface_components/button-array-layout/button-array-layout.js"
+    },
+    {
+      "id": "tag-field",
+      "sail": [
+        "a!tagField",
+        "a!tagItem"
+      ],
+      "status": "available",
+      "folder": "interface_components/tag-field",
+      "dependsOn": [
+        "shared",
+        "card-layout"
+      ],
+      "selector": "appian-tag-field",
+      "angularClass": "AppianTagFieldComponent",
+      "angularFiles": [
+        "tag-field.css",
+        "angular/tag-field.component.ts",
+        "angular/tag-field.types.ts"
+      ],
+      "parameterMapping": {
+        "tags": "[tags]: TagItem[] — { text, backgroundColor, textColor, tooltip, showWhen }",
+        "tag links": "not supported",
+        "*": "every other SAIL parameter is an input with the same name and the same keyword values"
+      },
+      "captureEvidence": [
+        "small colored uppercase label or count badge"
+      ],
+      "propertySpec": "interface_components/tag-field/properties.js",
+      "css": "interface_components/tag-field/tag-field.css",
+      "vanillaRenderer": "interface_components/tag-field/tag-field.js"
+    },
+    {
+      "id": "stamp-field",
+      "sail": [
+        "a!stampField"
+      ],
+      "status": "available",
+      "folder": "interface_components/stamp-field",
+      "dependsOn": [
+        "icons",
+        "shared",
+        "card-layout"
+      ],
+      "selector": "appian-stamp-field",
+      "angularClass": "AppianStampFieldComponent",
+      "angularFiles": [
+        "stamp-field.css",
+        "angular/stamp-field.component.ts",
+        "angular/stamp-field.types.ts"
+      ],
+      "parameterMapping": {
+        "link": "not supported",
+        "*": "every other SAIL parameter is an input with the same name and the same keyword values"
+      },
+      "captureEvidence": [
+        "round or square colored badge with an icon or initials"
+      ],
+      "propertySpec": "interface_components/stamp-field/properties.js",
+      "css": "interface_components/stamp-field/stamp-field.css",
+      "vanillaRenderer": "interface_components/stamp-field/stamp-field.js"
+    },
+    {
+      "id": "record-action-field",
+      "sail": [
+        "a!recordActionField",
+        "a!recordActionItem"
+      ],
+      "status": "available",
+      "folder": "interface_components/record-action-field",
+      "dependsOn": [
+        "button-array-layout",
+        "shared"
+      ],
+      "selector": "appian-record-action-field",
+      "angularClass": "AppianRecordActionFieldComponent",
+      "angularFiles": [
+        "record-action-field.css",
+        "angular/record-action-field.component.ts",
+        "angular/record-action-field.types.ts"
+      ],
+      "parameterMapping": {
+        "actions": "[actions]: RecordActionItem[] — { action, identifier, label, icon, description }; label, icon and description are library-only (Appian reads them from the record type), resolve them at migration time",
+        "running the action": "handle (action) with { action, identifier } and open the app's own form or dialog; record security is not evaluated",
+        "style MENU / MENU_ICON / LINKS / CARDS": "not supported (TOOLBAR and SIDEBAR only)",
+        "*": "every other SAIL parameter is an input with the same name and the same keyword values"
+      },
+      "captureEvidence": [
+        "record action button with an icon (toolbar or full-width sidebar)"
+      ],
+      "propertySpec": "interface_components/record-action-field/properties.js",
+      "css": "interface_components/record-action-field/record-action-field.css",
+      "vanillaRenderer": "interface_components/record-action-field/record-action-field.js"
+    },
+    {
+      "id": "grid-field",
+      "sail": [
+        "a!gridField",
+        "a!gridColumn"
+      ],
+      "status": "available",
+      "folder": "interface_components/grid-field",
+      "dependsOn": [
+        "shared",
+        "card-layout",
+        "icons",
+        "button-array-layout"
+      ],
+      "selector": "appian-grid-field",
+      "angularClass": "AppianGridFieldComponent",
+      "angularFiles": [
+        "grid-field.css",
+        "angular/grid-field.component.ts",
+        "angular/grid-field.types.ts"
+      ],
+      "parameterMapping": {
+        "data": "[data]: an array already loaded by the page service (record data, a!queryEntity results or a list of maps); rows are identified by 1-based index (fv!identifier)",
+        "columns": "[columns]: GridColumn[] — { label, sortField, value: (row, identifier) => text | link | richTextItem, align, width, showWhen, helpTooltip }",
+        "pagingSaveInto / selectionSaveInto": "callbacks with the same names, or the (pagingChange) / (selectionChange) outputs",
+        "*": "every other SAIL parameter is an input with the same name and the same keyword values",
+        "showSearchBox / showRefreshButton": "inputs with the same names; the search filters the loaded rows by cell text and emits (search), the refresh button emits (refresh) — reload the data there",
+        "pagingControls": "STANDARD (range and arrows) or ROW_COUNT (\"N items\", First/Previous/Next/Last when more than one page)",
+        "searchPlaceholder": "library-only: the placeholder Appian derives from the record type plural name (\"Search AD Requests\")",
+        "a!recordData / export / userFilters": "not supported: load data in a service and pass the array; the toolbar Filter button is not rendered"
+      },
+      "captureEvidence": [
+        "read-only table with sortable headers",
+        "row selection checkboxes or highlighted rows",
+        "paging arrows with a \"1 – 10 of N\" range",
+        "search box with a SEARCH button and a refresh icon button above the table",
+        "\"N items\" row count footer"
+      ],
+      "propertySpec": "interface_components/grid-field/properties.js",
+      "css": "interface_components/grid-field/grid-field.css",
+      "vanillaRenderer": "interface_components/grid-field/grid-field.js",
+      "catalog": "layouts.html#grid-field"
+    },
+    {
+      "id": "link-field",
+      "sail": [
+        "a!linkField"
+      ],
+      "status": "available",
+      "folder": "interface_components/link-field",
+      "dependsOn": [
+        "shared"
+      ],
+      "selector": "appian-link-field",
+      "angularClass": "AppianLinkFieldComponent",
+      "angularFiles": [
+        "link-field.css",
+        "angular/link-field.component.ts",
+        "angular/link-field.types.ts"
+      ],
+      "parameterMapping": {
+        "links": "a link object or an array of them",
+        "link (a!safeLink)": "{ type: 'safeLink', uri, openLinkIn?, label? }; only http(s), mailto, tel and relative URLs are accepted (others throw TypeError)",
+        "link (a!dynamicLink / a!submitLink)": "{ type: 'dynamicLink', value, label } and handle (linkClick) — perform the saveInto/submit logic there",
+        "link (a!recordLink / a!documentDownloadLink / a!userRecordLink / a!processTaskLink / a!startProcessLink / a!reportLink / a!newsEntryLink / a!authorizationLink)": "{ type: 'recordLink' | ..., label, ...SAIL parameters }; provide APPIAN_LINK_RESOLVER returning the app's URL; without a resolver these links throw TypeError",
+        "*": "every other SAIL parameter is an input with the same name and the same keyword values"
+      },
+      "captureEvidence": [
+        "one or more text links under a field label",
+        "links in a row separated by spacing"
+      ],
+      "propertySpec": "interface_components/link-field/properties.js",
+      "css": "interface_components/link-field/link-field.css",
+      "vanillaRenderer": "interface_components/link-field/link-field.js",
+      "catalog": "layouts.html#link-field"
+    },
+    {
+      "id": "text-field",
+      "sail": "a!textField",
+      "status": "available",
+      "folder": "interface_components/inputs/text",
+      "dependsOn": [
+        "shared"
+      ],
+      "selector": "appian-text-field",
+      "angularClass": "AppianTextFieldComponent",
+      "angularFiles": [
+        "text.css",
+        "angular/text.component.ts",
+        "angular/text.types.ts"
+      ],
+      "propertySpec": "interface_components/inputs/text/properties.js",
+      "css": "interface_components/inputs/text/text.css",
+      "vanillaRenderer": "interface_components/inputs/text/text.js",
+      "parameterMapping": {
+        "value": "[value] input (string); handle (valueChange) for edits",
+        "saveInto": "not supported — use (valueChange) output",
+        "masked": "[masked] true renders type=password",
+        "characterLimit": "[characterLimit] sets maxLength on the native input",
+        "align": "[align] sets data-align on the host (START | CENTER | END | null)",
+        "validations": "[validations] string | string[] shown as error messages beneath the field",
+        "*": "every other SAIL parameter is an input with the same name and keyword values"
+      }
+    },
+    {
+      "id": "date-field",
+      "sail": "a!dateField",
+      "status": "available",
+      "folder": "interface_components/inputs/date",
+      "dependsOn": [
+        "shared"
+      ],
+      "selector": "appian-date-field",
+      "angularClass": "AppianDateFieldComponent",
+      "angularFiles": [
+        "date.css",
+        "angular/date.component.ts",
+        "angular/date.types.ts"
+      ],
+      "propertySpec": "interface_components/inputs/date/properties.js",
+      "css": "interface_components/inputs/date/date.css",
+      "vanillaRenderer": "interface_components/inputs/date/date.js",
+      "parameterMapping": {
+        "value": "[value] ISO 8601 date string (YYYY-MM-DD) or null; handle (valueChange) for edits",
+        "saveInto": "not supported — use (valueChange) output",
+        "validations": "[validations] string | string[] shown as error messages beneath the field",
+        "*": "every other SAIL parameter is an input with the same name and keyword values"
+      }
+    },
+    {
+      "id": "integer-field",
+      "sail": "a!integerField",
+      "status": "available",
+      "folder": "interface_components/inputs/integer",
+      "dependsOn": [
+        "shared"
+      ],
+      "selector": "appian-integer-field",
+      "angularClass": "AppianIntegerFieldComponent",
+      "angularFiles": [
+        "integer.css",
+        "angular/integer.component.ts",
+        "angular/integer.types.ts"
+      ],
+      "propertySpec": "interface_components/inputs/integer/properties.js",
+      "css": "interface_components/inputs/integer/integer.css",
+      "vanillaRenderer": "interface_components/inputs/integer/integer.js",
+      "parameterMapping": {
+        "value": "[value] whole number or null; handle (valueChange) for edits",
+        "saveInto": "not supported — use (valueChange) output",
+        "align": "[align] sets data-align on the host (START | CENTER | END | null)",
+        "validations": "[validations] string | string[] shown as error messages beneath the field",
+        "*": "every other SAIL parameter is an input with the same name and keyword values"
+      }
+    },
+    {
+      "id": "paragraph-field",
+      "sail": [
+        "a!paragraphField"
+      ],
+      "status": "available",
+      "folder": "interface_components/inputs/paragraph",
+      "dependsOn": [
+        "shared"
+      ],
+      "selector": "appian-paragraph-field",
+      "angularClass": "AppianParagraphFieldComponent",
+      "angularFiles": [
+        "paragraph.css",
+        "angular/paragraph.component.ts",
+        "angular/paragraph.types.ts"
+      ],
+      "parameterMapping": {
+        "value": "[value] input; handle (valueChange) for edits",
+        "saveInto": "not supported — use (valueChange) output",
+        "*": "every other SAIL parameter is an input with the same name and keyword values"
+      },
+      "propertySpec": "interface_components/inputs/paragraph/properties.js",
+      "css": "interface_components/inputs/paragraph/paragraph.css",
+      "vanillaRenderer": "interface_components/inputs/paragraph/paragraph.js"
+    },
+    {
+      "id": "date-time-field",
+      "sail": [
+        "a!dateTimeField"
+      ],
+      "status": "available",
+      "folder": "interface_components/inputs/date-time",
+      "dependsOn": [
+        "shared"
+      ],
+      "selector": "appian-date-time-field",
+      "angularClass": "AppianDateTimeFieldComponent",
+      "angularFiles": [
+        "date-time.css",
+        "angular/date-time.component.ts",
+        "angular/date-time.types.ts"
+      ],
+      "parameterMapping": {
+        "value": "[value] input; handle (valueChange) for edits",
+        "saveInto": "not supported — use (valueChange) output",
+        "*": "every other SAIL parameter is an input with the same name and keyword values"
+      },
+      "propertySpec": "interface_components/inputs/date-time/properties.js",
+      "css": "interface_components/inputs/date-time/date-time.css",
+      "vanillaRenderer": "interface_components/inputs/date-time/date-time.js"
+    },
+    {
+      "id": "billboard-layout",
+      "sail": [
+        "a!billboardLayout"
+      ],
+      "status": "available",
+      "folder": "interface_components/billboard-layout",
+      "dependsOn": [
+        "shared"
+      ],
+      "selector": "appian-billboard-layout",
+      "angularClass": "AppianBillboardLayoutComponent",
+      "angularFiles": [
+        "billboard-layout.css",
+        "angular/billboard-layout.component.ts",
+        "angular/billboard-layout.types.ts"
+      ],
+      "parameterMapping": {
+        "*": "every other SAIL parameter is an input with the same name and keyword values"
+      },
+      "propertySpec": "interface_components/billboard-layout/properties.js",
+      "css": "interface_components/billboard-layout/billboard-layout.css",
+      "vanillaRenderer": "interface_components/billboard-layout/billboard-layout.js"
+    },
+    {
+      "id": "image-field",
+      "sail": [
+        "a!imageField"
+      ],
+      "status": "available",
+      "folder": "interface_components/image-field",
+      "dependsOn": [
+        "shared"
+      ],
+      "selector": "appian-image-field",
+      "angularClass": "AppianImageFieldComponent",
+      "angularFiles": [
+        "image-field.css",
+        "angular/image-field.component.ts",
+        "angular/image-field.types.ts"
+      ],
+      "parameterMapping": {
+        "*": "every other SAIL parameter is an input with the same name and keyword values"
+      },
+      "propertySpec": "interface_components/image-field/properties.js",
+      "css": "interface_components/image-field/image-field.css",
+      "vanillaRenderer": "interface_components/image-field/image-field.js"
+    },
+    {
+      "id": "dropdown-field",
+      "sail": [
+        "a!dropdownField"
+      ],
+      "status": "available",
+      "folder": "interface_components/inputs/dropdown",
+      "dependsOn": [
+        "shared"
+      ],
+      "selector": "appian-dropdown-field",
+      "angularClass": "AppianDropdownFieldComponent",
+      "angularFiles": [
+        "dropdown.css",
+        "angular/dropdown.component.ts",
+        "angular/dropdown.types.ts"
+      ],
+      "parameterMapping": {
+        "value": "[value] input; handle (valueChange) for edits",
+        "saveInto": "not supported — use (valueChange) output",
+        "*": "every other SAIL parameter is an input with the same name and keyword values"
+      },
+      "propertySpec": "interface_components/inputs/dropdown/properties.js",
+      "css": "interface_components/inputs/dropdown/dropdown.css",
+      "vanillaRenderer": "interface_components/inputs/dropdown/dropdown.js"
+    }
+  ],
+  "planned": [
+    {
+      "id": "form-layout",
+      "sail": "a!formLayout",
+      "status": "planned",
+      "category": "layout"
+    },
+    {
+      "id": "wizard-layout",
+      "sail": [
+        "a!wizardLayout",
+        "a!wizardStep"
+      ],
+      "status": "planned",
+      "category": "layout",
+      "note": "26.10 only"
+    },
+    {
+      "id": "box-layout",
+      "sail": "a!boxLayout",
+      "status": "planned",
+      "category": "layout"
+    },
+    {
+      "id": "card-group-layout",
+      "sail": "a!cardGroupLayout",
+      "status": "planned",
+      "category": "layout"
+    },
+    {
+      "id": "pane-layout",
+      "sail": [
+        "a!paneLayout",
+        "a!pane"
+      ],
+      "status": "planned",
+      "category": "layout"
+    },
+    {
+      "id": "tab-layout",
+      "sail": [
+        "a!tabLayout",
+        "a!tabItem"
+      ],
+      "status": "planned",
+      "category": "layout",
+      "note": "26.10 only"
+    },
+    {
+      "id": "validation-message",
+      "sail": "a!validationMessage",
+      "status": "planned",
+      "category": "layout",
+      "note": "26.10 only; portal incompatible"
+    },
+    {
+      "id": "title-bar-templates",
+      "sail": [
+        "a!headerTemplateSimple",
+        "a!headerTemplateFull",
+        "a!headerTemplateImage",
+        "a!sidebarTemplate"
+      ],
+      "status": "planned",
+      "category": "layout",
+      "note": "26.10 only; used in titleBar of a!formLayout or a!wizardLayout"
+    },
+    {
+      "id": "floating-point-field",
+      "sail": "a!floatingPointField",
+      "status": "planned",
+      "category": "input",
+      "note": "24.4 name; replaced by a!decimalField on the 26.10 index"
+    },
+    {
+      "id": "decimal-field",
+      "sail": "a!decimalField",
+      "status": "planned",
+      "category": "input",
+      "note": "26.10 only"
+    },
+    {
+      "id": "encrypted-text-field",
+      "sail": "a!encryptedTextField",
+      "status": "planned",
+      "category": "input",
+      "note": "portal and offline incompatible; flag for security review"
+    },
+    {
+      "id": "styled-text-editor-field",
+      "sail": "a!styledTextEditorField",
+      "status": "planned",
+      "category": "input",
+      "note": "saves HTML; sanitize on render"
+    },
+    {
+      "id": "barcode-field",
+      "sail": "a!barcodeField",
+      "status": "planned",
+      "category": "input",
+      "note": "scanning works only on mobile; web users type the value"
+    },
+    {
+      "id": "file-upload-field",
+      "sail": "a!fileUploadField",
+      "status": "planned",
+      "category": "input",
+      "note": "files are temporary until the form is submitted"
+    },
+    {
+      "id": "signature-field",
+      "sail": "a!signatureField",
+      "status": "planned",
+      "category": "input",
+      "note": "saves as .png document; temporary until submitted"
+    },
+    {
+      "id": "chat-fields",
+      "sail": [
+        "a!recordsChatField",
+        "a!agentChatField",
+        "a!chatField",
+        "a!dataFabricChatField",
+        "a!documentsChatField",
+        "a!chatMessage"
+      ],
+      "status": "planned",
+      "category": "input",
+      "note": "AI/chat components; Appian Cloud only; most are 26.10 only"
+    },
+    {
+      "id": "radio-button-field",
+      "sail": [
+        "a!radioButtonField",
+        "a!radioButtonFieldByIndex"
+      ],
+      "status": "planned",
+      "category": "selection"
+    },
+    {
+      "id": "checkbox-field",
+      "sail": [
+        "a!checkboxField",
+        "a!checkboxFieldByIndex"
+      ],
+      "status": "planned",
+      "category": "selection"
+    },
+    {
+      "id": "boolean-checkbox-field",
+      "sail": "a!booleanCheckboxField",
+      "status": "planned",
+      "category": "selection",
+      "note": "26.10 only"
+    },
+    {
+      "id": "toggle-field",
+      "sail": "a!toggleField",
+      "status": "planned",
+      "category": "selection",
+      "note": "26.10 only"
+    },
+    {
+      "id": "card-choice-field",
+      "sail": [
+        "a!cardChoiceField",
+        "a!cardTemplateBarTextStacked",
+        "a!cardTemplateBarTextJustified",
+        "a!cardTemplateTile"
+      ],
+      "status": "planned",
+      "category": "selection"
+    },
+    {
+      "id": "heading-field",
+      "sail": "a!headingField",
+      "status": "planned",
+      "category": "display"
+    },
+    {
+      "id": "document-viewer-field",
+      "sail": "a!documentViewerField",
+      "status": "planned",
+      "category": "display"
+    },
+    {
+      "id": "web-content-field",
+      "sail": "a!webContentField",
+      "status": "planned",
+      "category": "display"
+    },
+    {
+      "id": "video-field",
+      "sail": [
+        "a!videoField",
+        "a!webVideo"
+      ],
+      "status": "planned",
+      "category": "display"
+    },
+    {
+      "id": "gauge-field",
+      "sail": [
+        "a!gaugeField",
+        "a!gaugeFraction",
+        "a!gaugeIcon",
+        "a!gaugePercentage"
+      ],
+      "status": "planned",
+      "category": "display"
+    },
+    {
+      "id": "progress-bar-field",
+      "sail": "a!progressBarField",
+      "status": "planned",
+      "category": "display"
+    },
+    {
+      "id": "milestone-field",
+      "sail": "a!milestoneField",
+      "status": "planned",
+      "category": "display"
+    },
+    {
+      "id": "kpi-field",
+      "sail": "a!kpiField",
+      "status": "planned",
+      "category": "display"
+    },
+    {
+      "id": "time-display-field",
+      "sail": "a!timeDisplayField",
+      "status": "planned",
+      "category": "display"
+    },
+    {
+      "id": "horizontal-line",
+      "sail": "a!horizontalLine",
+      "status": "planned",
+      "category": "display"
+    },
+    {
+      "id": "message-banner",
+      "sail": "a!messageBanner",
+      "status": "planned",
+      "category": "display",
+      "note": "26.10 only"
+    },
+    {
+      "id": "record-knowledge-graph",
+      "sail": "a!recordKnowledgeGraph",
+      "status": "planned",
+      "category": "display",
+      "note": "26.10 only; portal, offline and Appian Mobile incompatible"
+    },
+    {
+      "id": "editable-grid",
+      "sail": [
+        "a!gridLayout",
+        "a!gridLayoutHeaderCell",
+        "a!gridLayoutColumnConfig",
+        "a!gridRowLayout"
+      ],
+      "status": "planned",
+      "category": "grid"
+    },
+    {
+      "id": "event-history-list",
+      "sail": [
+        "a!eventHistoryListField",
+        "a!eventData"
+      ],
+      "status": "planned",
+      "category": "grid"
+    },
+    {
+      "id": "charts",
+      "sail": [
+        "a!columnChartField",
+        "a!barChartField",
+        "a!lineChartField",
+        "a!areaChartField",
+        "a!pieChartField",
+        "a!scatterChartField",
+        "a!chartSeries",
+        "a!chartReferenceLine",
+        "a!columnChartConfig",
+        "a!barChartConfig",
+        "a!lineChartConfig",
+        "a!areaChartConfig",
+        "a!pieChartConfig",
+        "a!grouping",
+        "a!measure",
+        "a!colorSchemeCustom"
+      ],
+      "status": "planned",
+      "category": "chart"
+    },
+    {
+      "id": "user-picker",
+      "sail": "a!pickerFieldUsers",
+      "status": "planned",
+      "category": "picker",
+      "note": "function name unverified — check against 24.4 docs before use"
+    },
+    {
+      "id": "group-picker",
+      "sail": "a!pickerFieldGroups",
+      "status": "planned",
+      "category": "picker",
+      "note": "function name unverified"
+    },
+    {
+      "id": "user-group-picker",
+      "sail": "a!pickerFieldUsersAndGroups",
+      "status": "planned",
+      "category": "picker",
+      "note": "function name unverified"
+    },
+    {
+      "id": "record-picker",
+      "sail": "a!pickerFieldRecords",
+      "status": "planned",
+      "category": "picker",
+      "note": "function name unverified"
+    },
+    {
+      "id": "document-picker",
+      "sail": "a!pickerFieldDocuments",
+      "status": "planned",
+      "category": "picker",
+      "note": "function name unverified"
+    },
+    {
+      "id": "folder-picker",
+      "sail": "a!pickerFieldFolders",
+      "status": "planned",
+      "category": "picker",
+      "note": "function name unverified"
+    },
+    {
+      "id": "document-folder-picker",
+      "sail": "a!pickerFieldDocumentsAndFolders",
+      "status": "planned",
+      "category": "picker",
+      "note": "function name unverified"
+    },
+    {
+      "id": "custom-picker",
+      "sail": "a!pickerFieldCustom",
+      "status": "planned",
+      "category": "picker",
+      "note": "function name unverified"
+    },
+    {
+      "id": "document-browser",
+      "sail": "a!documentBrowserFieldColumns",
+      "status": "planned",
+      "category": "browser",
+      "note": "function name unverified"
+    },
+    {
+      "id": "folder-browser",
+      "sail": "a!folderBrowserFieldColumns",
+      "status": "planned",
+      "category": "browser",
+      "note": "function name unverified"
+    },
+    {
+      "id": "document-folder-browser",
+      "sail": "a!documentAndFolderBrowserFieldColumns",
+      "status": "planned",
+      "category": "browser",
+      "note": "function name unverified"
+    },
+    {
+      "id": "group-browser",
+      "sail": "a!groupBrowserFieldColumns",
+      "status": "planned",
+      "category": "browser",
+      "note": "function name unverified"
+    },
+    {
+      "id": "user-browser",
+      "sail": "a!userBrowserFieldColumns",
+      "status": "planned",
+      "category": "browser",
+      "note": "function name unverified"
+    },
+    {
+      "id": "user-group-browser",
+      "sail": "a!userAndGroupBrowserFieldColumns",
+      "status": "planned",
+      "category": "browser",
+      "note": "function name unverified"
+    },
+    {
+      "id": "hierarchy-browser",
+      "sail": [
+        "a!hierarchyBrowserFieldColumns",
+        "a!hierarchyBrowserFieldColumnsNode",
+        "a!hierarchyBrowserFieldTree",
+        "a!hierarchyBrowserFieldTreeNode"
+      ],
+      "status": "planned",
+      "category": "browser",
+      "note": "function names unverified"
+    },
+    {
+      "id": "org-chart",
+      "sail": "a!orgChartField",
+      "status": "planned",
+      "category": "browser",
+      "note": "function name unverified"
+    }
+  ]
+}

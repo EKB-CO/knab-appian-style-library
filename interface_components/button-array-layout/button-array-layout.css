@@ -1,0 +1,112 @@
+/*
+ * a!buttonArrayLayout / a!buttonWidget analog. Values measured on a live Appian 26.9 site
+ * (1rem = 14px):
+ *   layout: font-size 0, default align END, marginBelow STANDARD 10px (kept when last in a card),
+ *     4px between buttons;
+ *   wrapper: inline-block, max-width min(392px, 100%); FILL is block and full width;
+ *   button: inline-flex, centered, 600 uppercase, 1px border, margin 1px 0, max-width 28em;
+ *     STANDARD 14px/19.6px, padding 8.2px 10px, 38px tall; SMALL 13px/18.2px, padding 6.9px 7px,
+ *     34px tall; icon-only SMALL padding 6.9px 9.5px; icon 1em, 4px from the label;
+ *   OUTLINE ACCENT #1d659c text and border on a transparent background; SECONDARY #666 text,
+ *     #ddd border and #bbb hover glow; hover 0 0 5px glow; active scale(.98); focus ring inset
+ *     1px, 2px solid currentColor; disabled opacity .5 on #f0f0f0; no margin inside a side-by-side item.
+ * Estimates: LARGE size, icon-only padding for STANDARD and LARGE, the ACCENT/NEGATIVE/hex hover glow
+ * tint, SOLID/GHOST/LINK colors other than ACCENT, and spacing between buttons for START/CENTER.
+ * Icons need icons/icons.css; screen-reader text needs shared/appian-shared.css.
+ */
+.bal-layout {
+  --bal-space-none:      var(--appian-space-none, 0px);
+  --bal-space-even-less: var(--appian-space-even-less, 4px);
+  --bal-space-less:      var(--appian-space-less, 7px);
+  --bal-space-standard:  var(--appian-space-standard, 10px);
+  --bal-space-more:      var(--appian-space-more, 28px);
+  --bal-space-even-more: var(--appian-space-even-more, 56px);
+
+  box-sizing: border-box;
+  margin: var(--bal-margin-above, 0px) 0 var(--bal-margin-below, 10px);
+  font-size: 0;
+  line-height: 0;
+  text-align: end;
+}
+.bal-layout[hidden],
+.bw-wrapper[hidden] { display: none !important; }
+.bal-layout[data-align="START"] { text-align: start; }
+.bal-layout[data-align="CENTER"] { text-align: center; }
+.bal-layout > .bw-wrapper + .bw-wrapper { margin-inline-start: 4px; }
+
+.bw-wrapper {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  max-width: min(392px, 100%);
+  vertical-align: middle;
+}
+.bw-wrapper[data-width="FILL"] { display: block; max-width: none; }
+.bal-layout > .bw-wrapper[data-width="FILL"] + .bw-wrapper { margin-inline-start: 0; }
+
+.bw-btn {
+  --bw-font-family: var(--appian-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  --bw-color: var(--appian-accent, #1d659c);
+  --bw-border: var(--bw-color);
+  --bw-glow: color-mix(in srgb, var(--bw-color) 55%, #fff);
+  --bw-solid-text: #fff;
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-width: 38px;
+  max-width: 28em;
+  margin: 1px 0;
+  padding: 8.2px 10px;
+  border: 1px solid var(--bw-border);
+  border-radius: 0;
+  background: transparent;
+  color: var(--bw-color);
+  font-family: var(--bw-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 19.6px;
+  text-align: center;
+  text-transform: uppercase;
+  vertical-align: middle;
+  cursor: pointer;
+}
+.bw-btn[data-color="SECONDARY"] { --bw-color: #666; --bw-border: #ddd; --bw-glow: #bbb; }
+.bw-btn[data-color="NEGATIVE"] { --bw-color: var(--appian-negative, #b2002c); }
+.bw-btn[data-light] { --bw-solid-text: #000; }
+.bw-btn[data-size="SMALL"] { min-width: 34px; padding: 6.9px 7px; font-size: 13px; line-height: 18.2px; }
+.bw-btn[data-size="LARGE"] { min-width: 46px; padding: 11px 14px; font-size: 17px; line-height: 23.8px; }
+.bw-btn[data-icon-only] { padding-inline: 11px; }
+.bw-btn[data-icon-only][data-size="SMALL"] { padding-inline: 9.5px; }
+.bw-btn[data-icon-only][data-size="LARGE"] { padding-inline: 13.5px; }
+.bw-wrapper[data-width="FILL"] > .bw-btn { display: flex; width: 100%; max-width: none; }
+
+.bw-btn[data-style="SOLID"] { background: var(--bw-color); border-color: var(--bw-color); color: var(--bw-solid-text); }
+.bw-btn[data-style="SOLID"][data-color="SECONDARY"] { background: #ddd; border-color: #ddd; color: var(--appian-standard, #222); }
+.bw-btn[data-style="GHOST"],
+.bw-btn[data-style="LINK"] { border-color: transparent; }
+
+.bw-btn:hover:not(:disabled) { box-shadow: 0 0 5px var(--bw-glow); }
+.bw-btn[data-style="GHOST"]:hover:not(:disabled) { background: var(--bw-color); color: var(--bw-solid-text); }
+.bw-btn[data-style="LINK"]:hover:not(:disabled) { box-shadow: none; text-decoration: underline; }
+.bw-btn:active:not(:disabled) { transform: scale(0.98); }
+.bw-btn:focus-visible { outline: none; }
+.bw-btn:focus-visible::after {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border: 2px solid currentColor;
+  pointer-events: none;
+}
+.bw-btn:disabled { opacity: 0.5; background: var(--appian-surface, #f0f0f0); cursor: default; }
+
+/* min-height keeps icon-only buttons as tall as labelled ones (live SMALL icon-only: 34×34). */
+.bw-label { display: flex; align-items: center; justify-content: center; gap: 4px; min-width: 0; min-height: 1lh; }
+.bw-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bw-icon { display: inline-flex; flex: none; }
+.bw-icon > .ai-svg { width: 1em; height: 1em; vertical-align: -0.125em; }
+
+/* Buttons inside a side-by-side item carry no margin. */
+.sbs-item > .bal-layout .bw-btn { margin-block: 0; }

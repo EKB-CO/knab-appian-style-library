@@ -1,0 +1,47 @@
+/*
+ * Global design token defaults for the Appian style library.
+ * Load once (e.g. in styles.css or angular.json "styles" array) before any component CSS.
+ * Individual component --prefix-* tokens continue to work unchanged — these are fallback roots.
+ */
+:root {
+  /* Semantic colors */
+  --appian-accent:        #1d659c;
+  --appian-negative:      #b2002c;
+  --appian-positive:      #117c00;
+  --appian-warn:          #d97706;
+  --appian-info:          #115ebb;
+  --appian-standard:      #222;
+  --appian-secondary:     #6b6b6b;
+  --appian-divider:       #d4d4d4;
+  --appian-instructions:  #666;
+
+  /* Semantic surface and tint backgrounds */
+  --appian-surface:       #f0f0f0;
+  --appian-info-bg:       #ebf4ff;
+  --appian-warn-bg:       #fff5e6;
+  --appian-positive-bg:   #edf7ee;
+  --appian-negative-bg:   #fdedf0;
+
+  /* Input widget defaults — referenced by all single-line input fields */
+  --appian-input-border:          #bdbdbd;
+  --appian-input-radius:          4px;
+  --appian-input-height:          32px;
+  --appian-input-font-size:       14px;
+  --appian-input-bg:              #fff;
+  --appian-input-disabled-bg:     #f4f4f4;
+  --appian-input-disabled-color:  #767676;
+  --appian-input-disabled-border: #d0d0d0;
+  --appian-input-readonly-bg:     #f9f9f9;
+  --appian-input-placeholder:     #9e9e9e;
+
+  /* Spacing scale */
+  --appian-space-none:      0px;
+  --appian-space-even-less: 4px;
+  --appian-space-less:      7px;
+  --appian-space-standard:  10px;
+  --appian-space-more:      28px;
+  --appian-space-even-more: 56px;
+
+  /* Typography */
+  --appian-font-family: "Open Sans", Arial, Helvetica, sans-serif;
+}

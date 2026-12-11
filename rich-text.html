@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rich text display · Appian Style Library</title>
+  <link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+  <link rel="stylesheet" href="icons/icons.css">
+  <link rel="stylesheet" href="interface_components/rich-text-display-field/rich-text-display-field.css">
+  <link rel="stylesheet" href="showcase/showcase.css">
+  <script defer src="icons/icons-data.js"></script>
+  <script defer src="icons/icons-svg.js"></script>
+  <script defer src="icons/icons.js"></script>
+  <script defer src="interface_components/rich-text-display-field/properties.js"></script>
+  <script defer src="interface_components/rich-text-display-field/rich-text-display-field.js"></script>
+  <script defer src="showcase/rich-text-showcase.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to component</a>
+  <header class="topbar"><a class="brand" href="index.html"><span class="brand-icon">S<span>l</span></span>Style library</a><span class="topbar-note">APPIAN → HTML / CSS</span><a href="https://docs.appian.com/suite/help/26.10/Rich_Text_Component.html" target="_blank" rel="noreferrer">Appian reference ↗</a></header>
+  <div class="workspace">
+    <aside class="sidebar" aria-label="Library navigation">
+      <p class="eyebrow">COMPONENTS / 03</p>
+      <a class="nav-link" href="index.html"><span>▤</span> Section layout</a>
+      <a class="nav-link" href="icons.html"><span>★</span> Icons</a>
+      <a class="nav-active" href="#main" aria-current="page"><span>¶</span> Rich text display <span class="nav-dot"></span></a>
+      <p class="sidebar-subtitle">LAYOUTS, GRID &amp; LINKS</p>
+      <a class="nav-link" href="layouts.html"><span>◫</span> Layouts page</a>
+      <a class="nav-link nav-sub" href="layouts.html#card-layout"><span>▢</span> Card layout</a>
+      <a class="nav-link nav-sub" href="layouts.html#columns-layout"><span>▥</span> Columns layout</a>
+      <a class="nav-link nav-sub" href="layouts.html#header-content-layout"><span>▔</span> Header content layout</a>
+      <a class="nav-link nav-sub" href="layouts.html#grid-field"><span>▦</span> Read-only grid</a>
+      <a class="nav-link nav-sub" href="layouts.html#link-field"><span>↗</span> Link field</a>
+      <div class="sidebar-foot"><span class="status-dot"></span> Framework independent<br><small>HTML + CSS + vanilla JavaScript</small></div>
+    </aside>
+    <main id="main">
+      <div class="breadcrumb">Library <span>/</span> Display <span>/</span> Rich text display</div>
+      <div class="page-title"><div><p class="eyebrow">DISPLAY COMPONENT</p><h1>Rich text display<span class="version">v0.1</span></h1><p class="intro">Read-only text with styles, links, icons, images and lists.</p></div><span class="function-pill">a!richTextDisplayField()</span></div>
+      <div class="meta-row"><span>12 properties</span><span>6 value functions</span><span>Text never parsed as HTML</span><span>No framework required</span></div>
+      <nav class="page-nav" aria-label="On this page"><a href="#playground">Playground</a><a href="#variants">Variant atlas</a><a href="#reference">Property reference</a><a href="#source">Appian source</a></nav>
+
+      <section id="playground" class="playground panel" aria-labelledby="playground-title">
+        <div class="panel-heading"><div><h2 id="playground-title">Component playground</h2><p>Change a property. See the result immediately.</p></div><button id="reset" type="button" class="subtle-button">↻ Reset defaults</button></div>
+        <div class="playground-grid">
+          <div class="preview-column">
+            <div class="preview-toolbar"><span><span class="status-dot"></span> LIVE PREVIEW</span><label>Canvas <select id="canvas"><option value="wide">Desktop</option><option value="narrow">Mobile · 360px</option></select></label></div>
+            <div class="preview-stage"><div id="preview-canvas"><div class="boundary">FIELD START</div><div id="preview"></div><div class="boundary">NEXT CONTENT</div></div></div>
+            <p class="helper" id="link-feedback" role="status"></p>
+            <div class="code-panel"><div class="code-toolbar"><label>Generated <select id="code-type"><option value="sail">SAIL</option><option value="angular">Angular</option><option value="config">JavaScript configuration</option><option value="html">HTML snapshot</option></select></label><button id="copy" type="button">Copy</button></div><pre><code id="generated-code"></code></pre><p class="code-note">HTML is a static snapshot. Use the JavaScript factory or the Angular component for dynamic links, help tooltips and truncation titles.</p></div>
+          </div>
+          <form id="controls" class="controls" aria-label="Rich text display properties" novalidate><div class="control-heading"><h3>Properties</h3><span>12</span></div><div id="control-fields"></div><p id="control-error" role="alert"></p></form>
+        </div>
+      </section>
+
+      <section id="variants" aria-labelledby="variants-title"><div class="section-title"><div><p class="eyebrow">DESIGN VOCABULARY</p><h2 id="variants-title">Every option, at a glance.</h2></div><p>Live components, not screenshots.</p></div><div id="variant-atlas"></div></section>
+
+      <section id="reference" class="panel" aria-labelledby="reference-title"><div class="panel-heading"><div><h2 id="reference-title">Property reference</h2><p>a!richTextDisplayField and its value functions, from the Appian 26.10 documentation. a!richTextIcon: see <a href="icons.html#reference">Icons</a>.</p></div></div><div class="table-scroll"><table><caption class="visually-hidden">Appian rich text function parameters, defaults, and supported values</caption><thead><tr><th>Property / type</th><th>Default</th><th>Options &amp; behavior</th></tr></thead><tbody id="property-reference"></tbody></table></div></section>
+
+      <section id="source" class="panel source-panel" aria-labelledby="source-title"><div><p class="eyebrow">READ-ONLY APPIAN REFERENCE</p><h2 id="source-title">From Enterprise Sales Comp</h2><p>Read directly using Appian Dev MCP: <strong>ESC_CSALeadSummary</strong>, version 1. Six rich text display fields show lead details: Last Name, Score, First Name, Company, Email and Lead Status. Each shows “–” when the value is empty.</p><pre>a!richTextDisplayField(
+  label: "Last Name",
+  value: a!defaultValue(ri!lead[...], "–")
+)</pre><button id="source-preset" type="button" class="primary-button">Load source field preset ↗</button></div><div class="source-note"><h3>Faithful contract. Transparent styling.</h3><p>Documented parameters, values, defaults and rules are mapped. Font sizes, colors, spacing and list markers are adjustable CSS approximations (<code>--rt-*</code>), not measured Appian styles.</p><p>No lead data is copied. Sample names and values are invented.</p><a href="reference/ESC_CSALeadSummary.sail">View original SAIL expression ↗</a><br><a href="README.md">Usage &amp; implementation notes ↗</a></div></section>
+      <footer>Style library <span>03 / Rich text display · Appian documentation 26.10</span></footer>
+    </main>
+  </div>
+</body>
+</html>

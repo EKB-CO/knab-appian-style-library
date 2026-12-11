@@ -1,0 +1,74 @@
+/*
+ * a!textField analog. Values approximate Appian 26.9 default-theme InputWidget
+ * (1rem = 14px): 32px input height, 1px #bdbdbd border, 4px radius, 8px side padding,
+ * 14px font, accent focus ring, #f4f4f4 disabled background.
+ * Override --ti-* tokens on .ti-field or an ancestor to theme.
+ */
+.ti-field {
+  --ti-border-color:        var(--af-input-border, #bdbdbd);
+  --ti-border-radius:       var(--af-input-radius, 4px);
+  --ti-height:              var(--af-input-height, 32px);
+  --ti-padding:             0 8px;
+  --ti-font-size:           var(--af-input-font-size, 14px);
+  --ti-bg:                  var(--af-input-bg, #fff);
+  --ti-color:               var(--af-standard, #222);
+  --ti-focus-border-color:  var(--af-focus, #1d659c);
+  --ti-disabled-bg:         var(--af-input-disabled-bg, #f4f4f4);
+  --ti-disabled-color:      var(--af-input-disabled-color, #767676);
+  --ti-disabled-border:     var(--af-input-disabled-border, #d0d0d0);
+  --ti-readonly-bg:         var(--af-input-readonly-bg, #f9f9f9);
+  --ti-error-border-color:  var(--af-negative, #b2002c);
+  --ti-placeholder-color:   var(--af-input-placeholder, #9e9e9e);
+}
+
+.ti-field input {
+  display: block;
+  width: 100%;
+  height: var(--ti-height);
+  padding: var(--ti-padding);
+  border: 1px solid var(--ti-border-color);
+  border-radius: var(--ti-border-radius);
+  background: var(--ti-bg);
+  color: var(--ti-color);
+  font: var(--ti-font-size) / 1.4 var(--af-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  box-sizing: border-box;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  text-align: start;
+}
+.ti-field[data-align="CENTER"] input { text-align: center; }
+.ti-field[data-align="END"] input    { text-align: end; }
+
+.ti-field input::placeholder { color: var(--ti-placeholder-color); }
+
+.ti-field input:focus {
+  border-color: var(--ti-focus-border-color);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--ti-focus-border-color) 25%, transparent);
+}
+
+.ti-field input:disabled {
+  background: var(--ti-disabled-bg);
+  color: var(--ti-disabled-color);
+  border-color: var(--ti-disabled-border);
+  cursor: not-allowed;
+}
+
+.ti-field input[readonly] {
+  background: var(--ti-readonly-bg);
+  cursor: default;
+}
+
+.ti-field[data-invalid] input {
+  border-color: var(--ti-error-border-color);
+}
+
+.ti-messages {
+  margin-top: 4px;
+}
+.ti-message {
+  color: var(--af-negative, #b2002c);
+  font-size: 12px;
+  line-height: 1.4;
+  margin: 0 0 2px;
+}

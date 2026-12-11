@@ -1,0 +1,36 @@
+{
+  "name": "appian-style-library",
+  "version": "0.1.0",
+  "private": true,
+  "description": "HTML/CSS analogs of Appian interface components, with Angular bindings for Appian-to-Angular migration",
+  "scripts": {
+    "test": "playwright test && ng test --watch=false",
+    "test:web": "playwright test",
+    "test:angular": "ng test --watch=false",
+    "serve": "http-server . -p 4178 -c-1",
+    "build:icons": "node icons/scripts/build-icons.mjs",
+    "create:component": "node scripts/create-component.mjs"
+  },
+  "dependencies": {
+    "@fontsource/open-sans": "^5.3.0",
+    "@fortawesome/fontawesome-free": "^6.7.2"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.3.0",
+    "@angular/cli": "^22.3.0",
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/platform-browser": "^22.3.0",
+    "@playwright/test": "^1.58.0",
+    "font-awesome": "^4.7.0",
+    "fontawesome-free-v5": "npm:@fortawesome/fontawesome-free@^5.15.4",
+    "http-server": "^14.1.1",
+    "jsdom": "^31.0.1",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.9.1",
+    "typescript": "~6.0.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Section layout · Appian Style Library</title>
+  <link rel="stylesheet" href="icons/icons.css">
+  <link rel="stylesheet" href="interface_components/section-layout/section-layout.css">
+  <link rel="stylesheet" href="showcase/showcase.css">
+  <script defer src="icons/icons-data.js"></script>
+  <script defer src="icons/icons-svg.js"></script>
+  <script defer src="icons/icons.js"></script>
+  <script defer src="interface_components/section-layout/properties.js"></script>
+  <script defer src="interface_components/section-layout/section-layout.js"></script>
+  <script defer src="showcase/showcase.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to component</a>
+  <header class="topbar"><a class="brand" href="index.html"><span class="brand-icon">S<span>l</span></span>Style library</a><span class="topbar-note">APPIAN → HTML / CSS</span><a href="https://docs.appian.com/suite/help/26.10/Section_Layout.html" target="_blank" rel="noreferrer">Appian reference ↗</a></header>
+  <div class="workspace">
+    <aside class="sidebar" aria-label="Library navigation">
+      <p class="eyebrow">COMPONENTS / 01</p>
+      <a class="nav-active" href="#main" aria-current="page"><span>▤</span> Section layout <span class="nav-dot"></span></a>
+      <a class="nav-link" href="icons.html"><span>★</span> Icons</a>
+      <a class="nav-link" href="rich-text.html"><span>¶</span> Rich text display</a>
+      <p class="sidebar-subtitle">LAYOUTS, GRID &amp; LINKS</p>
+      <a class="nav-link" href="layouts.html"><span>◫</span> Layouts page</a>
+      <a class="nav-link nav-sub" href="layouts.html#card-layout"><span>▢</span> Card layout</a>
+      <a class="nav-link nav-sub" href="layouts.html#columns-layout"><span>▥</span> Columns layout</a>
+      <a class="nav-link nav-sub" href="layouts.html#header-content-layout"><span>▔</span> Header content layout</a>
+      <a class="nav-link nav-sub" href="layouts.html#grid-field"><span>▦</span> Read-only grid</a>
+      <a class="nav-link nav-sub" href="layouts.html#link-field"><span>↗</span> Link field</a>
+      <div class="sidebar-foot"><span class="status-dot"></span> Framework independent<br><small>HTML + CSS + vanilla JavaScript</small></div>
+    </aside>
+    <main id="main">
+      <div class="breadcrumb">Library <span>/</span> Layouts <span>/</span> Section layout</div>
+      <div class="page-title"><div><p class="eyebrow">LAYOUT COMPONENT</p><h1>Section layout<span class="version">v0.1</span></h1><p class="intro">Group related content. Give every section a clear hierarchy.</p></div><span class="function-pill">a!sectionLayout()</span></div>
+      <div class="meta-row"><span>19 properties</span><span>6 label sizes</span><span>Keyboard accessible</span><span>No framework required</span></div>
+      <nav class="page-nav" aria-label="On this page"><a href="#playground">Playground</a><a href="#variants">Variant atlas</a><a href="#reference">Property reference</a><a href="#source">Appian source</a></nav>
+      <section id="playground" class="playground panel" aria-labelledby="playground-title">
+        <div class="panel-heading"><div><h2 id="playground-title">Component playground</h2><p>Change a property. See the result immediately.</p></div><button id="reset" type="button" class="subtle-button">↻ Reset defaults</button></div>
+        <div class="playground-grid">
+          <div class="preview-column">
+            <div class="preview-toolbar"><span><span class="status-dot"></span> LIVE PREVIEW</span><label>Canvas <select id="canvas"><option value="wide">Desktop</option><option value="narrow">Mobile · 360px</option></select></label></div>
+            <div class="preview-stage"><div id="preview-canvas"><div class="boundary">SECTION START</div><div id="preview"></div><div class="boundary">NEXT CONTENT</div></div></div>
+            <div class="preview-footer"><span id="preview-state" role="status">Expanded</span><button id="validate" type="button" class="subtle-button">Validate selected group</button></div>
+            <p class="helper" id="validation-feedback" role="status">Grouped validations run only after a matching validation action.</p>
+            <div class="code-panel"><div class="code-toolbar"><label>Generated <select id="code-type"><option value="config">JavaScript configuration</option><option value="html">HTML snapshot</option><option value="sail">SAIL property mapping</option></select></label><button id="copy" type="button">Copy</button></div><pre><code id="generated-code"></code></pre><p class="code-note">HTML is a static snapshot. Use the JavaScript factory for collapse and validation behavior. SAIL contents are a placeholder, not a conversion.</p></div>
+          </div>
+          <form id="controls" class="controls" aria-label="Section properties" novalidate><div class="control-heading"><h3>Properties</h3><span>19</span></div><div id="control-fields"></div><p id="control-error" role="alert"></p></form>
+        </div>
+      </section>
+      <section id="variants" aria-labelledby="variants-title"><div class="section-title"><div><p class="eyebrow">DESIGN VOCABULARY</p><h2 id="variants-title">Every option, at a glance.</h2></div><p>Live components, not screenshots.</p></div><div id="variant-atlas"></div></section>
+      <section id="reference" class="panel" aria-labelledby="reference-title"><div class="panel-heading"><div><h2 id="reference-title">Property reference</h2><p>All 19 parameters from the Appian 26.10 documentation.</p></div></div><div class="table-scroll"><table><caption class="sl-sr-only">Appian section layout properties, defaults, and supported values</caption><thead><tr><th>Property / type</th><th>Default</th><th>Options & behavior</th></tr></thead><tbody id="property-reference"></tbody></table></div></section>
+      <section id="source" class="panel source-panel" aria-labelledby="source-title"><div><p class="eyebrow">READ-ONLY APPIAN REFERENCE</p><h2 id="source-title">From Enterprise Sales Comp</h2><p>Read directly using Appian Dev MCP: <strong>ESC_CSALeadSummary</strong>, version 1. Its “Details” and “Activity” sections use the same section properties below.</p><pre>a!sectionLayout(
+  label: "Details", /* or "Activity" */
+  labelSize: "MEDIUM",
+  labelColor: "STANDARD",
+  contents: { /* card and nested components */ },
+  marginBelow: "MORE"
+)</pre><button id="source-preset" type="button" class="primary-button">Load source section preset ↗</button></div><div class="source-note"><h3>Faithful contract. Transparent styling.</h3><p>Documented values, defaults, and heading semantics are mapped. CSS pixel values and theme colors are adjustable approximations, not measured Appian styles.</p><p>Cards, fields, and tables in this demo are placeholder content, not additional completed components. No lead data is copied.</p><a href="reference/ESC_CSALeadSummary.sail">View original SAIL expression ↗</a><br><a href="README.md">Usage & implementation notes ↗</a></div></section>
+      <footer>Style library <span>01 / Section layout · Appian documentation 26.10</span></footer>
+    </main>
+  </div>
+</body>
+</html>

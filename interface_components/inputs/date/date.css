@@ -1,0 +1,74 @@
+/*
+ * a!dateField analog. Values approximate Appian 26.9 default-theme DateWidget
+ * (1rem = 14px): 32px input height, 1px #bdbdbd border, 4px radius, 8px side padding,
+ * 14px font, accent focus ring, #f4f4f4 disabled background.
+ * Override --dt-* tokens on .dt-field or an ancestor to theme.
+ */
+.dt-field {
+  --dt-border-color:        var(--af-input-border, #bdbdbd);
+  --dt-border-radius:       var(--af-input-radius, 4px);
+  --dt-height:              var(--af-input-height, 32px);
+  --dt-padding:             0 8px;
+  --dt-font-size:           var(--af-input-font-size, 14px);
+  --dt-bg:                  var(--af-input-bg, #fff);
+  --dt-color:               var(--af-standard, #222);
+  --dt-focus-border-color:  var(--af-focus, #1d659c);
+  --dt-disabled-bg:         var(--af-input-disabled-bg, #f4f4f4);
+  --dt-disabled-color:      var(--af-input-disabled-color, #767676);
+  --dt-disabled-border:     var(--af-input-disabled-border, #d0d0d0);
+  --dt-readonly-bg:         var(--af-input-readonly-bg, #f9f9f9);
+  --dt-error-border-color:  var(--af-negative, #b2002c);
+  --dt-placeholder-color:   var(--af-input-placeholder, #9e9e9e);
+}
+
+.dt-field input[type="date"] {
+  display: block;
+  width: 100%;
+  height: var(--dt-height);
+  padding: var(--dt-padding);
+  border: 1px solid var(--dt-border-color);
+  border-radius: var(--dt-border-radius);
+  background: var(--dt-bg);
+  color: var(--dt-color);
+  font: var(--dt-font-size) / 1.4 var(--af-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  box-sizing: border-box;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  /* Allow the native date picker control icon on the right */
+  padding-right: 36px;
+}
+
+.dt-field input[type="date"]::placeholder { color: var(--dt-placeholder-color); }
+
+.dt-field input[type="date"]:focus {
+  border-color: var(--dt-focus-border-color);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--dt-focus-border-color) 25%, transparent);
+}
+
+.dt-field input[type="date"]:disabled {
+  background: var(--dt-disabled-bg);
+  color: var(--dt-disabled-color);
+  border-color: var(--dt-disabled-border);
+  cursor: not-allowed;
+}
+
+.dt-field input[type="date"][readonly] {
+  background: var(--dt-readonly-bg);
+  cursor: default;
+  pointer-events: none;
+}
+
+.dt-field[data-invalid] input[type="date"] {
+  border-color: var(--dt-error-border-color);
+}
+
+.dt-messages {
+  margin-top: 4px;
+}
+.dt-message {
+  color: var(--af-negative, #b2002c);
+  font-size: 12px;
+  line-height: 1.4;
+  margin: 0 0 2px;
+}

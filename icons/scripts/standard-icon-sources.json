@@ -1,0 +1,3444 @@
+{
+ "ad": {
+  "source": "fa5-solid:ad"
+ },
+ "address-book": {
+  "source": "fa5-solid:address-book"
+ },
+ "address-book-o": {
+  "source": "fa5-regular:address-book"
+ },
+ "address-card": {
+  "source": "fa5-solid:address-card"
+ },
+ "address-card-o": {
+  "source": "fa5-regular:address-card"
+ },
+ "adjust": {
+  "source": "fa5-solid:adjust"
+ },
+ "align-center": {
+  "source": "fa5-solid:align-center"
+ },
+ "align-justify": {
+  "source": "fa5-solid:align-justify"
+ },
+ "align-left": {
+  "source": "fa5-solid:align-left"
+ },
+ "align-right": {
+  "source": "fa5-solid:align-right"
+ },
+ "allergies": {
+  "source": "fa5-solid:allergies"
+ },
+ "ambulance": {
+  "source": "fa5-solid:ambulance"
+ },
+ "american-sign-language-interpreting": {
+  "source": "fa5-solid:american-sign-language-interpreting"
+ },
+ "anchor": {
+  "source": "fa5-solid:anchor"
+ },
+ "angle-double-down-bold": {
+  "source": "fa5-solid:angle-double-down"
+ },
+ "angle-double-left-bold": {
+  "source": "fa5-solid:angle-double-left"
+ },
+ "angle-double-right-bold": {
+  "source": "fa5-solid:angle-double-right"
+ },
+ "angle-double-up-bold": {
+  "source": "fa5-solid:angle-double-up"
+ },
+ "angle-down-bold": {
+  "source": "fa5-solid:angle-down"
+ },
+ "angle-left-bold": {
+  "source": "fa5-solid:angle-left"
+ },
+ "angle-right-bold": {
+  "source": "fa5-solid:angle-right"
+ },
+ "angle-up-bold": {
+  "source": "fa5-solid:angle-up"
+ },
+ "angry": {
+  "source": "fa5-solid:angry"
+ },
+ "angry-o": {
+  "source": "fa5-regular:angry"
+ },
+ "apple": {
+  "source": "fa5-solid:apple-alt"
+ },
+ "archive": {
+  "source": "fa5-solid:archive"
+ },
+ "archway": {
+  "source": "fa5-solid:archway"
+ },
+ "area-chart": {
+  "source": "fa5-solid:chart-area"
+ },
+ "arrow-circle-down": {
+  "source": "fa5-solid:arrow-circle-down"
+ },
+ "arrow-circle-down-alt": {
+  "source": "fa5-solid:arrow-alt-circle-down"
+ },
+ "arrow-circle-left": {
+  "source": "fa5-solid:arrow-circle-left"
+ },
+ "arrow-circle-left-alt": {
+  "source": "fa5-solid:arrow-alt-circle-left"
+ },
+ "arrow-circle-o-down": {
+  "source": "fa5-regular:arrow-alt-circle-down"
+ },
+ "arrow-circle-o-left": {
+  "source": "fa5-regular:arrow-alt-circle-left"
+ },
+ "arrow-circle-o-right": {
+  "source": "fa5-regular:arrow-alt-circle-right"
+ },
+ "arrow-circle-o-up": {
+  "source": "fa5-regular:arrow-alt-circle-up"
+ },
+ "arrow-circle-right": {
+  "source": "fa5-solid:arrow-circle-right"
+ },
+ "arrow-circle-right-alt": {
+  "source": "fa5-solid:arrow-alt-circle-right"
+ },
+ "arrow-circle-up": {
+  "source": "fa5-solid:arrow-circle-up"
+ },
+ "arrow-circle-up-alt": {
+  "source": "fa5-solid:arrow-alt-circle-up"
+ },
+ "arrow-down": {
+  "source": "fa5-solid:arrow-down"
+ },
+ "arrow-left": {
+  "source": "fa5-solid:arrow-left"
+ },
+ "arrow-right": {
+  "source": "fa5-solid:arrow-right"
+ },
+ "arrow-up": {
+  "source": "fa5-solid:arrow-up"
+ },
+ "arrows": {
+  "source": "fa5-solid:arrows-alt"
+ },
+ "arrows-alt": {
+  "source": "fa5-solid:expand-arrows-alt"
+ },
+ "arrows-h": {
+  "source": "fa5-solid:arrows-alt-h"
+ },
+ "arrows-v": {
+  "source": "fa5-solid:arrows-alt-v"
+ },
+ "assistive-listening-systems": {
+  "source": "fa5-solid:assistive-listening-systems"
+ },
+ "asterisk": {
+  "source": "fa5-solid:asterisk"
+ },
+ "at": {
+  "source": "fa5-solid:at"
+ },
+ "atlas": {
+  "source": "fa5-solid:atlas"
+ },
+ "atom": {
+  "source": "fa5-solid:atom"
+ },
+ "audio-description": {
+  "source": "fa5-solid:audio-description"
+ },
+ "award": {
+  "source": "fa5-solid:award"
+ },
+ "baby": {
+  "source": "fa5-solid:baby"
+ },
+ "baby-carriage": {
+  "source": "fa5-solid:baby-carriage"
+ },
+ "backspace": {
+  "source": "fa5-solid:backspace"
+ },
+ "backward": {
+  "source": "fa5-solid:backward"
+ },
+ "bacon": {
+  "source": "fa5-solid:bacon"
+ },
+ "bacteria": {
+  "source": "fa5-solid:bacteria"
+ },
+ "bacterium": {
+  "source": "fa5-solid:bacterium"
+ },
+ "balance-scale": {
+  "source": "fa5-solid:balance-scale"
+ },
+ "balance-scale-left": {
+  "source": "fa5-solid:balance-scale-left"
+ },
+ "balance-scale-right": {
+  "source": "fa5-solid:balance-scale-right"
+ },
+ "ban": {
+  "source": "fa5-solid:ban"
+ },
+ "band-aid": {
+  "source": "fa5-solid:band-aid"
+ },
+ "bar-chart": {
+  "source": "fa5-solid:chart-bar"
+ },
+ "barcode": {
+  "source": "fa5-solid:barcode"
+ },
+ "bars": {
+  "source": "fa5-solid:bars"
+ },
+ "baseball": {
+  "source": "fa5-solid:baseball-ball"
+ },
+ "basketball": {
+  "source": "fa5-solid:basketball-ball"
+ },
+ "battery-empty": {
+  "source": "fa5-solid:battery-empty"
+ },
+ "battery-full": {
+  "source": "fa5-solid:battery-full"
+ },
+ "battery-half": {
+  "source": "fa5-solid:battery-half"
+ },
+ "battery-quarter": {
+  "source": "fa5-solid:battery-quarter"
+ },
+ "battery-three-quarters": {
+  "source": "fa5-solid:battery-three-quarters"
+ },
+ "bed": {
+  "source": "fa5-solid:bed"
+ },
+ "beer": {
+  "source": "fa5-solid:beer"
+ },
+ "bell": {
+  "source": "fa5-solid:bell"
+ },
+ "bell-o": {
+  "source": "fa5-regular:bell"
+ },
+ "bell-slash": {
+  "source": "fa5-solid:bell-slash"
+ },
+ "bell-slash-o": {
+  "source": "fa5-regular:bell-slash"
+ },
+ "bezier-curve": {
+  "source": "fa5-solid:bezier-curve"
+ },
+ "bicycle": {
+  "source": "fa5-solid:bicycle"
+ },
+ "biking": {
+  "source": "fa5-solid:biking"
+ },
+ "binoculars": {
+  "source": "fa5-solid:binoculars"
+ },
+ "biohazard": {
+  "source": "fa5-solid:biohazard"
+ },
+ "blender": {
+  "source": "fa5-solid:blender"
+ },
+ "blind": {
+  "source": "fa5-solid:blind"
+ },
+ "blog": {
+  "source": "fa5-solid:blog"
+ },
+ "bold": {
+  "source": "fa5-solid:bold"
+ },
+ "bolt": {
+  "source": "fa5-solid:bolt"
+ },
+ "bomb": {
+  "source": "fa5-solid:bomb"
+ },
+ "bone": {
+  "source": "fa5-solid:bone"
+ },
+ "book": {
+  "source": "fa5-solid:book"
+ },
+ "book-dead": {
+  "source": "fa5-solid:book-dead"
+ },
+ "book-medical": {
+  "source": "fa5-solid:book-medical"
+ },
+ "book-open": {
+  "source": "fa5-solid:book-open"
+ },
+ "book-reader": {
+  "source": "fa5-solid:book-reader"
+ },
+ "bookmark": {
+  "source": "fa5-solid:bookmark"
+ },
+ "bookmark-o": {
+  "source": "fa5-regular:bookmark"
+ },
+ "border-all": {
+  "source": "fa5-solid:border-all"
+ },
+ "border-none": {
+  "source": "fa5-solid:border-none"
+ },
+ "border-style": {
+  "source": "fa5-solid:border-style"
+ },
+ "bowling-ball": {
+  "source": "fa5-solid:bowling-ball"
+ },
+ "box": {
+  "source": "fa5-solid:box"
+ },
+ "box-open": {
+  "source": "fa5-solid:box-open"
+ },
+ "box-tissue": {
+  "source": "fa5-solid:box-tissue"
+ },
+ "boxes": {
+  "source": "fa5-solid:boxes"
+ },
+ "braille": {
+  "source": "fa5-solid:braille"
+ },
+ "brain": {
+  "source": "fa5-solid:brain"
+ },
+ "bread-slice": {
+  "source": "fa5-solid:bread-slice"
+ },
+ "briefcase": {
+  "source": "fa5-solid:briefcase"
+ },
+ "briefcase-medical": {
+  "source": "fa5-solid:briefcase-medical"
+ },
+ "broadcast-tower": {
+  "source": "fa5-solid:broadcast-tower"
+ },
+ "broom": {
+  "source": "fa5-solid:broom"
+ },
+ "brush": {
+  "source": "fa5-solid:brush"
+ },
+ "bug": {
+  "source": "fa5-solid:bug"
+ },
+ "building": {
+  "source": "fa5-solid:building"
+ },
+ "building-o": {
+  "source": "fa5-regular:building"
+ },
+ "bullhorn": {
+  "source": "fa5-solid:bullhorn"
+ },
+ "bullseye-alt": {
+  "source": "fa5-solid:bullseye"
+ },
+ "burn": {
+  "source": "fa5-solid:burn"
+ },
+ "bus": {
+  "source": "fa5-solid:bus"
+ },
+ "bus-alt": {
+  "source": "fa5-solid:bus-alt"
+ },
+ "business-time": {
+  "source": "fa5-solid:business-time"
+ },
+ "calculator": {
+  "source": "fa5-solid:calculator"
+ },
+ "camera": {
+  "source": "fa5-solid:camera"
+ },
+ "camera-retro": {
+  "source": "fa5-solid:camera-retro"
+ },
+ "campground": {
+  "source": "fa5-solid:campground"
+ },
+ "candy-cane": {
+  "source": "fa5-solid:candy-cane"
+ },
+ "capsules": {
+  "source": "fa5-solid:capsules"
+ },
+ "car": {
+  "source": "fa5-solid:car-alt"
+ },
+ "car-alt": {
+  "source": "fa5-solid:car"
+ },
+ "car-battery": {
+  "source": "fa5-solid:car-battery"
+ },
+ "car-crash": {
+  "source": "fa5-solid:car-crash"
+ },
+ "car-side": {
+  "source": "fa5-solid:car-side"
+ },
+ "caravan": {
+  "source": "fa5-solid:caravan"
+ },
+ "caret-down": {
+  "source": "fa5-solid:caret-down"
+ },
+ "caret-left": {
+  "source": "fa5-solid:caret-left"
+ },
+ "caret-right": {
+  "source": "fa5-solid:caret-right"
+ },
+ "caret-square-down": {
+  "source": "fa5-solid:caret-square-down"
+ },
+ "caret-square-left": {
+  "source": "fa5-solid:caret-square-left"
+ },
+ "caret-square-o-down": {
+  "source": "fa5-regular:caret-square-down"
+ },
+ "caret-square-o-left": {
+  "source": "fa5-regular:caret-square-left"
+ },
+ "caret-square-o-right": {
+  "source": "fa5-regular:caret-square-right"
+ },
+ "caret-square-o-up": {
+  "source": "fa5-regular:caret-square-up"
+ },
+ "caret-square-right": {
+  "source": "fa5-solid:caret-square-right"
+ },
+ "caret-square-up": {
+  "source": "fa5-solid:caret-square-up"
+ },
+ "caret-up": {
+  "source": "fa5-solid:caret-up"
+ },
+ "carrot": {
+  "source": "fa5-solid:carrot"
+ },
+ "cash-register": {
+  "source": "fa5-solid:cash-register"
+ },
+ "cat": {
+  "source": "fa5-solid:cat"
+ },
+ "cc": {
+  "source": "fa5-regular:closed-captioning"
+ },
+ "certificate": {
+  "source": "fa5-solid:certificate"
+ },
+ "chair": {
+  "source": "fa5-solid:chair"
+ },
+ "chalkboard": {
+  "source": "fa5-solid:chalkboard"
+ },
+ "chalkboard-teacher": {
+  "source": "fa5-solid:chalkboard-teacher"
+ },
+ "charging-station": {
+  "source": "fa5-solid:charging-station"
+ },
+ "check": {
+  "source": "fa5-solid:check"
+ },
+ "check-circle": {
+  "source": "fa5-solid:check-circle"
+ },
+ "check-circle-o": {
+  "source": "fa5-regular:check-circle"
+ },
+ "check-double": {
+  "source": "fa5-solid:check-double"
+ },
+ "check-square": {
+  "source": "fa5-solid:check-square"
+ },
+ "check-square-o-alt": {
+  "source": "fa5-regular:check-square"
+ },
+ "cheese": {
+  "source": "fa5-solid:cheese"
+ },
+ "chess": {
+  "source": "fa5-solid:chess"
+ },
+ "chess-bishop": {
+  "source": "fa5-solid:chess-bishop"
+ },
+ "chess-board": {
+  "source": "fa5-solid:chess-board"
+ },
+ "chess-king": {
+  "source": "fa5-solid:chess-king"
+ },
+ "chess-knight": {
+  "source": "fa5-solid:chess-knight"
+ },
+ "chess-pawn": {
+  "source": "fa5-solid:chess-pawn"
+ },
+ "chess-queen": {
+  "source": "fa5-solid:chess-queen"
+ },
+ "chess-rook": {
+  "source": "fa5-solid:chess-rook"
+ },
+ "chevron-circle-down": {
+  "source": "fa5-solid:chevron-circle-down"
+ },
+ "chevron-circle-left": {
+  "source": "fa5-solid:chevron-circle-left"
+ },
+ "chevron-circle-right": {
+  "source": "fa5-solid:chevron-circle-right"
+ },
+ "chevron-circle-up": {
+  "source": "fa5-solid:chevron-circle-up"
+ },
+ "chevron-down": {
+  "source": "fa5-solid:chevron-down"
+ },
+ "chevron-left": {
+  "source": "fa5-solid:chevron-left"
+ },
+ "chevron-right": {
+  "source": "fa5-solid:chevron-right"
+ },
+ "chevron-up": {
+  "source": "fa5-solid:chevron-up"
+ },
+ "child": {
+  "source": "fa5-solid:child"
+ },
+ "circle-large": {
+  "source": "fa5-solid:circle"
+ },
+ "circle-o-large": {
+  "source": "fa5-regular:circle"
+ },
+ "circle-o-notch": {
+  "source": "fa5-solid:circle-notch"
+ },
+ "city": {
+  "source": "fa5-solid:city"
+ },
+ "clinic-medical": {
+  "source": "fa5-solid:clinic-medical"
+ },
+ "clipboard": {
+  "source": "fa5-solid:paste"
+ },
+ "clipboard-alt": {
+  "source": "fa5-solid:clipboard"
+ },
+ "clipboard-check": {
+  "source": "fa5-solid:clipboard-check"
+ },
+ "clipboard-list": {
+  "source": "fa5-solid:clipboard-list"
+ },
+ "clipboard-o": {
+  "source": "fa5-regular:clipboard"
+ },
+ "clock": {
+  "source": "fa5-solid:clock"
+ },
+ "clock-o": {
+  "source": "fa5-regular:clock"
+ },
+ "clone": {
+  "source": "fa5-regular:clone"
+ },
+ "clone-solid": {
+  "source": "fa5-solid:clone"
+ },
+ "closed-captioning-solid": {
+  "source": "fa5-solid:closed-captioning"
+ },
+ "cloud": {
+  "source": "fa5-solid:cloud"
+ },
+ "cloud-download": {
+  "source": "fa5-solid:cloud-download-alt"
+ },
+ "cloud-moon": {
+  "source": "fa5-solid:cloud-moon"
+ },
+ "cloud-moon-rain": {
+  "source": "fa5-solid:cloud-moon-rain"
+ },
+ "cloud-rain": {
+  "source": "fa5-solid:cloud-rain"
+ },
+ "cloud-showers-heavy": {
+  "source": "fa5-solid:cloud-showers-heavy"
+ },
+ "cloud-sun": {
+  "source": "fa5-solid:cloud-sun"
+ },
+ "cloud-sun-rain": {
+  "source": "fa5-solid:cloud-sun-rain"
+ },
+ "cloud-upload": {
+  "source": "fa5-solid:cloud-upload-alt"
+ },
+ "cocktail": {
+  "source": "fa5-solid:cocktail"
+ },
+ "code": {
+  "source": "fa5-solid:code"
+ },
+ "code-fork": {
+  "source": "fa5-solid:code-branch"
+ },
+ "coffee": {
+  "source": "fa5-solid:coffee"
+ },
+ "cog": {
+  "source": "fa5-solid:cog"
+ },
+ "cogs": {
+  "source": "fa5-solid:cogs"
+ },
+ "coins": {
+  "source": "fa5-solid:coins"
+ },
+ "columns": {
+  "source": "fa5-solid:columns"
+ },
+ "comment": {
+  "source": "fa5-solid:comment"
+ },
+ "comment-alt": {
+  "source": "fa5-solid:comment-alt"
+ },
+ "comment-dollar": {
+  "source": "fa5-solid:comment-dollar"
+ },
+ "comment-medical": {
+  "source": "fa5-solid:comment-medical"
+ },
+ "comment-o": {
+  "source": "fa5-regular:comment"
+ },
+ "comment-o-alt": {
+  "source": "fa5-regular:comment-alt"
+ },
+ "comment-slash": {
+  "source": "fa5-solid:comment-slash"
+ },
+ "commenting": {
+  "source": "fa5-solid:comment-dots"
+ },
+ "commenting-o": {
+  "source": "fa5-regular:comment-dots"
+ },
+ "comments": {
+  "source": "fa5-solid:comments"
+ },
+ "comments-dollar": {
+  "source": "fa5-solid:comments-dollar"
+ },
+ "comments-o": {
+  "source": "fa5-regular:comments"
+ },
+ "compact-disc": {
+  "source": "fa5-solid:compact-disc"
+ },
+ "compass": {
+  "source": "fa5-regular:compass"
+ },
+ "compass-solid": {
+  "source": "fa5-solid:compass"
+ },
+ "compress": {
+  "source": "fa5-solid:compress-alt"
+ },
+ "compress-arrows": {
+  "source": "fa5-solid:compress-arrows-alt"
+ },
+ "compress-corners": {
+  "source": "fa5-solid:compress"
+ },
+ "concierge-bell": {
+  "source": "fa5-solid:concierge-bell"
+ },
+ "cookie": {
+  "source": "fa5-solid:cookie"
+ },
+ "cookie-bite": {
+  "source": "fa5-solid:cookie-bite"
+ },
+ "copyright": {
+  "source": "fa5-regular:copyright"
+ },
+ "copyright-solid": {
+  "source": "fa5-solid:copyright"
+ },
+ "couch": {
+  "source": "fa5-solid:couch"
+ },
+ "credit-card": {
+  "source": "fa5-regular:credit-card"
+ },
+ "credit-card-solid": {
+  "source": "fa5-solid:credit-card"
+ },
+ "crop": {
+  "source": "fa5-solid:crop"
+ },
+ "crop-alt": {
+  "source": "fa5-solid:crop-alt"
+ },
+ "crosshairs": {
+  "source": "fa5-solid:crosshairs"
+ },
+ "crow": {
+  "source": "fa5-solid:crow"
+ },
+ "crown": {
+  "source": "fa5-solid:crown"
+ },
+ "crutch": {
+  "source": "fa5-solid:crutch"
+ },
+ "cube": {
+  "source": "fa5-solid:cube"
+ },
+ "cubes": {
+  "source": "fa5-solid:cubes"
+ },
+ "cutlery": {
+  "source": "fa5-solid:utensils"
+ },
+ "database": {
+  "source": "fa5-solid:database"
+ },
+ "deaf": {
+  "source": "fa5-solid:deaf"
+ },
+ "desktop": {
+  "source": "fa5-solid:desktop"
+ },
+ "diagnoses": {
+  "source": "fa5-solid:diagnoses"
+ },
+ "diamond": {
+  "source": "fa5-regular:gem"
+ },
+ "dice": {
+  "source": "fa5-solid:dice"
+ },
+ "dice-d20": {
+  "source": "fa5-solid:dice-d20"
+ },
+ "dice-d6": {
+  "source": "fa5-solid:dice-d6"
+ },
+ "dice-five": {
+  "source": "fa5-solid:dice-five"
+ },
+ "dice-four": {
+  "source": "fa5-solid:dice-four"
+ },
+ "dice-one": {
+  "source": "fa5-solid:dice-one"
+ },
+ "dice-six": {
+  "source": "fa5-solid:dice-six"
+ },
+ "dice-three": {
+  "source": "fa5-solid:dice-three"
+ },
+ "dice-two": {
+  "source": "fa5-solid:dice-two"
+ },
+ "digital-tachograph": {
+  "source": "fa5-solid:digital-tachograph"
+ },
+ "directions": {
+  "source": "fa5-solid:directions"
+ },
+ "disease": {
+  "source": "fa5-solid:disease"
+ },
+ "divide": {
+  "source": "fa5-solid:divide"
+ },
+ "dizzy": {
+  "source": "fa5-solid:dizzy"
+ },
+ "dizzy-o": {
+  "source": "fa5-regular:dizzy"
+ },
+ "dna": {
+  "source": "fa5-solid:dna"
+ },
+ "dog": {
+  "source": "fa5-solid:dog"
+ },
+ "dolly": {
+  "source": "fa5-solid:dolly"
+ },
+ "dolly-flatbed": {
+  "source": "fa5-solid:dolly-flatbed"
+ },
+ "donate": {
+  "source": "fa5-solid:donate"
+ },
+ "door-closed": {
+  "source": "fa5-solid:door-closed"
+ },
+ "door-open": {
+  "source": "fa5-solid:door-open"
+ },
+ "dot-circle-large": {
+  "source": "fa5-solid:dot-circle"
+ },
+ "dot-circle-o-large": {
+  "source": "fa5-regular:dot-circle"
+ },
+ "dove": {
+  "source": "fa5-solid:dove"
+ },
+ "download": {
+  "source": "fa5-solid:download"
+ },
+ "drafting-compass": {
+  "source": "fa5-solid:drafting-compass"
+ },
+ "dragon": {
+  "source": "fa5-solid:dragon"
+ },
+ "draw-polygon": {
+  "source": "fa5-solid:draw-polygon"
+ },
+ "drum": {
+  "source": "fa5-solid:drum"
+ },
+ "drum-steelpan": {
+  "source": "fa5-solid:drum-steelpan"
+ },
+ "drumstick-bite": {
+  "source": "fa5-solid:drumstick-bite"
+ },
+ "dumbbell": {
+  "source": "fa5-solid:dumbbell"
+ },
+ "dumpster": {
+  "source": "fa5-solid:dumpster"
+ },
+ "dungeon": {
+  "source": "fa5-solid:dungeon"
+ },
+ "egg": {
+  "source": "fa5-solid:egg"
+ },
+ "eject": {
+  "source": "fa5-solid:eject"
+ },
+ "ellipsis-h": {
+  "source": "fa5-solid:ellipsis-h"
+ },
+ "ellipsis-v": {
+  "source": "fa5-solid:ellipsis-v"
+ },
+ "envelope": {
+  "source": "fa5-solid:envelope"
+ },
+ "envelope-o": {
+  "source": "fa5-regular:envelope"
+ },
+ "envelope-square": {
+  "source": "fa5-solid:envelope-square"
+ },
+ "equals": {
+  "source": "fa5-solid:equals"
+ },
+ "eraser": {
+  "source": "fa5-solid:eraser"
+ },
+ "ethernet": {
+  "source": "fa5-solid:ethernet"
+ },
+ "eur": {
+  "source": "fa5-solid:euro-sign"
+ },
+ "exchange": {
+  "source": "fa5-solid:exchange-alt"
+ },
+ "exclamation": {
+  "source": "fa5-solid:exclamation"
+ },
+ "exclamation-circle": {
+  "source": "fa5-solid:exclamation-circle"
+ },
+ "expand": {
+  "source": "fa5-solid:expand-alt"
+ },
+ "expand-alt": {
+  "source": "fa5-solid:expand"
+ },
+ "external-link-square": {
+  "source": "fa5-solid:external-link-square-alt"
+ },
+ "eyedropper-solid": {
+  "source": "fa5-solid:eye-dropper"
+ },
+ "fan": {
+  "source": "fa5-solid:fan"
+ },
+ "fast-backward": {
+  "source": "fa5-solid:fast-backward"
+ },
+ "fast-forward": {
+  "source": "fa5-solid:fast-forward"
+ },
+ "faucet": {
+  "source": "fa5-solid:faucet"
+ },
+ "fax": {
+  "source": "fa5-solid:fax"
+ },
+ "feather": {
+  "source": "fa5-solid:feather"
+ },
+ "feather-alt": {
+  "source": "fa5-solid:feather-alt"
+ },
+ "female": {
+  "source": "fa5-solid:female"
+ },
+ "fighter-jet": {
+  "source": "fa5-solid:fighter-jet"
+ },
+ "file": {
+  "source": "fa5-solid:file"
+ },
+ "file-archive": {
+  "source": "fa5-solid:file-archive"
+ },
+ "file-archive-o": {
+  "source": "fa5-regular:file-archive"
+ },
+ "file-audio": {
+  "source": "fa5-solid:file-audio"
+ },
+ "file-audio-o": {
+  "source": "fa5-regular:file-audio"
+ },
+ "file-code": {
+  "source": "fa5-solid:file-code"
+ },
+ "file-code-o": {
+  "source": "fa5-regular:file-code"
+ },
+ "file-contract": {
+  "source": "fa5-solid:file-contract"
+ },
+ "file-csv": {
+  "source": "fa5-solid:file-csv"
+ },
+ "file-download": {
+  "source": "fa5-solid:file-download"
+ },
+ "file-excel": {
+  "source": "fa5-solid:file-excel"
+ },
+ "file-excel-o": {
+  "source": "fa5-regular:file-excel"
+ },
+ "file-export": {
+  "source": "fa5-solid:file-export"
+ },
+ "file-image": {
+  "source": "fa5-solid:file-image"
+ },
+ "file-image-o": {
+  "source": "fa5-regular:file-image"
+ },
+ "file-import": {
+  "source": "fa5-solid:file-import"
+ },
+ "file-invoice": {
+  "source": "fa5-solid:file-invoice"
+ },
+ "file-invoice-dollar": {
+  "source": "fa5-solid:file-invoice-dollar"
+ },
+ "file-medical": {
+  "source": "fa5-solid:file-medical"
+ },
+ "file-medical-alt": {
+  "source": "fa5-solid:file-medical-alt"
+ },
+ "file-o": {
+  "source": "fa5-regular:file"
+ },
+ "file-pdf": {
+  "source": "fa5-solid:file-pdf"
+ },
+ "file-pdf-o": {
+  "source": "fa5-regular:file-pdf"
+ },
+ "file-powerpoint": {
+  "source": "fa5-solid:file-powerpoint"
+ },
+ "file-powerpoint-o": {
+  "source": "fa5-regular:file-powerpoint"
+ },
+ "file-prescription": {
+  "source": "fa5-solid:file-prescription"
+ },
+ "file-signature": {
+  "source": "fa5-solid:file-signature"
+ },
+ "file-text": {
+  "source": "fa5-solid:file-alt"
+ },
+ "file-text-o": {
+  "source": "fa5-regular:file-alt"
+ },
+ "file-upload": {
+  "source": "fa5-solid:file-upload"
+ },
+ "file-video": {
+  "source": "fa5-solid:file-video"
+ },
+ "file-video-o": {
+  "source": "fa5-regular:file-video"
+ },
+ "file-word": {
+  "source": "fa5-solid:file-word"
+ },
+ "file-word-o": {
+  "source": "fa5-regular:file-word"
+ },
+ "files-o": {
+  "source": "fa5-regular:copy"
+ },
+ "files-solid": {
+  "source": "fa5-solid:copy"
+ },
+ "fill": {
+  "source": "fa5-solid:fill"
+ },
+ "fill-drip": {
+  "source": "fa5-solid:fill-drip"
+ },
+ "film": {
+  "source": "fa5-solid:film"
+ },
+ "filter": {
+  "source": "fa5-solid:filter"
+ },
+ "fingerprint": {
+  "source": "fa5-solid:fingerprint"
+ },
+ "fire-alt": {
+  "source": "fa5-solid:fire-alt"
+ },
+ "fire-extinguisher": {
+  "source": "fa5-solid:fire-extinguisher"
+ },
+ "first-aid": {
+  "source": "fa5-solid:first-aid"
+ },
+ "fish": {
+  "source": "fa5-solid:fish"
+ },
+ "fist-raised": {
+  "source": "fa5-solid:fist-raised"
+ },
+ "flag": {
+  "source": "fa5-solid:flag"
+ },
+ "flag-checkered": {
+  "source": "fa5-solid:flag-checkered"
+ },
+ "flag-o": {
+  "source": "fa5-regular:flag"
+ },
+ "flame": {
+  "source": "fa5-solid:fire"
+ },
+ "flask": {
+  "source": "fa5-solid:flask"
+ },
+ "flushed": {
+  "source": "fa5-solid:flushed"
+ },
+ "flushed-o": {
+  "source": "fa5-regular:flushed"
+ },
+ "folder": {
+  "source": "fa5-solid:folder"
+ },
+ "folder-minus": {
+  "source": "fa5-solid:folder-minus"
+ },
+ "folder-o": {
+  "source": "fa5-regular:folder"
+ },
+ "folder-open": {
+  "source": "fa5-solid:folder-open"
+ },
+ "folder-open-o": {
+  "source": "fa5-regular:folder-open"
+ },
+ "folder-plus": {
+  "source": "fa5-solid:folder-plus"
+ },
+ "font": {
+  "source": "fa5-solid:font"
+ },
+ "football": {
+  "source": "fa5-solid:football-ball"
+ },
+ "forward": {
+  "source": "fa5-solid:forward"
+ },
+ "frog": {
+  "source": "fa5-solid:frog"
+ },
+ "frown": {
+  "source": "fa5-solid:frown"
+ },
+ "frown-alt": {
+  "source": "fa5-solid:frown-open"
+ },
+ "frown-o": {
+  "source": "fa5-regular:frown"
+ },
+ "frown-o-alt": {
+  "source": "fa5-regular:frown-open"
+ },
+ "funnel-dollar": {
+  "source": "fa5-solid:funnel-dollar"
+ },
+ "futbol-alt": {
+  "source": "fa5-regular:futbol"
+ },
+ "futbol-o": {
+  "source": "fa5-solid:futbol"
+ },
+ "gas-pump": {
+  "source": "fa5-solid:gas-pump"
+ },
+ "gavel": {
+  "source": "fa5-solid:gavel"
+ },
+ "gbp": {
+  "source": "fa5-solid:pound-sign"
+ },
+ "gem": {
+  "source": "fa5-solid:gem"
+ },
+ "genderless": {
+  "source": "fa5-solid:genderless"
+ },
+ "ghost": {
+  "source": "fa5-solid:ghost"
+ },
+ "gifts": {
+  "source": "fa5-solid:gifts"
+ },
+ "glass": {
+  "source": "fa5-solid:glass-martini"
+ },
+ "glass-cheers": {
+  "source": "fa5-solid:glass-cheers"
+ },
+ "glass-martini": {
+  "source": "fa5-solid:glass-martini-alt"
+ },
+ "glass-whiskey": {
+  "source": "fa5-solid:glass-whiskey"
+ },
+ "glasses": {
+  "source": "fa5-solid:glasses"
+ },
+ "globe": {
+  "source": "fa5-solid:globe-americas"
+ },
+ "globe-africa": {
+  "source": "fa5-solid:globe-africa"
+ },
+ "globe-alt": {
+  "source": "fa5-solid:globe"
+ },
+ "globe-asia": {
+  "source": "fa5-solid:globe-asia"
+ },
+ "globe-europe": {
+  "source": "fa5-solid:globe-europe"
+ },
+ "golf-ball": {
+  "source": "fa5-solid:golf-ball"
+ },
+ "graduation-cap": {
+  "source": "fa5-solid:graduation-cap"
+ },
+ "greater-than": {
+  "source": "fa5-solid:greater-than"
+ },
+ "greater-than-equal": {
+  "source": "fa5-solid:greater-than-equal"
+ },
+ "grimace": {
+  "source": "fa5-solid:grimace"
+ },
+ "grimace-o": {
+  "source": "fa5-regular:grimace"
+ },
+ "grin": {
+  "source": "fa5-solid:grin"
+ },
+ "grin-alt": {
+  "source": "fa5-solid:grin-alt"
+ },
+ "grin-alt-o": {
+  "source": "fa5-regular:grin-alt"
+ },
+ "grin-beam": {
+  "source": "fa5-solid:grin-beam"
+ },
+ "grin-beam-o": {
+  "source": "fa5-regular:grin-beam"
+ },
+ "grin-beam-sweat": {
+  "source": "fa5-solid:grin-beam-sweat"
+ },
+ "grin-beam-sweat-o": {
+  "source": "fa5-regular:grin-beam-sweat"
+ },
+ "grin-hearts": {
+  "source": "fa5-solid:grin-hearts"
+ },
+ "grin-hearts-o": {
+  "source": "fa5-regular:grin-hearts"
+ },
+ "grin-o": {
+  "source": "fa5-regular:grin"
+ },
+ "grin-squint": {
+  "source": "fa5-solid:grin-squint"
+ },
+ "grin-squint-o": {
+  "source": "fa5-regular:grin-squint"
+ },
+ "grin-squint-tears": {
+  "source": "fa5-solid:grin-squint-tears"
+ },
+ "grin-squint-tears-o": {
+  "source": "fa5-regular:grin-squint-tears"
+ },
+ "grin-stars": {
+  "source": "fa5-solid:grin-stars"
+ },
+ "grin-stars-o": {
+  "source": "fa5-regular:grin-stars"
+ },
+ "grin-tears": {
+  "source": "fa5-solid:grin-tears"
+ },
+ "grin-tears-o": {
+  "source": "fa5-regular:grin-tears"
+ },
+ "grin-tongue": {
+  "source": "fa5-solid:grin-tongue"
+ },
+ "grin-tongue-o": {
+  "source": "fa5-regular:grin-tongue"
+ },
+ "grin-tongue-squint": {
+  "source": "fa5-solid:grin-tongue-squint"
+ },
+ "grin-tongue-squint-o": {
+  "source": "fa5-regular:grin-tongue-squint"
+ },
+ "grin-tongue-wink": {
+  "source": "fa5-solid:grin-tongue-wink"
+ },
+ "grin-tongue-wink-o": {
+  "source": "fa5-regular:grin-tongue-wink"
+ },
+ "grin-wink": {
+  "source": "fa5-solid:grin-wink"
+ },
+ "grin-wink-o": {
+  "source": "fa5-regular:grin-wink"
+ },
+ "grip-horizontal": {
+  "source": "fa5-solid:grip-horizontal"
+ },
+ "grip-lines": {
+  "source": "fa5-solid:grip-lines"
+ },
+ "grip-lines-vertical": {
+  "source": "fa5-solid:grip-lines-vertical"
+ },
+ "grip-vertical": {
+  "source": "fa5-solid:grip-vertical"
+ },
+ "guitar": {
+  "source": "fa5-solid:guitar"
+ },
+ "h-square": {
+  "source": "fa5-solid:h-square"
+ },
+ "hamburger": {
+  "source": "fa5-solid:hamburger"
+ },
+ "hammer": {
+  "source": "fa5-solid:hammer"
+ },
+ "hand-down": {
+  "source": "fa5-solid:hand-point-down"
+ },
+ "hand-holding": {
+  "source": "fa5-solid:hand-holding"
+ },
+ "hand-holding-heart": {
+  "source": "fa5-solid:hand-holding-heart"
+ },
+ "hand-holding-medical": {
+  "source": "fa5-solid:hand-holding-medical"
+ },
+ "hand-holding-usd": {
+  "source": "fa5-solid:hand-holding-usd"
+ },
+ "hand-holding-water": {
+  "source": "fa5-solid:hand-holding-water"
+ },
+ "hand-left": {
+  "source": "fa5-solid:hand-point-left"
+ },
+ "hand-lizard": {
+  "source": "fa5-solid:hand-lizard"
+ },
+ "hand-lizard-o": {
+  "source": "fa5-regular:hand-lizard"
+ },
+ "hand-o-down": {
+  "source": "fa5-regular:hand-point-down"
+ },
+ "hand-o-left": {
+  "source": "fa5-regular:hand-point-left"
+ },
+ "hand-o-right": {
+  "source": "fa5-regular:hand-point-right"
+ },
+ "hand-o-up": {
+  "source": "fa5-regular:hand-point-up"
+ },
+ "hand-paper": {
+  "source": "fa5-solid:hand-paper"
+ },
+ "hand-paper-o": {
+  "source": "fa5-regular:hand-paper"
+ },
+ "hand-peace": {
+  "source": "fa5-solid:hand-peace"
+ },
+ "hand-peace-o": {
+  "source": "fa5-regular:hand-peace"
+ },
+ "hand-pointer": {
+  "source": "fa5-solid:hand-pointer"
+ },
+ "hand-pointer-o": {
+  "source": "fa5-regular:hand-pointer"
+ },
+ "hand-right": {
+  "source": "fa5-solid:hand-point-right"
+ },
+ "hand-rock": {
+  "source": "fa5-solid:hand-rock"
+ },
+ "hand-rock-o": {
+  "source": "fa5-regular:hand-rock"
+ },
+ "hand-scissors": {
+  "source": "fa5-solid:hand-scissors"
+ },
+ "hand-scissors-o": {
+  "source": "fa5-regular:hand-scissors"
+ },
+ "hand-sparkles": {
+  "source": "fa5-solid:hand-sparkles"
+ },
+ "hand-spock": {
+  "source": "fa5-solid:hand-spock"
+ },
+ "hand-spock-o": {
+  "source": "fa5-regular:hand-spock"
+ },
+ "hand-up": {
+  "source": "fa5-solid:hand-point-up"
+ },
+ "hands": {
+  "source": "fa5-solid:hands"
+ },
+ "hands-helping": {
+  "source": "fa5-solid:hands-helping"
+ },
+ "hands-wash": {
+  "source": "fa5-solid:hands-wash"
+ },
+ "handshake": {
+  "source": "fa5-solid:handshake"
+ },
+ "handshake-alt-slash": {
+  "source": "fa5-solid:handshake-alt-slash"
+ },
+ "handshake-o": {
+  "source": "fa5-regular:handshake"
+ },
+ "handshake-slash": {
+  "source": "fa5-solid:handshake-slash"
+ },
+ "hard-hat": {
+  "source": "fa5-solid:hard-hat"
+ },
+ "hashtag": {
+  "source": "fa5-solid:hashtag"
+ },
+ "hat-cowboy": {
+  "source": "fa5-solid:hat-cowboy"
+ },
+ "hat-cowboy-side": {
+  "source": "fa5-solid:hat-cowboy-side"
+ },
+ "hat-wizard": {
+  "source": "fa5-solid:hat-wizard"
+ },
+ "hdd": {
+  "source": "fa5-solid:hdd"
+ },
+ "hdd-o": {
+  "source": "fa5-regular:hdd"
+ },
+ "head-side-cough": {
+  "source": "fa5-solid:head-side-cough"
+ },
+ "head-side-cough-slash": {
+  "source": "fa5-solid:head-side-cough-slash"
+ },
+ "head-side-mask": {
+  "source": "fa5-solid:head-side-mask"
+ },
+ "head-side-virus": {
+  "source": "fa5-solid:head-side-virus"
+ },
+ "header": {
+  "source": "fa5-solid:heading"
+ },
+ "headphones": {
+  "source": "fa5-solid:headphones"
+ },
+ "headphones-alt": {
+  "source": "fa5-solid:headphones-alt"
+ },
+ "headset": {
+  "source": "fa5-solid:headset"
+ },
+ "heart": {
+  "source": "fa5-solid:heart"
+ },
+ "heart-broken": {
+  "source": "fa5-solid:heart-broken"
+ },
+ "heart-o": {
+  "source": "fa5-regular:heart"
+ },
+ "heartbeat": {
+  "source": "fa5-solid:heartbeat"
+ },
+ "helicopter": {
+  "source": "fa5-solid:helicopter"
+ },
+ "highlighter": {
+  "source": "fa5-solid:highlighter"
+ },
+ "hiking": {
+  "source": "fa5-solid:hiking"
+ },
+ "hippo": {
+  "source": "fa5-solid:hippo"
+ },
+ "history": {
+  "source": "fa5-solid:history"
+ },
+ "hockey-puck": {
+  "source": "fa5-solid:hockey-puck"
+ },
+ "holly-berry": {
+  "source": "fa5-solid:holly-berry"
+ },
+ "home": {
+  "source": "fa5-solid:home"
+ },
+ "home-user": {
+  "source": "fa5-solid:house-user"
+ },
+ "horse": {
+  "source": "fa5-solid:horse"
+ },
+ "horse-head": {
+  "source": "fa5-solid:horse-head"
+ },
+ "hospital": {
+  "source": "fa5-solid:hospital"
+ },
+ "hospital-alt": {
+  "source": "fa5-solid:hospital-alt"
+ },
+ "hospital-o": {
+  "source": "fa5-regular:hospital"
+ },
+ "hospital-symbol": {
+  "source": "fa5-solid:hospital-symbol"
+ },
+ "hospital-user": {
+  "source": "fa5-solid:hospital-user"
+ },
+ "hot-tub": {
+  "source": "fa5-solid:hot-tub"
+ },
+ "hotdog": {
+  "source": "fa5-solid:hotdog"
+ },
+ "hotel-alt": {
+  "source": "fa5-solid:hotel"
+ },
+ "hourglass": {
+  "source": "fa5-solid:hourglass"
+ },
+ "hourglass-end": {
+  "source": "fa5-solid:hourglass-end"
+ },
+ "hourglass-half": {
+  "source": "fa5-solid:hourglass-half"
+ },
+ "hourglass-o": {
+  "source": "fa5-regular:hourglass"
+ },
+ "hourglass-start": {
+  "source": "fa5-solid:hourglass-start"
+ },
+ "house-damage": {
+  "source": "fa5-solid:house-damage"
+ },
+ "hryvnia": {
+  "source": "fa5-solid:hryvnia"
+ },
+ "i-cursor": {
+  "source": "fa5-solid:i-cursor"
+ },
+ "ice-cream": {
+  "source": "fa5-solid:ice-cream"
+ },
+ "icicles": {
+  "source": "fa5-solid:icicles"
+ },
+ "icons": {
+  "source": "fa5-solid:icons"
+ },
+ "id-badge": {
+  "source": "fa5-regular:id-badge"
+ },
+ "id-badge-solid": {
+  "source": "fa5-solid:id-badge"
+ },
+ "id-card": {
+  "source": "fa5-solid:id-card"
+ },
+ "id-card-o": {
+  "source": "fa5-regular:id-card"
+ },
+ "id-tag": {
+  "source": "fa5-solid:id-card-alt"
+ },
+ "igloo": {
+  "source": "fa5-solid:igloo"
+ },
+ "ils": {
+  "source": "fa5-solid:shekel-sign"
+ },
+ "inbox": {
+  "source": "fa5-solid:inbox"
+ },
+ "indent": {
+  "source": "fa5-solid:indent"
+ },
+ "industry": {
+  "source": "fa5-solid:industry"
+ },
+ "infinity": {
+  "source": "fa5-solid:infinity"
+ },
+ "info": {
+  "source": "fa5-solid:info"
+ },
+ "info-circle": {
+  "source": "fa5-solid:info-circle"
+ },
+ "inr": {
+  "source": "fa5-solid:rupee-sign"
+ },
+ "italic": {
+  "source": "fa5-solid:italic"
+ },
+ "jpy": {
+  "source": "fa5-solid:yen-sign"
+ },
+ "key-alt": {
+  "source": "fa5-solid:key"
+ },
+ "keyboard": {
+  "source": "fa5-solid:keyboard"
+ },
+ "keyboard-o": {
+  "source": "fa5-regular:keyboard"
+ },
+ "kiwi-bird": {
+  "source": "fa5-solid:kiwi-bird"
+ },
+ "krw": {
+  "source": "fa5-solid:won-sign"
+ },
+ "landmark": {
+  "source": "fa5-solid:landmark"
+ },
+ "language": {
+  "source": "fa5-solid:language"
+ },
+ "laptop": {
+  "source": "fa5-solid:laptop"
+ },
+ "laptop-code": {
+  "source": "fa5-solid:laptop-code"
+ },
+ "laptop-house": {
+  "source": "fa5-solid:laptop-house"
+ },
+ "laptop-medical": {
+  "source": "fa5-solid:laptop-medical"
+ },
+ "laugh": {
+  "source": "fa5-solid:laugh"
+ },
+ "laugh-beam": {
+  "source": "fa5-solid:laugh-beam"
+ },
+ "laugh-beam-o": {
+  "source": "fa5-regular:laugh-beam"
+ },
+ "laugh-o": {
+  "source": "fa5-regular:laugh"
+ },
+ "laugh-squint": {
+  "source": "fa5-solid:laugh-squint"
+ },
+ "laugh-squint-o": {
+  "source": "fa5-regular:laugh-squint"
+ },
+ "laugh-wink": {
+  "source": "fa5-solid:laugh-wink"
+ },
+ "laugh-wink-o": {
+  "source": "fa5-regular:laugh-wink"
+ },
+ "layer-group": {
+  "source": "fa5-solid:layer-group"
+ },
+ "leaf": {
+  "source": "fa5-solid:leaf"
+ },
+ "lemon": {
+  "source": "fa5-solid:lemon"
+ },
+ "lemon-o": {
+  "source": "fa5-regular:lemon"
+ },
+ "less-than": {
+  "source": "fa5-solid:less-than"
+ },
+ "less-than-equal": {
+  "source": "fa5-solid:less-than-equal"
+ },
+ "level-down": {
+  "source": "fa5-solid:level-down-alt"
+ },
+ "level-up": {
+  "source": "fa5-solid:level-up-alt"
+ },
+ "life-ring": {
+  "source": "fa5-regular:life-ring"
+ },
+ "life-ring-solid": {
+  "source": "fa5-solid:life-ring"
+ },
+ "lightbulb": {
+  "source": "fa5-solid:lightbulb"
+ },
+ "lightbulb-o": {
+  "source": "fa5-regular:lightbulb"
+ },
+ "line-chart": {
+  "source": "fa5-solid:chart-line"
+ },
+ "link": {
+  "source": "fa5-solid:link"
+ },
+ "list": {
+  "source": "fa5-solid:list"
+ },
+ "list-alt": {
+  "source": "fa5-regular:list-alt"
+ },
+ "list-alt-solid": {
+  "source": "fa5-solid:list-alt"
+ },
+ "list-ol": {
+  "source": "fa5-solid:list-ol"
+ },
+ "list-ul": {
+  "source": "fa5-solid:list-ul"
+ },
+ "location-arrow": {
+  "source": "fa5-solid:location-arrow"
+ },
+ "lock": {
+  "source": "fa5-solid:lock"
+ },
+ "long-arrow-down": {
+  "source": "fa5-solid:long-arrow-alt-down"
+ },
+ "long-arrow-left": {
+  "source": "fa5-solid:long-arrow-alt-left"
+ },
+ "long-arrow-right": {
+  "source": "fa5-solid:long-arrow-alt-right"
+ },
+ "long-arrow-up": {
+  "source": "fa5-solid:long-arrow-alt-up"
+ },
+ "luggage-cart": {
+  "source": "fa5-solid:luggage-cart"
+ },
+ "lungs": {
+  "source": "fa5-solid:lungs"
+ },
+ "lungs-virus": {
+  "source": "fa5-solid:lungs-virus"
+ },
+ "magic": {
+  "source": "fa5-solid:magic"
+ },
+ "magnet": {
+  "source": "fa5-solid:magnet"
+ },
+ "mail-bulk": {
+  "source": "fa5-solid:mail-bulk"
+ },
+ "male": {
+  "source": "fa5-solid:male"
+ },
+ "map": {
+  "source": "fa5-solid:map"
+ },
+ "map-marked": {
+  "source": "fa5-solid:map-marked-alt"
+ },
+ "map-marked-solid": {
+  "source": "fa5-solid:map-marked"
+ },
+ "map-marker": {
+  "source": "fa5-solid:map-marker-alt"
+ },
+ "map-marker-solid": {
+  "source": "fa5-solid:map-marker"
+ },
+ "map-o": {
+  "source": "fa5-regular:map"
+ },
+ "map-pin": {
+  "source": "fa5-solid:map-pin"
+ },
+ "map-signs": {
+  "source": "fa5-solid:map-signs"
+ },
+ "marker": {
+  "source": "fa5-solid:marker"
+ },
+ "mars": {
+  "source": "fa5-solid:mars"
+ },
+ "mars-double": {
+  "source": "fa5-solid:mars-double"
+ },
+ "mars-stroke": {
+  "source": "fa5-solid:mars-stroke"
+ },
+ "mars-stroke-h": {
+  "source": "fa5-solid:mars-stroke-h"
+ },
+ "mars-stroke-v": {
+  "source": "fa5-solid:mars-stroke-v"
+ },
+ "mask": {
+  "source": "fa5-solid:mask"
+ },
+ "medal": {
+  "source": "fa5-solid:medal"
+ },
+ "meh": {
+  "source": "fa5-solid:meh"
+ },
+ "meh-blank": {
+  "source": "fa5-solid:meh-blank"
+ },
+ "meh-o": {
+  "source": "fa5-regular:meh"
+ },
+ "meh-o-blank": {
+  "source": "fa5-regular:meh-blank"
+ },
+ "meh-o-rolling-eyes": {
+  "source": "fa5-regular:meh-rolling-eyes"
+ },
+ "meh-rolling-eyes": {
+  "source": "fa5-solid:meh-rolling-eyes"
+ },
+ "memory": {
+  "source": "fa5-solid:memory"
+ },
+ "mercury": {
+  "source": "fa5-solid:mercury"
+ },
+ "meteor": {
+  "source": "fa5-solid:meteor"
+ },
+ "microchip": {
+  "source": "fa5-solid:microchip"
+ },
+ "microphone": {
+  "source": "fa5-solid:microphone"
+ },
+ "microphone-alt": {
+  "source": "fa5-solid:microphone-alt"
+ },
+ "microphone-alt-slash": {
+  "source": "fa5-solid:microphone-alt-slash"
+ },
+ "microphone-slash": {
+  "source": "fa5-solid:microphone-slash"
+ },
+ "microscope": {
+  "source": "fa5-solid:microscope"
+ },
+ "minus": {
+  "source": "fa5-solid:minus"
+ },
+ "minus-circle": {
+  "source": "fa5-solid:minus-circle"
+ },
+ "minus-square": {
+  "source": "fa5-solid:minus-square"
+ },
+ "minus-square-o": {
+  "source": "fa5-regular:minus-square"
+ },
+ "mitten": {
+  "source": "fa5-solid:mitten"
+ },
+ "mobile-alt": {
+  "source": "fa5-solid:mobile-alt"
+ },
+ "mobile-alt-solid": {
+  "source": "fa5-solid:mobile"
+ },
+ "money": {
+  "source": "fa5-regular:money-bill-alt"
+ },
+ "money-check": {
+  "source": "fa5-solid:money-check"
+ },
+ "money-check-alt": {
+  "source": "fa5-solid:money-check-alt"
+ },
+ "money-solid": {
+  "source": "fa5-solid:money-bill-alt"
+ },
+ "money-solid-alt": {
+  "source": "fa5-solid:money-bill"
+ },
+ "money-wave": {
+  "source": "fa5-solid:money-bill-wave"
+ },
+ "money-wave-alt": {
+  "source": "fa5-solid:money-bill-wave-alt"
+ },
+ "monument": {
+  "source": "fa5-solid:monument"
+ },
+ "moon": {
+  "source": "fa5-solid:moon"
+ },
+ "moon-o": {
+  "source": "fa5-regular:moon"
+ },
+ "mortar-pestle": {
+  "source": "fa5-solid:mortar-pestle"
+ },
+ "motorcycle": {
+  "source": "fa5-solid:motorcycle"
+ },
+ "mountain": {
+  "source": "fa5-solid:mountain"
+ },
+ "mouse": {
+  "source": "fa5-solid:mouse"
+ },
+ "mouse-pointer": {
+  "source": "fa5-solid:mouse-pointer"
+ },
+ "mug-hot": {
+  "source": "fa5-solid:mug-hot"
+ },
+ "music": {
+  "source": "fa5-solid:music"
+ },
+ "network-wired": {
+  "source": "fa5-solid:network-wired"
+ },
+ "neuter": {
+  "source": "fa5-solid:neuter"
+ },
+ "newspaper-o": {
+  "source": "fa5-regular:newspaper"
+ },
+ "newspaper-solid": {
+  "source": "fa5-solid:newspaper"
+ },
+ "not-equal": {
+  "source": "fa5-solid:not-equal"
+ },
+ "notes-medical": {
+  "source": "fa5-solid:notes-medical"
+ },
+ "object-group": {
+  "source": "fa5-regular:object-group"
+ },
+ "object-group-solid": {
+  "source": "fa5-solid:object-group"
+ },
+ "object-ungroup": {
+  "source": "fa5-regular:object-ungroup"
+ },
+ "object-ungroup-solid": {
+  "source": "fa5-solid:object-ungroup"
+ },
+ "oil-can": {
+  "source": "fa5-solid:oil-can"
+ },
+ "otter": {
+  "source": "fa5-solid:otter"
+ },
+ "outdent": {
+  "source": "fa5-solid:outdent"
+ },
+ "pager": {
+  "source": "fa5-solid:pager"
+ },
+ "paint-brush": {
+  "source": "fa5-solid:paint-brush"
+ },
+ "paint-roller": {
+  "source": "fa5-solid:paint-roller"
+ },
+ "palette": {
+  "source": "fa5-solid:palette"
+ },
+ "pallet": {
+  "source": "fa5-solid:pallet"
+ },
+ "paper-plane": {
+  "source": "fa5-solid:paper-plane"
+ },
+ "paper-plane-o": {
+  "source": "fa5-regular:paper-plane"
+ },
+ "paperclip-bold": {
+  "source": "fa5-solid:paperclip"
+ },
+ "parachute-box": {
+  "source": "fa5-solid:parachute-box"
+ },
+ "paragraph": {
+  "source": "fa5-solid:paragraph"
+ },
+ "parking": {
+  "source": "fa5-solid:parking"
+ },
+ "passport": {
+  "source": "fa5-solid:passport"
+ },
+ "pause": {
+  "source": "fa5-solid:pause"
+ },
+ "pause-circle": {
+  "source": "fa5-solid:pause-circle"
+ },
+ "pause-circle-o": {
+  "source": "fa5-regular:pause-circle"
+ },
+ "paw": {
+  "source": "fa5-solid:paw"
+ },
+ "peace": {
+  "source": "fa5-solid:peace"
+ },
+ "pen": {
+  "source": "fa5-solid:pen"
+ },
+ "pen-alt": {
+  "source": "fa5-solid:pen-alt"
+ },
+ "pen-fancy": {
+  "source": "fa5-solid:pen-fancy"
+ },
+ "pen-nib": {
+  "source": "fa5-solid:pen-nib"
+ },
+ "pencil": {
+  "source": "fa5-solid:pencil-alt"
+ },
+ "pencil-ruler": {
+  "source": "fa5-solid:pencil-ruler"
+ },
+ "pencil-square": {
+  "source": "fa5-solid:pen-square"
+ },
+ "pencil-square-o": {
+  "source": "fa5-solid:edit"
+ },
+ "pencil-square-o-alt": {
+  "source": "fa5-regular:edit"
+ },
+ "people-arrows": {
+  "source": "fa5-solid:people-arrows"
+ },
+ "people-carry": {
+  "source": "fa5-solid:people-carry"
+ },
+ "pepper-hot": {
+  "source": "fa5-solid:pepper-hot"
+ },
+ "percent": {
+  "source": "fa5-solid:percent"
+ },
+ "percent-alt": {
+  "source": "fa5-solid:percentage"
+ },
+ "person-booth": {
+  "source": "fa5-solid:person-booth"
+ },
+ "phone": {
+  "source": "fa5-solid:phone-alt"
+ },
+ "phone-alt": {
+  "source": "fa5-solid:phone"
+ },
+ "phone-alt-slash": {
+  "source": "fa5-solid:phone-slash"
+ },
+ "phone-square": {
+  "source": "fa5-solid:phone-square-alt"
+ },
+ "phone-square-alt": {
+  "source": "fa5-solid:phone-square"
+ },
+ "picture": {
+  "source": "fa5-solid:image"
+ },
+ "picture-o": {
+  "source": "fa5-regular:image"
+ },
+ "picture-video": {
+  "source": "fa5-solid:photo-video"
+ },
+ "pictures": {
+  "source": "fa5-solid:images"
+ },
+ "pictures-o": {
+  "source": "fa5-regular:images"
+ },
+ "pie-chart": {
+  "source": "fa5-solid:chart-pie"
+ },
+ "piggy-bank": {
+  "source": "fa5-solid:piggy-bank"
+ },
+ "pills": {
+  "source": "fa5-solid:pills"
+ },
+ "pizza-slice": {
+  "source": "fa5-solid:pizza-slice"
+ },
+ "place-of-worship": {
+  "source": "fa5-solid:place-of-worship"
+ },
+ "plane": {
+  "source": "fa5-solid:plane"
+ },
+ "plane-arrival": {
+  "source": "fa5-solid:plane-arrival"
+ },
+ "plane-departure": {
+  "source": "fa5-solid:plane-departure"
+ },
+ "plane-slash": {
+  "source": "fa5-solid:plane-slash"
+ },
+ "play": {
+  "source": "fa5-solid:play"
+ },
+ "play-circle": {
+  "source": "fa5-solid:play-circle"
+ },
+ "play-circle-o": {
+  "source": "fa5-regular:play-circle"
+ },
+ "plug": {
+  "source": "fa5-solid:plug"
+ },
+ "plus": {
+  "source": "fa5-solid:plus"
+ },
+ "plus-circle": {
+  "source": "fa5-solid:plus-circle"
+ },
+ "plus-square": {
+  "source": "fa5-solid:plus-square"
+ },
+ "plus-square-o": {
+  "source": "fa5-regular:plus-square"
+ },
+ "podcast": {
+  "source": "fa5-solid:podcast"
+ },
+ "poll": {
+  "source": "fa5-solid:poll"
+ },
+ "poll-h": {
+  "source": "fa5-solid:poll-h"
+ },
+ "portrait": {
+  "source": "fa5-solid:portrait"
+ },
+ "power-off": {
+  "source": "fa5-solid:power-off"
+ },
+ "prescription": {
+  "source": "fa5-solid:prescription"
+ },
+ "prescription-bottle": {
+  "source": "fa5-solid:prescription-bottle"
+ },
+ "prescription-bottle-alt": {
+  "source": "fa5-solid:prescription-bottle-alt"
+ },
+ "print": {
+  "source": "fa5-solid:print"
+ },
+ "procedures": {
+  "source": "fa5-solid:procedures"
+ },
+ "project-diagram": {
+  "source": "fa5-solid:project-diagram"
+ },
+ "pump-medical": {
+  "source": "fa5-solid:pump-medical"
+ },
+ "pump-soap": {
+  "source": "fa5-solid:pump-soap"
+ },
+ "puzzle-piece": {
+  "source": "fa5-solid:puzzle-piece"
+ },
+ "qrcode": {
+  "source": "fa5-solid:qrcode"
+ },
+ "question": {
+  "source": "fa5-solid:question"
+ },
+ "question-circle": {
+  "source": "fa5-solid:question-circle"
+ },
+ "question-circle-o": {
+  "source": "fa5-regular:question-circle"
+ },
+ "quote-left": {
+  "source": "fa5-solid:quote-left"
+ },
+ "quote-right": {
+  "source": "fa5-solid:quote-right"
+ },
+ "radiation": {
+  "source": "fa5-solid:radiation"
+ },
+ "radiation-alt": {
+  "source": "fa5-solid:radiation-alt"
+ },
+ "rainbow": {
+  "source": "fa5-solid:rainbow"
+ },
+ "random": {
+  "source": "fa5-solid:random"
+ },
+ "receipt": {
+  "source": "fa5-solid:receipt"
+ },
+ "record-vinyl": {
+  "source": "fa5-solid:record-vinyl"
+ },
+ "recycle": {
+  "source": "fa5-solid:recycle"
+ },
+ "refresh": {
+  "source": "fa5-solid:sync-alt"
+ },
+ "refresh-alt": {
+  "source": "fa5-solid:sync"
+ },
+ "registered": {
+  "source": "fa5-regular:registered"
+ },
+ "registered-solid": {
+  "source": "fa5-solid:registered"
+ },
+ "remove-format": {
+  "source": "fa5-solid:remove-format"
+ },
+ "repeat": {
+  "source": "fa5-solid:redo-alt"
+ },
+ "repeat-alt": {
+  "source": "fa5-solid:redo"
+ },
+ "reply": {
+  "source": "fa5-solid:reply"
+ },
+ "reply-all": {
+  "source": "fa5-solid:reply-all"
+ },
+ "restroom": {
+  "source": "fa5-solid:restroom"
+ },
+ "retweet": {
+  "source": "fa5-solid:retweet"
+ },
+ "ribbon": {
+  "source": "fa5-solid:ribbon"
+ },
+ "ring": {
+  "source": "fa5-solid:ring"
+ },
+ "road": {
+  "source": "fa5-solid:road"
+ },
+ "robot": {
+  "source": "fa5-solid:robot"
+ },
+ "rocket": {
+  "source": "fa5-solid:rocket"
+ },
+ "route": {
+  "source": "fa5-solid:route"
+ },
+ "rss": {
+  "source": "fa5-solid:rss"
+ },
+ "rss-square": {
+  "source": "fa5-solid:rss-square"
+ },
+ "rub": {
+  "source": "fa5-solid:ruble-sign"
+ },
+ "ruler": {
+  "source": "fa5-solid:ruler"
+ },
+ "ruler-combined": {
+  "source": "fa5-solid:ruler-combined"
+ },
+ "ruler-horizontal": {
+  "source": "fa5-solid:ruler-horizontal"
+ },
+ "ruler-vertical": {
+  "source": "fa5-solid:ruler-vertical"
+ },
+ "running": {
+  "source": "fa5-solid:running"
+ },
+ "sad-cry": {
+  "source": "fa5-solid:sad-cry"
+ },
+ "sad-cry-o": {
+  "source": "fa5-regular:sad-cry"
+ },
+ "sad-tear": {
+  "source": "fa5-solid:sad-tear"
+ },
+ "sad-tear-o": {
+  "source": "fa5-regular:sad-tear"
+ },
+ "satellite": {
+  "source": "fa5-solid:satellite"
+ },
+ "satellite-dish": {
+  "source": "fa5-solid:satellite-dish"
+ },
+ "school": {
+  "source": "fa5-solid:school"
+ },
+ "scissors-solid": {
+  "source": "fa5-solid:cut"
+ },
+ "screwdriver": {
+  "source": "fa5-solid:screwdriver"
+ },
+ "scroll": {
+  "source": "fa5-solid:scroll"
+ },
+ "sd-card": {
+  "source": "fa5-solid:sd-card"
+ },
+ "search": {
+  "source": "fa5-solid:search"
+ },
+ "search-dollar": {
+  "source": "fa5-solid:search-dollar"
+ },
+ "search-location": {
+  "source": "fa5-solid:search-location"
+ },
+ "search-minus": {
+  "source": "fa5-solid:search-minus"
+ },
+ "search-plus": {
+  "source": "fa5-solid:search-plus"
+ },
+ "seedling": {
+  "source": "fa5-solid:seedling"
+ },
+ "server": {
+  "source": "fa5-solid:server"
+ },
+ "shapes": {
+  "source": "fa5-solid:shapes"
+ },
+ "share": {
+  "source": "fa5-solid:share"
+ },
+ "share-alt": {
+  "source": "fa5-solid:share-alt"
+ },
+ "share-alt-square": {
+  "source": "fa5-solid:share-alt-square"
+ },
+ "shield": {
+  "source": "fa5-solid:shield-alt"
+ },
+ "shield-virus": {
+  "source": "fa5-solid:shield-virus"
+ },
+ "ship": {
+  "source": "fa5-solid:ship"
+ },
+ "shipping-fast": {
+  "source": "fa5-solid:shipping-fast"
+ },
+ "shoe-prints": {
+  "source": "fa5-solid:shoe-prints"
+ },
+ "shopping-basket": {
+  "source": "fa5-solid:shopping-basket"
+ },
+ "shower": {
+  "source": "fa5-solid:shower"
+ },
+ "shuttle-van": {
+  "source": "fa5-solid:shuttle-van"
+ },
+ "sign": {
+  "source": "fa5-solid:sign"
+ },
+ "sign-in": {
+  "source": "fa5-solid:sign-in-alt"
+ },
+ "sign-out": {
+  "source": "fa5-solid:sign-out-alt"
+ },
+ "signal": {
+  "source": "fa5-solid:signal"
+ },
+ "signature": {
+  "source": "fa5-solid:signature"
+ },
+ "sim-card": {
+  "source": "fa5-solid:sim-card"
+ },
+ "sink": {
+  "source": "fa5-solid:sink"
+ },
+ "sitemap": {
+  "source": "fa5-solid:sitemap"
+ },
+ "skating": {
+  "source": "fa5-solid:skating"
+ },
+ "skiing": {
+  "source": "fa5-solid:skiing"
+ },
+ "skiing-nordic": {
+  "source": "fa5-solid:skiing-nordic"
+ },
+ "skull": {
+  "source": "fa5-solid:skull"
+ },
+ "skull-crossbones": {
+  "source": "fa5-solid:skull-crossbones"
+ },
+ "slash": {
+  "source": "fa5-solid:slash"
+ },
+ "sleigh": {
+  "source": "fa5-solid:sleigh"
+ },
+ "sliders": {
+  "source": "fa5-solid:sliders-h"
+ },
+ "smile": {
+  "source": "fa5-solid:smile"
+ },
+ "smile-beam": {
+  "source": "fa5-solid:smile-beam"
+ },
+ "smile-o": {
+  "source": "fa5-regular:smile"
+ },
+ "smile-o-beam": {
+  "source": "fa5-regular:smile-beam"
+ },
+ "smile-o-wink": {
+  "source": "fa5-regular:smile-wink"
+ },
+ "smile-wink": {
+  "source": "fa5-solid:smile-wink"
+ },
+ "smog": {
+  "source": "fa5-solid:smog"
+ },
+ "smoking": {
+  "source": "fa5-solid:smoking"
+ },
+ "smoking-ban": {
+  "source": "fa5-solid:smoking-ban"
+ },
+ "sms": {
+  "source": "fa5-solid:sms"
+ },
+ "snowboarding": {
+  "source": "fa5-solid:snowboarding"
+ },
+ "snowflake": {
+  "source": "fa5-solid:snowflake"
+ },
+ "snowflake-o": {
+  "source": "fa5-regular:snowflake"
+ },
+ "snowman": {
+  "source": "fa5-solid:snowman"
+ },
+ "snowplow": {
+  "source": "fa5-solid:snowplow"
+ },
+ "soap": {
+  "source": "fa5-solid:soap"
+ },
+ "socks": {
+  "source": "fa5-solid:socks"
+ },
+ "solar-panel": {
+  "source": "fa5-solid:solar-panel"
+ },
+ "sort": {
+  "source": "fa5-solid:sort"
+ },
+ "sort-alpha-asc": {
+  "source": "fa5-solid:sort-alpha-down"
+ },
+ "sort-alpha-asc-alt": {
+  "source": "fa5-solid:sort-alpha-up-alt"
+ },
+ "sort-alpha-desc": {
+  "source": "fa5-solid:sort-alpha-down-alt"
+ },
+ "sort-alpha-desc-alt": {
+  "source": "fa5-solid:sort-alpha-up"
+ },
+ "sort-amount-asc": {
+  "source": "fa5-solid:sort-amount-down-alt"
+ },
+ "sort-amount-asc-alt": {
+  "source": "fa5-solid:sort-amount-up"
+ },
+ "sort-amount-desc": {
+  "source": "fa5-solid:sort-amount-down"
+ },
+ "sort-amount-desc-alt": {
+  "source": "fa5-solid:sort-amount-up-alt"
+ },
+ "sort-asc": {
+  "source": "fa5-solid:sort-up"
+ },
+ "sort-desc": {
+  "source": "fa5-solid:sort-down"
+ },
+ "sort-numeric-asc": {
+  "source": "fa5-solid:sort-numeric-down"
+ },
+ "sort-numeric-asc-alt": {
+  "source": "fa5-solid:sort-numeric-up-alt"
+ },
+ "sort-numeric-desc": {
+  "source": "fa5-solid:sort-numeric-down-alt"
+ },
+ "sort-numeric-desc-alt": {
+  "source": "fa5-solid:sort-numeric-up-alt"
+ },
+ "spa": {
+  "source": "fa5-solid:spa"
+ },
+ "space-shuttle": {
+  "source": "fa5-solid:space-shuttle"
+ },
+ "spell-check": {
+  "source": "fa5-solid:spell-check"
+ },
+ "spider": {
+  "source": "fa5-solid:spider"
+ },
+ "spinner-alt": {
+  "source": "fa5-solid:spinner"
+ },
+ "splotch": {
+  "source": "fa5-solid:splotch"
+ },
+ "spoon": {
+  "source": "fa5-solid:utensil-spoon"
+ },
+ "spray-can": {
+  "source": "fa5-solid:spray-can"
+ },
+ "square": {
+  "source": "fa5-solid:square"
+ },
+ "square-full": {
+  "source": "fa5-solid:square-full"
+ },
+ "square-o": {
+  "source": "fa5-regular:square"
+ },
+ "square-root": {
+  "source": "fa5-solid:square-root-alt"
+ },
+ "stamp": {
+  "source": "fa5-solid:stamp"
+ },
+ "star": {
+  "source": "fa5-solid:star"
+ },
+ "star-half": {
+  "source": "fa5-solid:star-half"
+ },
+ "star-half-alt": {
+  "source": "fa5-regular:star-half"
+ },
+ "star-half-o": {
+  "source": "fa5-solid:star-half-alt"
+ },
+ "star-o": {
+  "source": "fa5-regular:star"
+ },
+ "star-of-life": {
+  "source": "fa5-solid:star-of-life"
+ },
+ "step-backward": {
+  "source": "fa5-solid:step-backward"
+ },
+ "step-forward": {
+  "source": "fa5-solid:step-forward"
+ },
+ "stethoscope": {
+  "source": "fa5-solid:stethoscope"
+ },
+ "sticky-note": {
+  "source": "fa5-solid:sticky-note"
+ },
+ "sticky-note-o": {
+  "source": "fa5-regular:sticky-note"
+ },
+ "stop": {
+  "source": "fa5-solid:square"
+ },
+ "stop-circle": {
+  "source": "fa5-solid:stop-circle"
+ },
+ "stop-circle-o": {
+  "source": "fa5-regular:stop-circle"
+ },
+ "stopwatch": {
+  "source": "fa5-solid:stopwatch"
+ },
+ "stopwatch-20": {
+  "source": "fa5-solid:stopwatch-20"
+ },
+ "store": {
+  "source": "fa5-solid:store"
+ },
+ "store-alt": {
+  "source": "fa5-solid:store-alt"
+ },
+ "store-alt-slash": {
+  "source": "fa5-solid:store-alt-slash"
+ },
+ "store-slash": {
+  "source": "fa5-solid:store-slash"
+ },
+ "stream": {
+  "source": "fa5-solid:stream"
+ },
+ "street-view": {
+  "source": "fa5-solid:street-view"
+ },
+ "strikethrough": {
+  "source": "fa5-solid:strikethrough"
+ },
+ "stroopwafel": {
+  "source": "fa5-solid:stroopwafel"
+ },
+ "subscript": {
+  "source": "fa5-solid:subscript"
+ },
+ "subway": {
+  "source": "fa5-solid:subway"
+ },
+ "suitcase-rolling": {
+  "source": "fa5-solid:suitcase-rolling"
+ },
+ "sun": {
+  "source": "fa5-solid:sun"
+ },
+ "sun-o": {
+  "source": "fa5-regular:sun"
+ },
+ "superscript": {
+  "source": "fa5-solid:superscript"
+ },
+ "surprise": {
+  "source": "fa5-solid:surprise"
+ },
+ "surprise-o": {
+  "source": "fa5-regular:surprise"
+ },
+ "swatchbook": {
+  "source": "fa5-solid:swatchbook"
+ },
+ "swimmer": {
+  "source": "fa5-solid:swimmer"
+ },
+ "swimming-pool": {
+  "source": "fa5-solid:swimming-pool"
+ },
+ "syringe": {
+  "source": "fa5-solid:syringe"
+ },
+ "table-bold": {
+  "source": "fa5-solid:table"
+ },
+ "table-tennis": {
+  "source": "fa5-solid:table-tennis"
+ },
+ "tablet-alt": {
+  "source": "fa5-solid:tablet-alt"
+ },
+ "tablet-alt-solid": {
+  "source": "fa5-solid:tablet"
+ },
+ "tablets": {
+  "source": "fa5-solid:tablets"
+ },
+ "tachometer": {
+  "source": "fa5-solid:tachometer-alt"
+ },
+ "tag": {
+  "source": "fa5-solid:tag"
+ },
+ "tags": {
+  "source": "fa5-solid:tags"
+ },
+ "tape": {
+  "source": "fa5-solid:tape"
+ },
+ "tasks-alt": {
+  "source": "fa5-solid:tasks"
+ },
+ "taxi": {
+  "source": "fa5-solid:taxi"
+ },
+ "teeth": {
+  "source": "fa5-solid:teeth"
+ },
+ "teeth-open": {
+  "source": "fa5-solid:teeth-open"
+ },
+ "television": {
+  "source": "fa5-solid:tv"
+ },
+ "temperature-high": {
+  "source": "fa5-solid:temperature-high"
+ },
+ "temperature-low": {
+  "source": "fa5-solid:temperature-low"
+ },
+ "tenge": {
+  "source": "fa5-solid:tenge"
+ },
+ "terminal": {
+  "source": "fa5-solid:terminal"
+ },
+ "text-height": {
+  "source": "fa5-solid:text-height"
+ },
+ "text-width": {
+  "source": "fa5-solid:text-width"
+ },
+ "th": {
+  "source": "fa5-solid:th"
+ },
+ "th-list": {
+  "source": "fa5-solid:th-list"
+ },
+ "theater-masks": {
+  "source": "fa5-solid:theater-masks"
+ },
+ "thermometer-alt": {
+  "source": "fa5-solid:thermometer"
+ },
+ "thermometer-empty": {
+  "source": "fa5-solid:thermometer-empty"
+ },
+ "thermometer-full": {
+  "source": "fa5-solid:thermometer-full"
+ },
+ "thermometer-half": {
+  "source": "fa5-solid:thermometer-half"
+ },
+ "thermometer-quarter": {
+  "source": "fa5-solid:thermometer-quarter"
+ },
+ "thermometer-three-quarters": {
+  "source": "fa5-solid:thermometer-three-quarters"
+ },
+ "thumb-tack": {
+  "source": "fa5-solid:thumbtack"
+ },
+ "thumbs-down": {
+  "source": "fa5-solid:thumbs-down"
+ },
+ "thumbs-o-down": {
+  "source": "fa5-regular:thumbs-down"
+ },
+ "thumbs-o-up": {
+  "source": "fa5-regular:thumbs-up"
+ },
+ "thumbs-up": {
+  "source": "fa5-solid:thumbs-up"
+ },
+ "ticket": {
+  "source": "fa5-solid:ticket-alt"
+ },
+ "times": {
+  "source": "fa5-solid:times"
+ },
+ "times-circle": {
+  "source": "fa5-solid:times-circle"
+ },
+ "times-circle-o": {
+  "source": "fa5-regular:times-circle"
+ },
+ "tint": {
+  "source": "fa5-solid:tint"
+ },
+ "tint-slash": {
+  "source": "fa5-solid:tint-slash"
+ },
+ "tired": {
+  "source": "fa5-solid:tired"
+ },
+ "tired-o": {
+  "source": "fa5-regular:tired"
+ },
+ "toggle-off": {
+  "source": "fa5-solid:toggle-off"
+ },
+ "toggle-on": {
+  "source": "fa5-solid:toggle-on"
+ },
+ "toilet": {
+  "source": "fa5-solid:toilet"
+ },
+ "toilet-paper": {
+  "source": "fa5-solid:toilet-paper"
+ },
+ "toilet-paper-slash": {
+  "source": "fa5-solid:toilet-paper-slash"
+ },
+ "toolbox": {
+  "source": "fa5-solid:toolbox"
+ },
+ "tools": {
+  "source": "fa5-solid:tools"
+ },
+ "tooth": {
+  "source": "fa5-solid:tooth"
+ },
+ "tractor": {
+  "source": "fa5-solid:tractor"
+ },
+ "trademark": {
+  "source": "fa5-solid:trademark"
+ },
+ "traffic-light": {
+  "source": "fa5-solid:traffic-light"
+ },
+ "trailer": {
+  "source": "fa5-solid:trailer"
+ },
+ "train": {
+  "source": "fa5-solid:train"
+ },
+ "tram": {
+  "source": "fa5-solid:tram"
+ },
+ "transgender": {
+  "source": "fa5-solid:transgender"
+ },
+ "transgender-alt": {
+  "source": "fa5-solid:transgender-alt"
+ },
+ "trash": {
+  "source": "fa5-solid:trash-alt"
+ },
+ "trash-o": {
+  "source": "fa5-regular:trash-alt"
+ },
+ "trash-restore": {
+  "source": "fa5-solid:trash-restore"
+ },
+ "trash-restore-alt": {
+  "source": "fa5-solid:trash-restore-alt"
+ },
+ "trash-solid": {
+  "source": "fa5-solid:trash"
+ },
+ "tree": {
+  "source": "fa5-solid:tree"
+ },
+ "trophy": {
+  "source": "fa5-solid:trophy"
+ },
+ "truck": {
+  "source": "fa5-solid:truck"
+ },
+ "truck-loading": {
+  "source": "fa5-solid:truck-loading"
+ },
+ "truck-monster": {
+  "source": "fa5-solid:truck-monster"
+ },
+ "truck-moving": {
+  "source": "fa5-solid:truck-moving"
+ },
+ "truck-pickup": {
+  "source": "fa5-solid:truck-pickup"
+ },
+ "try": {
+  "source": "fa5-solid:lira-sign"
+ },
+ "tshirt": {
+  "source": "fa5-solid:tshirt"
+ },
+ "tty": {
+  "source": "fa5-solid:tty"
+ },
+ "umbrella": {
+  "source": "fa5-solid:umbrella"
+ },
+ "umbrella-beach": {
+  "source": "fa5-solid:umbrella-beach"
+ },
+ "underline": {
+  "source": "fa5-solid:underline"
+ },
+ "undo": {
+  "source": "fa5-solid:undo-alt"
+ },
+ "undo-alt": {
+  "source": "fa5-solid:undo"
+ },
+ "universal-access": {
+  "source": "fa5-solid:universal-access"
+ },
+ "university": {
+  "source": "fa5-solid:university"
+ },
+ "unlock": {
+  "source": "fa5-solid:lock-open"
+ },
+ "unlock-alt": {
+  "source": "fa5-solid:unlock"
+ },
+ "unlock-keyhole": {
+  "source": "fa5-solid:unlock-alt"
+ },
+ "upload": {
+  "source": "fa5-solid:upload"
+ },
+ "usd": {
+  "source": "fa5-solid:dollar-sign"
+ },
+ "user": {
+  "source": "fa5-solid:user"
+ },
+ "user-alt": {
+  "source": "fa5-solid:user-alt"
+ },
+ "user-alt-slash": {
+  "source": "fa5-solid:user-alt-slash"
+ },
+ "user-astronaut": {
+  "source": "fa5-solid:user-astronaut"
+ },
+ "user-check": {
+  "source": "fa5-solid:user-check"
+ },
+ "user-clock": {
+  "source": "fa5-solid:user-clock"
+ },
+ "user-cog": {
+  "source": "fa5-solid:user-cog"
+ },
+ "user-edit": {
+  "source": "fa5-solid:user-edit"
+ },
+ "user-friends": {
+  "source": "fa5-solid:user-friends"
+ },
+ "user-graduate": {
+  "source": "fa5-solid:user-graduate"
+ },
+ "user-injured": {
+  "source": "fa5-solid:user-injured"
+ },
+ "user-lock": {
+  "source": "fa5-solid:user-lock"
+ },
+ "user-md": {
+  "source": "fa5-solid:user-md"
+ },
+ "user-minus": {
+  "source": "fa5-solid:user-minus"
+ },
+ "user-ninja": {
+  "source": "fa5-solid:user-ninja"
+ },
+ "user-nurse": {
+  "source": "fa5-solid:user-nurse"
+ },
+ "user-o": {
+  "source": "fa5-regular:user"
+ },
+ "user-plus": {
+  "source": "fa5-solid:user-plus"
+ },
+ "user-secret": {
+  "source": "fa5-solid:user-secret"
+ },
+ "user-shield": {
+  "source": "fa5-solid:user-shield"
+ },
+ "user-slash": {
+  "source": "fa5-solid:user-slash"
+ },
+ "user-tag": {
+  "source": "fa5-solid:user-tag"
+ },
+ "user-tie": {
+  "source": "fa5-solid:user-tie"
+ },
+ "user-times": {
+  "source": "fa5-solid:user-times"
+ },
+ "users": {
+  "source": "fa5-solid:users"
+ },
+ "users-cog": {
+  "source": "fa5-solid:users-cog"
+ },
+ "users-slash": {
+  "source": "fa5-solid:users-slash"
+ },
+ "vector-square": {
+  "source": "fa5-solid:vector-square"
+ },
+ "venus": {
+  "source": "fa5-solid:venus"
+ },
+ "venus-double": {
+  "source": "fa5-solid:venus-double"
+ },
+ "venus-mars": {
+  "source": "fa5-solid:venus-mars"
+ },
+ "vest": {
+  "source": "fa5-solid:vest"
+ },
+ "vest-patches": {
+  "source": "fa5-solid:vest-patches"
+ },
+ "vial": {
+  "source": "fa5-solid:vial"
+ },
+ "vials": {
+  "source": "fa5-solid:vials"
+ },
+ "video-camera": {
+  "source": "fa5-solid:video"
+ },
+ "video-camera-slash": {
+  "source": "fa5-solid:video-slash"
+ },
+ "virus": {
+  "source": "fa5-solid:virus"
+ },
+ "virus-slash": {
+  "source": "fa5-solid:virus-slash"
+ },
+ "viruses": {
+  "source": "fa5-solid:viruses"
+ },
+ "voicemail": {
+  "source": "fa5-solid:voicemail"
+ },
+ "volleyball": {
+  "source": "fa5-solid:volleyball-ball"
+ },
+ "volume-control-phone": {
+  "source": "fa5-solid:phone-volume"
+ },
+ "volume-down": {
+  "source": "fa5-solid:volume-down"
+ },
+ "volume-mute": {
+  "source": "fa5-solid:volume-mute"
+ },
+ "volume-off": {
+  "source": "fa5-solid:volume-off"
+ },
+ "volume-up": {
+  "source": "fa5-solid:volume-up"
+ },
+ "vote-yea": {
+  "source": "fa5-solid:vote-yea"
+ },
+ "vr-cardboard": {
+  "source": "fa5-solid:vr-cardboard"
+ },
+ "walking": {
+  "source": "fa5-solid:walking"
+ },
+ "wallet": {
+  "source": "fa5-solid:wallet"
+ },
+ "warehouse": {
+  "source": "fa5-solid:warehouse"
+ },
+ "water": {
+  "source": "fa5-solid:water"
+ },
+ "wave-square": {
+  "source": "fa5-solid:wave-square"
+ },
+ "weight": {
+  "source": "fa5-solid:weight"
+ },
+ "weight-hanging": {
+  "source": "fa5-solid:weight-hanging"
+ },
+ "wheelchair": {
+  "source": "fa5-solid:wheelchair"
+ },
+ "wifi": {
+  "source": "fa5-solid:wifi"
+ },
+ "wind": {
+  "source": "fa5-solid:wind"
+ },
+ "window-close": {
+  "source": "fa5-solid:window-close"
+ },
+ "window-close-o": {
+  "source": "fa5-regular:window-close"
+ },
+ "window-maximize": {
+  "source": "fa5-regular:window-maximize"
+ },
+ "window-maximize-alt": {
+  "source": "fa5-solid:window-maximize"
+ },
+ "window-minimize": {
+  "source": "fa5-solid:window-minimize"
+ },
+ "window-minimize-alt": {
+  "source": "fa5-regular:window-minimize"
+ },
+ "window-restore": {
+  "source": "fa5-regular:window-restore"
+ },
+ "window-restore-alt": {
+  "source": "fa5-solid:window-restore"
+ },
+ "wine-bottle": {
+  "source": "fa5-solid:wine-bottle"
+ },
+ "wine-glass": {
+  "source": "fa5-solid:wine-glass"
+ },
+ "wine-glass-alt": {
+  "source": "fa5-solid:wine-glass-alt"
+ },
+ "wrench": {
+  "source": "fa5-solid:wrench"
+ },
+ "x-ray": {
+  "source": "fa5-solid:x-ray"
+ },
+ "yin-yang": {
+  "source": "fa5-solid:yin-yang"
+ },
+ "air-freshener": {
+  "source": "fa5-solid:air-freshener",
+  "approximate": true
+ },
+ "angle-double-down": {
+  "source": "fa4:double_angle_down",
+  "viewBox": "0 0 1152 1792"
+ },
+ "angle-double-left": {
+  "source": "fa4:double_angle_left",
+  "viewBox": "0 0 1024 1792"
+ },
+ "angle-double-right": {
+  "source": "fa4:double_angle_right",
+  "viewBox": "0 0 1024 1792"
+ },
+ "angle-double-up": {
+  "source": "fa4:double_angle_up",
+  "viewBox": "0 0 1152 1792"
+ },
+ "angle-down": {
+  "source": "fa4:angle_down",
+  "viewBox": "0 0 1152 1792"
+ },
+ "angle-left": {
+  "source": "fa4:angle_left",
+  "viewBox": "0 0 640 1792"
+ },
+ "angle-right": {
+  "source": "fa4:angle_right",
+  "viewBox": "0 0 640 1792"
+ },
+ "angle-up": {
+  "source": "fa4:angle_up",
+  "viewBox": "0 0 1152 1792"
+ },
+ "bath": {
+  "source": "fa5-solid:bath",
+  "viewBox": "0 0 512 562"
+ },
+ "birthday-cake": {
+  "source": "fa5-solid:birthday-cake",
+  "viewBox": "0 0 448 562"
+ },
+ "bullseye": {
+  "source": "fa4:bullseye",
+  "viewBox": "0 0 1536 1792"
+ },
+ "calendar": {
+  "source": "fa5-solid:calendar-alt",
+  "viewBox": "0 0 448 552"
+ },
+ "calendar-alt": {
+  "source": "fa5-regular:calendar-alt",
+  "viewBox": "0 0 448 552"
+ },
+ "calendar-check": {
+  "source": "fa5-solid:calendar-check",
+  "viewBox": "0 0 448 552"
+ },
+ "calendar-check-o": {
+  "source": "fa5-regular:calendar-check",
+  "viewBox": "0 0 448 552"
+ },
+ "calendar-day": {
+  "source": "fa5-solid:calendar-day",
+  "viewBox": "0 0 448 552"
+ },
+ "calendar-minus": {
+  "source": "fa5-solid:calendar-minus",
+  "viewBox": "0 0 448 552"
+ },
+ "calendar-minus-o": {
+  "source": "fa5-regular:calendar-minus",
+  "viewBox": "0 0 448 552"
+ },
+ "calendar-o": {
+  "source": "fa5-regular:calendar",
+  "viewBox": "0 0 448 552"
+ },
+ "calendar-plus": {
+  "source": "fa5-solid:calendar-plus",
+  "viewBox": "0 0 448 552"
+ },
+ "calendar-plus-o": {
+  "source": "fa5-regular:calendar-plus",
+  "viewBox": "0 0 448 552"
+ },
+ "calendar-times": {
+  "source": "fa5-solid:calendar-times",
+  "viewBox": "0 0 448 552"
+ },
+ "calendar-times-o": {
+  "source": "fa5-regular:calendar-times",
+  "viewBox": "0 0 448 552"
+ },
+ "calendar-week": {
+  "source": "fa5-solid:calendar-week",
+  "viewBox": "0 0 448 552"
+ },
+ "cart-arrow-down": {
+  "source": "fa5-solid:cart-arrow-down",
+  "viewBox": "0 0 576 562"
+ },
+ "cart-plus": {
+  "source": "fa5-solid:cart-plus",
+  "viewBox": "0 0 576 562"
+ },
+ "chain-broken": {
+  "source": "fa4:unlink",
+  "viewBox": "0 0 1664 1792"
+ },
+ "check-square-o": {
+  "source": "fa4:check",
+  "viewBox": "0 0 1664 1792"
+ },
+ "circle": {
+  "source": "fa4:circle",
+  "viewBox": "0 0 1536 1792"
+ },
+ "circle-o": {
+  "source": "fa4:circle_blank",
+  "viewBox": "0 0 1536 1792"
+ },
+ "circle-thin": {
+  "source": "fa4:_446",
+  "viewBox": "0 0 1536 1792"
+ },
+ "creative-commons": {
+  "source": "fa4:_569"
+ },
+ "dot-circle-o": {
+  "source": "fa4:dot_circle_alt",
+  "viewBox": "0 0 1536 1792"
+ },
+ "envelope-open": {
+  "source": "fa5-solid:envelope-open",
+  "viewBox": "0 0 512 552"
+ },
+ "envelope-open-o": {
+  "source": "fa5-regular:envelope-open",
+  "viewBox": "0 0 512 552"
+ },
+ "envelope-open-text": {
+  "source": "fa5-solid:envelope-open-text",
+  "viewBox": "0 0 512 552"
+ },
+ "exclamation-triangle": {
+  "source": "fa4:warning_sign",
+  "viewBox": "0 0 1792 1792"
+ },
+ "external-link": {
+  "source": "fa5-solid:external-link-alt"
+ },
+ "eye": {
+  "source": "fa4:eye_open",
+  "viewBox": "0 0 1792 1792"
+ },
+ "eye-slash": {
+  "source": "fa4:eye_close",
+  "viewBox": "0 0 1792 1792"
+ },
+ "eyedropper": {
+  "source": "fa4:_476",
+  "viewBox": "0 0 1792 1792"
+ },
+ "fire": {
+  "source": "fa4:fire",
+  "viewBox": "0 0 1408 1792"
+ },
+ "floppy-o": {
+  "source": "fa4:save",
+  "viewBox": "0 0 1536 1792"
+ },
+ "gamepad": {
+  "source": "fa4:gamepad",
+  "viewBox": "0 0 1920 1792"
+ },
+ "gift": {
+  "source": "fa5-solid:gift",
+  "viewBox": "0 0 512 532"
+ },
+ "key": {
+  "source": "fa4:key",
+  "viewBox": "0 0 1792 1792"
+ },
+ "low-vision": {
+  "source": "fa4:uniF2A8",
+  "viewBox": "0 0 1792 1792"
+ },
+ "medkit": {
+  "source": "fa5-solid:medkit",
+  "viewBox": "0 0 512 552"
+ },
+ "mobile": {
+  "source": "fa4:mobile_phone",
+  "viewBox": "0 0 768 1792"
+ },
+ "paperclip": {
+  "source": "fa4:paper_clip",
+  "viewBox": "0 0 1408 1792"
+ },
+ "scissors": {
+  "source": "fa4:cut",
+  "viewBox": "0 0 1792 1792"
+ },
+ "share-square": {
+  "source": "fa4:share_sign",
+  "viewBox": "0 0 1536 1792"
+ },
+ "share-square-o": {
+  "source": "fa4:share",
+  "viewBox": "0 0 1664 1792"
+ },
+ "shopping-bag": {
+  "source": "fa5-solid:shopping-bag",
+  "viewBox": "0 0 448 552"
+ },
+ "shopping-cart": {
+  "source": "fa5-solid:shopping-cart",
+  "viewBox": "0 0 576 562"
+ },
+ "sign-language": {
+  "source": "fa4:uniF2A7",
+  "viewBox": "0 0 1664 1792"
+ },
+ "spinner": {
+  "source": "fa4:spinner",
+  "viewBox": "0 0 1792 1792"
+ },
+ "suitcase": {
+  "source": "fa5-solid:suitcase",
+  "viewBox": "0 0 512 552"
+ },
+ "table": {
+  "source": "fa4:table",
+  "viewBox": "0 0 1664 1792"
+ },
+ "tablet": {
+  "source": "fa4:tablet",
+  "viewBox": "0 0 1152 1792"
+ },
+ "tasks": {
+  "source": "fa4:tasks",
+  "viewBox": "0 0 1792 1792"
+ },
+ "th-large": {
+  "source": "fa5-solid:th-large",
+  "approximate": true
+ },
+ "user-circle": {
+  "source": "fa4:uniF2BD"
+ },
+ "user-circle-o": {
+  "source": "fa4:uniF2BE"
+ },
+ "wheelchair-alt": {
+  "source": "fa4:_626"
+ }
+}

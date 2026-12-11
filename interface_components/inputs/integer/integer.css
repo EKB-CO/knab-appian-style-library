@@ -1,0 +1,78 @@
+/*
+ * a!integerField analog. Values approximate Appian 26.9 default-theme IntegerWidget
+ * (1rem = 14px): 32px input height, 1px #bdbdbd border, 4px radius, 8px side padding,
+ * 14px font, accent focus ring, #f4f4f4 disabled background.
+ * Override --ni-* tokens on .ni-field or an ancestor to theme.
+ */
+.ni-field {
+  --ni-border-color:        var(--af-input-border, #bdbdbd);
+  --ni-border-radius:       var(--af-input-radius, 4px);
+  --ni-height:              var(--af-input-height, 32px);
+  --ni-padding:             0 8px;
+  --ni-font-size:           var(--af-input-font-size, 14px);
+  --ni-bg:                  var(--af-input-bg, #fff);
+  --ni-color:               var(--af-standard, #222);
+  --ni-focus-border-color:  var(--af-focus, #1d659c);
+  --ni-disabled-bg:         var(--af-input-disabled-bg, #f4f4f4);
+  --ni-disabled-color:      var(--af-input-disabled-color, #767676);
+  --ni-disabled-border:     var(--af-input-disabled-border, #d0d0d0);
+  --ni-readonly-bg:         var(--af-input-readonly-bg, #f9f9f9);
+  --ni-error-border-color:  var(--af-negative, #b2002c);
+  --ni-placeholder-color:   var(--af-input-placeholder, #9e9e9e);
+}
+
+.ni-field input[type="number"] {
+  display: block;
+  width: 100%;
+  height: var(--ni-height);
+  padding: var(--ni-padding);
+  border: 1px solid var(--ni-border-color);
+  border-radius: var(--ni-border-radius);
+  background: var(--ni-bg);
+  color: var(--ni-color);
+  font: var(--ni-font-size) / 1.4 var(--af-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  box-sizing: border-box;
+  outline: none;
+  appearance: textfield;
+  -webkit-appearance: textfield;
+  text-align: start;
+}
+.ni-field[data-align="CENTER"] input[type="number"] { text-align: center; }
+.ni-field[data-align="END"] input[type="number"]    { text-align: end; }
+
+/* Hide native spinner arrows to match Appian's clean integer input look */
+.ni-field input[type="number"]::-webkit-inner-spin-button,
+.ni-field input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+
+.ni-field input[type="number"]::placeholder { color: var(--ni-placeholder-color); }
+
+.ni-field input[type="number"]:focus {
+  border-color: var(--ni-focus-border-color);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--ni-focus-border-color) 25%, transparent);
+}
+
+.ni-field input[type="number"]:disabled {
+  background: var(--ni-disabled-bg);
+  color: var(--ni-disabled-color);
+  border-color: var(--ni-disabled-border);
+  cursor: not-allowed;
+}
+
+.ni-field input[type="number"][readonly] {
+  background: var(--ni-readonly-bg);
+  cursor: default;
+}
+
+.ni-field[data-invalid] input[type="number"] {
+  border-color: var(--ni-error-border-color);
+}
+
+.ni-messages {
+  margin-top: 4px;
+}
+.ni-message {
+  color: var(--af-negative, #b2002c);
+  font-size: 12px;
+  line-height: 1.4;
+  margin: 0 0 2px;
+}

@@ -1,0 +1,73 @@
+/*
+ * a!headerContentLayout analog. Values read from the Appian 26.9 Sites stylesheet
+ * (HeaderContentLayout, HeaderContentFooterLayout, ContentLayout; 1rem = 14px): the
+ * header/contents/footer flex column, contents padding (phone values below 480px) and
+ * contents widths. Scheme page colors come from the Appian "Sites color schemes" page.
+ * Estimates: the sticky fixed header, footer anchoring (min-height: 100% of the parent) and
+ * the light-on-dark token overrides for nested library components.
+ */
+.hcl-layout {
+  --hcl-bg: #fff;
+  --hcl-color: inherit;
+  --hcl-padding: 18px 24px;
+  --hcl-contents-width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  min-height: 100%;
+  background: var(--hcl-bg);
+  color: var(--hcl-color);
+  font-family: var(--hcl-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  font-size: 14px;
+  line-height: 1.4;
+}
+.hcl-layout[hidden] { display: none !important; }
+.hcl-header { flex: 0 0 auto; }
+.hcl-layout[data-header-fixed="true"] > .hcl-header { position: sticky; top: 0; z-index: 2; background: var(--hcl-bg); }
+.hcl-contents { flex: 1 1 auto; box-sizing: border-box; padding: var(--hcl-padding); }
+.hcl-contents-inner { width: var(--hcl-contents-width); max-width: 100%; margin: 0 auto; }
+.hcl-footer { flex: 0 0 auto; width: 100%; }
+.hcl-header:empty, .hcl-footer:empty { display: none; }
+/* Appian drops the bottom margin of the last field in a layout. */
+:is(.hcl-header, .hcl-contents-inner, .hcl-footer) > :is(.rt-field, .af-field, .sbs-layout, .col-layout):last-child { margin-bottom: 0; }
+
+.hcl-layout[data-contents-width="EXTRA_NARROW"] { --hcl-contents-width: 400px; }
+.hcl-layout[data-contents-width="NARROW"] { --hcl-contents-width: 560px; }
+.hcl-layout[data-contents-width="MEDIUM"] { --hcl-contents-width: 800px; }
+.hcl-layout[data-contents-width="WIDE"] { --hcl-contents-width: 1120px; }
+.hcl-layout[data-contents-width="EXTRA_WIDE"] { --hcl-contents-width: 1440px; }
+
+.hcl-layout[data-contents-padding="NONE"] { --hcl-padding: 0px; }
+.hcl-layout[data-contents-padding="EVEN_LESS"] { --hcl-padding: 4px 6px; }
+.hcl-layout[data-contents-padding="LESS"] { --hcl-padding: 8px 12px; }
+.hcl-layout[data-contents-padding="MORE"] { --hcl-padding: 32px; }
+.hcl-layout[data-contents-padding="EVEN_MORE"] { --hcl-padding: 64px; }
+@media (max-width: 480px) {
+  .hcl-layout[data-contents-padding="STANDARD"] { --hcl-padding: 12px 14px; }
+  .hcl-layout[data-contents-padding="MORE"] { --hcl-padding: 20px; }
+  .hcl-layout[data-contents-padding="EVEN_MORE"] { --hcl-padding: 40px; }
+}
+
+.hcl-layout[data-background="TRANSPARENT"] { --hcl-bg: transparent; }
+.hcl-layout[data-background="CHARCOAL_SCHEME"] { --hcl-bg: #1a1e21; --hcl-scheme-accent: #69afdc; }
+.hcl-layout[data-background="NAVY_SCHEME"] { --hcl-bg: #17202b; --hcl-scheme-accent: #69afdc; }
+.hcl-layout[data-background="PLUM_SCHEME"] { --hcl-bg: #171523; --hcl-scheme-accent: #b388f4; }
+.hcl-layout[data-dark] {
+  --hcl-color: #fff;
+  --as-link-color: var(--hcl-scheme-accent, #fff);
+}
+/* Light-on-dark overrides for nested library components (estimate). They are set on the
+   components themselves because each component declares its own token defaults. */
+.hcl-layout[data-dark] :is(.sl-section, .rt-field, .af-field, .col-layout) {
+  --sl-standard: #fff;
+  --sl-accent: var(--hcl-scheme-accent, #fff);
+  --sl-divider-secondary: #555;
+  --rt-standard: #fff;
+  --rt-secondary: #ccc;
+  --rt-accent: var(--hcl-scheme-accent, #fff);
+  --rt-instructions-color: #ccc;
+  --af-standard: #fff;
+  --af-instructions-color: #ccc;
+  --col-divider: #555;
+}

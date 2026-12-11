@@ -1,0 +1,28 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "cli": { "packageManager": "npm", "analytics": false },
+  "projects": {
+    "style-library": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": ".",
+      "prefix": "appian",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": { "tsConfig": "tsconfig.spec.json" },
+          "configurations": { "development": { "optimization": false, "sourceMap": true } },
+          "defaultConfiguration": "development"
+        },
+        "test": {
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "tsConfig": "tsconfig.spec.json",
+            "include": ["*/angular/**/*.spec.ts", "interface_components/*/angular/**/*.spec.ts", "interface_components/inputs/*/angular/**/*.spec.ts", "examples/*/angular/**/*.spec.ts"]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,145 @@
+/*
+ * Shared styles: links rendered from Appian link objects (.as-link) and field chrome (label,
+ * help tooltip, instructions, validation messages) for a!linkField and a!gridField. Values are the default-theme FieldLayout values read from the
+ * Appian 26.9 Sites stylesheet (1rem = 14px); the tooltip popup is an estimate.
+ * Help tooltips also need icons/icons.css.
+ */
+/* Links (LinkGroup): accent, no underline until hover; dynamic links are reset buttons. */
+.as-link {
+  color: var(--as-link-color, var(--appian-accent, #1d659c));
+  text-decoration: none;
+  cursor: pointer;
+}
+.as-link:hover { text-decoration: underline; }
+.as-link:focus-visible { outline: 2px solid currentColor; outline-offset: 1px; }
+button.as-link {
+  display: inline;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  line-height: inherit;
+  text-align: inherit;
+}
+
+.af-field {
+  --af-font-family:         var(--appian-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  --af-accent:              var(--appian-accent, #1d659c);
+  --af-standard:            var(--appian-standard, #222);
+  --af-negative:            var(--appian-negative, #b2002c);
+  --af-label-color:         var(--af-standard);
+  --af-label-weight:        700;
+  --af-instructions-color:  var(--appian-instructions, #666);
+  --af-instructions-size:   13px;
+  --af-adjacent-label-width: 30%;
+  --af-column-gap:          16px;
+  --af-tooltip-background:  var(--appian-standard, #222);
+  --af-tooltip-color:       #fff;
+  --af-focus:               var(--appian-accent, #1d659c);
+  --af-space-none:          var(--appian-space-none, 0px);
+  --af-space-even-less:     var(--appian-space-even-less, 4px);
+  --af-space-less:          var(--appian-space-less, 7px);
+  --af-space-standard:      var(--appian-space-standard, 10px);
+  --af-space-more:          var(--appian-space-more, 28px);
+  --af-space-even-more:     var(--appian-space-even-more, 56px);
+
+  /* Input widget defaults — override on .af-field or an ancestor to retheme all inputs at once */
+  --af-input-border:          var(--appian-input-border, #bdbdbd);
+  --af-input-radius:          var(--appian-input-radius, 4px);
+  --af-input-height:          var(--appian-input-height, 32px);
+  --af-input-font-size:       var(--appian-input-font-size, 14px);
+  --af-input-bg:              var(--appian-input-bg, #fff);
+  --af-input-disabled-bg:     var(--appian-input-disabled-bg, #f4f4f4);
+  --af-input-disabled-color:  var(--appian-input-disabled-color, #767676);
+  --af-input-disabled-border: var(--appian-input-disabled-border, #d0d0d0);
+  --af-input-readonly-bg:     var(--appian-input-readonly-bg, #f9f9f9);
+  --af-input-placeholder:     var(--appian-input-placeholder, #9e9e9e);
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  position: relative;
+  margin: var(--af-margin-above, 0px) 0 var(--af-margin-below, 10px);
+  font-family: var(--af-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--af-standard);
+  text-align: start;
+}
+.af-field[hidden] { display: none !important; }
+.af-sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+.af-label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  color: var(--af-label-color);
+  font-weight: var(--af-label-weight);
+  overflow-wrap: anywhere;
+}
+.af-field[data-label-position="ABOVE"] > .af-label { padding-bottom: 6px; }
+/* Appian keeps the 6px label gap when an ABOVE label is empty. */
+.af-field[data-label-position="ABOVE"] > .af-body:first-child { padding-top: 6px; }
+.af-field[data-label-position="ADJACENT"],
+.af-field[data-label-position="JUSTIFIED"] {
+  grid-template-columns: minmax(0, var(--af-adjacent-label-width)) minmax(0, 1fr);
+  column-gap: var(--af-column-gap);
+  align-items: start;
+}
+.af-field[data-label-position="JUSTIFIED"] > .af-label { justify-content: flex-end; text-align: end; }
+.af-body { grid-column: -2 / -1; min-width: 0; }
+@media (max-width: 480px) {
+  .af-field[data-label-position="ADJACENT"],
+  .af-field[data-label-position="JUSTIFIED"] { grid-template-columns: minmax(0, 1fr); }
+  .af-field[data-label-position="JUSTIFIED"] > .af-label { justify-content: flex-start; text-align: start; }
+}
+.af-instructions { margin-top: 8px; color: var(--af-instructions-color); font-size: var(--af-instructions-size); }
+.af-errors { margin: 6px 0 0; padding: 0; list-style: none; color: var(--af-negative); font-size: 13px; }
+.af-errors:empty { display: none; }
+
+.af-help { position: relative; display: inline-flex; flex: none; font-weight: 400; }
+.af-help-button {
+  display: inline-grid;
+  place-items: center;
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--af-accent);
+  font: 700 14px/1 var(--af-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  cursor: help;
+}
+.af-help-button > svg { display: block; width: 1em; height: 1em; fill: currentColor; }
+.af-help-button:focus-visible { outline: 2px solid var(--af-focus); outline-offset: 2px; }
+.af-help-tip {
+  display: none;
+  position: absolute;
+  z-index: 10;
+  top: calc(100% + 6px);
+  left: -8px;
+  width: max-content;
+  max-width: min(280px, 80vw);
+  padding: 8px 10px;
+  border-radius: 4px;
+  background: var(--af-tooltip-background);
+  color: var(--af-tooltip-color);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.af-help:not([data-dismissed]):hover > .af-help-tip,
+.af-help:not([data-dismissed]):focus-within > .af-help-tip { display: block; }

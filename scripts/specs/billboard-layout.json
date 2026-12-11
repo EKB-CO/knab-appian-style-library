@@ -1,0 +1,45 @@
+{
+  "$comment": "Component spec for scripts/create-component.mjs — a!billboardLayout.",
+
+  "name": "billboard-layout",
+  "id": "billboard-layout",
+
+  "sail": ["a!billboardLayout"],
+
+  "prefix": "bbl",
+
+  "folder": "interface_components/billboard-layout",
+
+  "kind": "display",
+
+  "dependsOn": ["shared"],
+
+  "documentationVersion": "26.10",
+
+  "scope": "backgroundMedia (image/video) is passed as Any Type; overlay sub-components (a!fullOverlay, a!columnOverlay, a!barOverlay) are projected as ng-content.",
+
+  "cssTokens": {
+    "$comment": "Background color from docs default. Heights cross-referenced with card-layout (same keyword set, same scale measured from live Appian 26.9). Spacing tokens are consistent across all Appian layout components.",
+    "--bbl-bg":              "#f0f0f0",
+    "--bbl-height":          "auto",
+    "--bbl-space-none":      "0px",
+    "--bbl-space-even-less": "4px",
+    "--bbl-space-less":      "7px",
+    "--bbl-space-standard":  "14px",
+    "--bbl-space-more":      "28px",
+    "--bbl-space-even-more": "56px"
+  },
+
+  "properties": [
+    { "name": "backgroundMedia",                   "type": "Any Type", "default": null,         "description": "Background content (document image, user image, web image, or web video). Takes priority over backgroundColor." },
+    { "name": "backgroundColor",                   "type": "Text",     "default": "#f0f0f0",    "custom": "hex", "description": "Background color as a hex code with optional 2-digit alpha (e.g. #f0f0f0, #f0f0f0ff)." },
+    { "name": "showWhen",                          "type": "Boolean",  "default": true,          "description": "Whether the layout is displayed." },
+    { "name": "height",                            "type": "Text",     "default": "MEDIUM",      "values": ["EXTRA_SHORT","SHORT","SHORT_PLUS","MEDIUM","MEDIUM_PLUS","TALL","TALL_PLUS","EXTRA_TALL","AUTO"], "description": "Layout height. AUTO renders as MEDIUM when no background media is set." },
+    { "name": "marginBelow",                       "type": "Text",     "default": "STANDARD",    "values": ["NONE","EVEN_LESS","LESS","STANDARD","MORE","EVEN_MORE"], "description": "Space below the layout." },
+    { "name": "overlay",                           "type": "Any Type", "default": null,          "description": "Overlay configuration: a!fullOverlay, a!columnOverlay, or a!barOverlay." },
+    { "name": "accessibilityText",                 "type": "Text",     "default": "",            "description": "Additional text announced by screen readers." },
+    { "name": "marginAbove",                       "type": "Text",     "default": "NONE",        "values": ["NONE","EVEN_LESS","LESS","STANDARD","MORE","EVEN_MORE"], "description": "Space above the layout." },
+    { "name": "backgroundMediaPositionHorizontal", "type": "Text",     "default": "CENTER",      "values": ["LEFT","CENTER","RIGHT"], "description": "Horizontal alignment of the background media." },
+    { "name": "backgroundMediaPositionVertical",   "type": "Text",     "default": "MIDDLE",      "values": ["TOP","MIDDLE","BOTTOM"], "description": "Vertical alignment of the background media." }
+  ]
+}

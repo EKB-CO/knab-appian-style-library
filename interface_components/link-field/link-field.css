@@ -1,0 +1,16 @@
+/*
+ * a!linkField analog. Needs ../shared/appian-shared.css (field chrome and .as-link styles).
+ * Read from the Appian 26.9 Sites stylesheet (LinkGroup): links render inline in a
+ * pre-wrap paragraph, accent color, underline on hover. Estimate: the gap between links.
+ */
+.lf-field { --lf-gap: 1em; }
+.lf-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--lf-gap);
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.lf-field[data-align="CENTER"] .lf-links { justify-content: center; text-align: center; }
+.lf-field[data-align="RIGHT"] .lf-links { justify-content: flex-end; text-align: end; }

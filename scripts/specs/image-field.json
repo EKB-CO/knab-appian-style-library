@@ -1,0 +1,40 @@
+{
+  "name": "image-field",
+  "id": "image-field",
+
+  "sail": ["a!imageField"],
+
+  "prefix": "imf",
+
+  "folder": "interface_components/image-field",
+
+  "kind": "display",
+
+  "dependsOn": ["shared"],
+
+  "documentationVersion": "26.10",
+
+  "scope": "Display-only component. saveInto is not applicable; this component does not emit value changes.",
+
+  "cssTokens": {
+    "$comment": "gap: estimated 8px based on Appian design patterns. avatar-radius: 50% confirmed from docs ('cropped in a circle'). Image max-width/max-height per size are hardcoded in the CSS based on Appian 26.10 documentation table.",
+    "--imf-gap": "8px",
+    "--imf-avatar-radius": "50%"
+  },
+
+  "properties": [
+    { "name": "label",           "type": "Text",     "default": "",        "description": "Text to display as the field label." },
+    { "name": "labelPosition",   "type": "Text",     "default": "ABOVE",   "values": ["ABOVE", "ADJACENT", "COLLAPSED", "JUSTIFIED"], "description": "Label placement." },
+    { "name": "instructions",    "type": "Text",     "default": "",        "description": "Supplemental text about this field." },
+    { "name": "helpTooltip",     "type": "Text",     "default": "",        "description": "Help icon tooltip. Hidden when labelPosition is COLLAPSED." },
+    { "name": "images",          "type": "Any Type", "default": null,      "description": "Array of a!webImage(), a!userImage(), or a!documentImage()." },
+    { "name": "showWhen",        "type": "Boolean",  "default": true,      "description": "Whether the field is displayed." },
+    { "name": "size",            "type": "Text",     "default": "MEDIUM",  "values": ["ICON", "ICON_PLUS", "TINY", "EXTRA_SMALL", "SMALL", "SMALL_PLUS", "MEDIUM", "MEDIUM_PLUS", "LARGE", "LARGE_PLUS", "EXTRA_LARGE", "FIT", "GALLERY"], "description": "Determines how the images are sized." },
+    { "name": "isThumbnail",     "type": "Boolean",  "default": false,     "description": "Whether images can be enlarged when clicked." },
+    { "name": "style",           "type": "Text",     "default": "STANDARD","values": ["STANDARD", "AVATAR"], "description": "AVATAR crops images into circles; STANDARD preserves natural aspect ratio." },
+    { "name": "align",           "type": "Text",     "default": "START",   "values": ["START", "CENTER", "END"], "description": "Determines alignment of the image(s)." },
+    { "name": "accessibilityText","type": "Text",    "default": "",        "description": "Additional text announced by screen readers." },
+    { "name": "marginAbove",     "type": "Text",     "default": "NONE",    "values": ["NONE", "EVEN_LESS", "LESS", "STANDARD", "MORE", "EVEN_MORE"], "description": "Space above the field." },
+    { "name": "marginBelow",     "type": "Text",     "default": "STANDARD","values": ["NONE", "EVEN_LESS", "LESS", "STANDARD", "MORE", "EVEN_MORE"], "description": "Space below the field." }
+  ]
+}

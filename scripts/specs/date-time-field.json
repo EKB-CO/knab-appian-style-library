@@ -1,0 +1,53 @@
+{
+  "name": "date-time-field",
+  "id": "date-time-field",
+
+  "sail": ["a!dateTimeField"],
+
+  "prefix": "dtm",
+
+  "folder": "interface_components/inputs/date-time",
+
+  "kind": "input",
+
+  "dependsOn": ["shared"],
+
+  "documentationVersion": "26.10",
+
+  "scope": "saveInto is not supported; use (valueChange). value is an ISO 8601 datetime-local string (YYYY-MM-DDTHH:mm) or null.",
+
+  "cssTokens": {
+    "--dtm-border-color":        "#bdbdbd",
+    "--dtm-border-radius":       "4px",
+    "--dtm-height":              "32px",
+    "--dtm-padding":             "0 8px",
+    "--dtm-font-size":           "14px",
+    "--dtm-bg":                  "#fff",
+    "--dtm-color":               "#222",
+    "--dtm-focus-border-color":  "var(--af-focus, #1d659c)",
+    "--dtm-disabled-bg":         "#f4f4f4",
+    "--dtm-disabled-color":      "#767676",
+    "--dtm-disabled-border":     "#d0d0d0",
+    "--dtm-readonly-bg":         "#f9f9f9",
+    "--dtm-error-border-color":  "var(--af-negative, #b2002c)",
+    "--dtm-placeholder-color":   "#9e9e9e"
+  },
+
+  "properties": [
+    { "name": "label",             "type": "Text",            "default": "",         "description": "Field label text." },
+    { "name": "labelPosition",     "type": "Text",            "default": "ABOVE",    "values": ["ABOVE", "ADJACENT", "COLLAPSED", "JUSTIFIED"], "description": "Label placement." },
+    { "name": "instructions",      "type": "Text",            "default": "",         "description": "Supplemental text below the input." },
+    { "name": "helpTooltip",       "type": "Text",            "default": "",         "description": "Help icon tooltip. Hidden when labelPosition is COLLAPSED." },
+    { "name": "value",             "type": "Text",            "default": null,       "description": "ISO 8601 datetime-local string (YYYY-MM-DDTHH:mm) or null." },
+    { "name": "required",          "type": "Boolean",         "default": false,      "description": "Marks the field required." },
+    { "name": "requiredMessage",   "type": "Text",            "default": "",         "description": "Message shown when required and empty on save." },
+    { "name": "readOnly",          "type": "Boolean",         "default": false,      "description": "Prevents editing; value is still selectable." },
+    { "name": "disabled",          "type": "Boolean",         "default": false,      "description": "Prevents all interaction." },
+    { "name": "validations",       "type": "List of Variant", "default": [],         "description": "Validation messages to display beneath the field." },
+    { "name": "validationGroup",   "type": "Text",            "default": "",         "description": "Validation group identifier." },
+    { "name": "showWhen",          "type": "Boolean",         "default": true,       "description": "Whether the field is displayed." },
+    { "name": "accessibilityText", "type": "Text",            "default": "",         "description": "Additional text announced by screen readers." },
+    { "name": "marginAbove",       "type": "Text",            "default": "NONE",     "values": ["NONE", "EVEN_LESS", "LESS", "STANDARD", "MORE", "EVEN_MORE"], "description": "Space above the field." },
+    { "name": "marginBelow",       "type": "Text",            "default": "STANDARD", "values": ["NONE", "EVEN_LESS", "LESS", "STANDARD", "MORE", "EVEN_MORE"], "description": "Space below the field." }
+  ]
+}

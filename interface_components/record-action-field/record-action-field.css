@@ -1,0 +1,14 @@
+/*
+ * a!recordActionField analog. Values measured on a live Appian 26.9 site (1rem = 14px), style
+ * SIDEBAR, display LABEL_AND_ICON, align CENTER: the actions wrapper follows align; an inline-block
+ * inner box is 100% wide up to 400px; buttons are FILL, OUTLINE, SMALL, SECONDARY (#666 text,
+ * #ddd border) with a 13px icon; the screen-reader name is "<label> - <description>".
+ * Estimates: TOOLBAR (inline SMALL SECONDARY buttons) and spacing between SIDEBAR buttons.
+ * Needs shared/appian-shared.css and button-array-layout/button-array-layout.css.
+ */
+.raf-actions { min-width: 0; text-align: start; }
+.raf-field[data-align="CENTER"] .raf-actions { text-align: center; }
+.raf-field[data-align="END"] .raf-actions { text-align: end; }
+.raf-inner { display: block; }
+.raf-field[data-style="SIDEBAR"] .raf-inner { display: inline-block; width: 100%; max-width: 400px; vertical-align: top; }
+.raf-inner > .bal-layout { margin: 0; text-align: inherit; }

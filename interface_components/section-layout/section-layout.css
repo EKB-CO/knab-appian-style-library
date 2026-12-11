@@ -1,0 +1,70 @@
+/* Sizes, spacing, weights and colors are the default-theme values read from the Appian 26.9 Sites
+   stylesheet (SectionLayout2 rules; 1rem = 14px). Sites with custom branding differ: override the
+   --sl-* tokens. Font: "Open Sans" (load e.g. @fontsource/open-sans), Arial fallback.
+   Estimates: collapse-chevron spacing and the ABOVE divider position (top of the section). */
+.sl-section {
+  --sl-font-family:       var(--appian-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  --sl-accent:            var(--appian-accent, #1d659c);
+  --sl-standard:          var(--appian-standard, #222);
+  --sl-secondary:         var(--appian-secondary, #6b6b6b);
+  --sl-positive:          var(--appian-positive, #117c00);
+  --sl-negative:          var(--appian-negative, #b2002c);
+  --sl-divider-secondary: var(--appian-divider, #d4d4d4);
+  --sl-space-none:        var(--appian-space-none, 0px);
+  --sl-space-even-less:   var(--appian-space-even-less, 4px);
+  --sl-space-less:        var(--appian-space-less, 7px);
+  --sl-space-standard:    14px;
+  --sl-space-more:        var(--appian-space-more, 28px);
+  --sl-space-even-more:   var(--appian-space-even-more, 56px);
+  --sl-size-large-plus: 52px;
+  --sl-size-large: 30px;
+  --sl-size-medium-plus: 26px;
+  --sl-size-medium: 22px;
+  --sl-size-small: 17px;
+  --sl-size-extra-small: 14px;
+  --sl-line-thin: 1px;
+  --sl-line-medium: 3px;
+  --sl-line-thick: 5px;
+  display: flow-root;
+  margin-block: var(--sl-margin-above, 0px) var(--sl-margin-below, 14px);
+  color: var(--sl-standard);
+  font-family: var(--sl-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  font-size: 14px;
+  line-height: 1.4;
+  min-width: 0;
+}
+.sl-section[hidden], .sl-section [hidden] { display: none !important; }
+.sl-heading {
+  margin: 0 0 14px;
+  color: var(--sl-label-color, var(--sl-accent));
+  font: inherit;
+  font-size: var(--sl-label-size, 22px);
+  font-weight: var(--sl-label-weight, 700);
+  line-height: 1;
+  overflow-wrap: anywhere;
+}
+.sl-heading-content { display: block; }
+.sl-toggle { display: flex; align-items: baseline; }
+.sl-section[data-label-size="LARGE"] .sl-label-icon,
+.sl-section[data-label-size="LARGE_PLUS"] .sl-label-icon { margin-inline-end: 4px; }
+.sl-toggle {
+  width: 100%; padding: 0; border: 0; background: none; text-align: start;
+  color: inherit; font: inherit; cursor: pointer;
+}
+.sl-toggle:focus-visible { outline: 2px solid var(--sl-accent); outline-offset: 4px; border-radius: 2px; }
+.sl-chevron { display: inline-block; flex: 0 0 auto; width: 7px; height: 7px; border-right: 2px solid; border-bottom: 2px solid; transform: translateY(-3px) rotate(45deg); margin-inline: 3px 12px; }
+.sl-toggle[aria-expanded="false"] .sl-chevron { transform: translateY(-1px) rotate(-45deg); }
+.sl-label-icon { flex: 0 0 auto; margin-inline-end: 3px; }
+/* Heading line-height is 1, so a top-aligned 1em box fills the line exactly, as in Appian. */
+.sl-label-icon > i { display: inline-block; width: 1em; height: 1em; line-height: 1; text-align: center; vertical-align: top; }
+.sl-label-icon > svg { display: inline-block; width: 1em; height: 1em; vertical-align: -0.15em; fill: currentColor; }
+/* ABOVE: line at the top of the section, 14px above the heading.
+   BELOW: line under the contents, 14px below them; marginBelow applies after the line. */
+.sl-divider { height: 0; border: 0; border-top: var(--sl-divider-weight, 1px) solid var(--sl-divider-color, var(--sl-divider-secondary)); margin: 0; }
+.sl-section[data-divider="ABOVE"] > .sl-divider { margin-bottom: var(--sl-space-standard); }
+.sl-section[data-divider="BELOW"] > .sl-divider { margin-top: var(--sl-space-standard); }
+.sl-errors { color: var(--sl-negative); padding-inline-start: 22px; margin: 0 0 14px; }
+.sl-body { min-width: 0; display: flow-root; }
+/* Appian drops the bottom margin of the last component in a section, except a card, which keeps
+   its marginBelow (verified on a live 26.9 site). */
+.sl-body > :last-child:not(.cl-card) { margin-bottom: 0; }

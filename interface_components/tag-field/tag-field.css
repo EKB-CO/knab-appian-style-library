@@ -1,0 +1,49 @@
+/*
+ * a!tagField / a!tagItem analog. Values measured on a live Appian 26.9 site (1rem = 14px):
+ * tags are inline-block, 600 weight, 2px radius, 14px/1.4, padding 2px 8px, nowrap with ellipsis,
+ * black text, default cursor, 2px above and below and 4px between tags; SMALL is 11px/15.4px with
+ * padding 0 6px 1px and 1px radius; backgrounds SECONDARY #ddd, ACCENT #1d659c, POSITIVE #117c00,
+ * NEGATIVE #b2002c, WARN #d97706, with white text on dark backgrounds.
+ * Estimates: spacing between tags for CENTER/END, and black text on WARN.
+ * Needs shared/appian-shared.css.
+ */
+.tf-tags {
+  min-width: 0;
+  font-size: 0;
+  line-height: 0;
+  text-align: start;
+}
+.tf-field[data-align="CENTER"] .tf-tags { text-align: center; }
+.tf-field[data-align="END"] .tf-tags { text-align: end; }
+
+.tf-tag {
+  --tf-accent:   var(--appian-accent, #1d659c);
+  --tf-positive: var(--appian-positive, #117c00);
+  --tf-negative: var(--appian-negative, #b2002c);
+  --tf-warn:     var(--appian-warn, #d97706);
+
+  display: inline-block;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 2px 0;
+  padding: 2px 8px;
+  border-radius: 2px;
+  background: #ddd;
+  color: #000;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: middle;
+  cursor: default;
+}
+.tf-tag:not(:last-child) { margin-inline-end: 4px; }
+.tf-field[data-size="SMALL"] .tf-tag { padding: 0 6px 1px; border-radius: 1px; font-size: 11px; line-height: 15.4px; }
+
+.tf-tag[data-background="ACCENT"]   { background: var(--tf-accent); }
+.tf-tag[data-background="POSITIVE"] { background: var(--tf-positive); }
+.tf-tag[data-background="NEGATIVE"] { background: var(--tf-negative); }
+.tf-tag[data-background="WARN"]     { background: var(--tf-warn); }
+.tf-tag[data-dark] { color: #fff; }

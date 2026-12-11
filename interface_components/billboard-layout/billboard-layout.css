@@ -1,0 +1,71 @@
+/*
+ * a!billboardLayout analog.
+ * CSS token values: background color from Appian 26.10 docs default (#f0f0f0).
+ * Height pixel values cross-referenced with card-layout (same keyword set, scale measured from
+ * live Appian 26.9). Spacing tokens are consistent across all Appian layout components.
+ * Override --bbl-* tokens on .bbl-layout or an ancestor to theme.
+ */
+.bbl-layout {
+  --bbl-font-family:     var(--appian-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  --bbl-bg:              #f0f0f0;
+  --bbl-height:          auto;
+  --bbl-space-none:      var(--appian-space-none, 0px);
+  --bbl-space-even-less: var(--appian-space-even-less, 4px);
+  --bbl-space-less:      var(--appian-space-less, 7px);
+  --bbl-space-standard:  14px;
+  --bbl-space-more:      var(--appian-space-more, 28px);
+  --bbl-space-even-more: var(--appian-space-even-more, 56px);
+
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: var(--bbl-height);
+  height: var(--bbl-height);
+  overflow: hidden;
+  margin: var(--bbl-margin-above, 0px) 0 var(--bbl-margin-below, var(--bbl-space-standard));
+  font-family: var(--bbl-font-family, "Open Sans", Arial, Helvetica, sans-serif);
+  font-size: 14px;
+  line-height: 1.4;
+}
+.bbl-layout[hidden] { display: none !important; }
+
+/* Background layer — renders behind the overlay */
+.bbl-bg {
+  position: absolute;
+  inset: 0;
+  background-color: var(--bbl-bg);
+  background-image: var(--bbl-bg-image, none);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: var(--bbl-bg-pos-h, center) var(--bbl-bg-pos-v, center);
+}
+
+/* Overlay layer — projected content sits on top of background */
+.bbl-overlay {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}
+
+/* Appian drops the bottom margin of the last field inside a layout overlay. */
+.bbl-overlay > :is(.rt-field, .af-field, .sbs-layout, .col-layout):last-child { margin-bottom: 0; }
+
+/* Heights (cross-referenced with card-layout scale; same Appian height keyword set) */
+.bbl-layout[data-height="EXTRA_SHORT"] { --bbl-height:  60px; }
+.bbl-layout[data-height="SHORT"]       { --bbl-height: 120px; }
+.bbl-layout[data-height="SHORT_PLUS"]  { --bbl-height: 180px; }
+.bbl-layout[data-height="MEDIUM"]      { --bbl-height: 240px; }
+.bbl-layout[data-height="MEDIUM_PLUS"] { --bbl-height: 300px; }
+.bbl-layout[data-height="TALL"]        { --bbl-height: 360px; }
+.bbl-layout[data-height="TALL_PLUS"]   { --bbl-height: 480px; }
+.bbl-layout[data-height="EXTRA_TALL"]  { --bbl-height: 600px; }
+
+/* Background media position */
+.bbl-layout[data-bg-pos-h="LEFT"]   { --bbl-bg-pos-h: left;   }
+.bbl-layout[data-bg-pos-h="CENTER"] { --bbl-bg-pos-h: center; }
+.bbl-layout[data-bg-pos-h="RIGHT"]  { --bbl-bg-pos-h: right;  }
+.bbl-layout[data-bg-pos-v="TOP"]    { --bbl-bg-pos-v: top;    }
+.bbl-layout[data-bg-pos-v="MIDDLE"] { --bbl-bg-pos-v: center; }
+.bbl-layout[data-bg-pos-v="BOTTOM"] { --bbl-bg-pos-v: bottom; }
